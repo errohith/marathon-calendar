@@ -98,6 +98,87 @@
           "status": "",
           "dateNote": "",
           "note": ""
+        },
+        {
+          "name": "KYN * VAMOS Chennai Half Marathon 2026",
+          "city": "Chennai",
+          "date": "2026-12-13",
+          "link": "https://tickets.kynhood.com/event/69b8e61f885a915fd7a0db37",
+          "status": "",
+          "dateNote": "[TO CONFIRM] official ticket page does not show the date; a race calendar lists 13 Dec 2026",
+          "note": ""
+        },
+        {
+          "name": "National Youth Day Marathon 2027",
+          "city": "Chennai",
+          "date": "2027-01-09",
+          "link": "https://registrations.indiarunning.com/national_youth_day_marathon_2027_50756",
+          "status": "",
+          "dateNote": "",
+          "note": "Registration closes 15 Dec 2026"
+        },
+        {
+          "name": "Erode Global Tamizhan Marathon 2027",
+          "city": "Erode",
+          "date": "2027-01-24",
+          "link": "https://www.novarace.in/events/erode-global-tamizhan-marathon-2027/",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
+          "name": "Coimbatore Backyard Ultra 2027",
+          "city": "Coimbatore",
+          "date": "2027-01-30",
+          "link": "https://battlegroundindia.com/coimbatorebackyardultra",
+          "status": "",
+          "dateNote": "",
+          "note": "Registration closes 10 Jan 2027"
+        },
+        {
+          "name": "Madurai Ultra",
+          "city": "Madurai",
+          "date": "2027-02-01",
+          "link": "",
+          "status": "",
+          "dateNote": "[TO CONFIRM] seen only on a race calendar; official site did not load",
+          "note": ""
+        },
+        {
+          "name": "SBI Green Marathon S7 | Chennai",
+          "city": "Chennai",
+          "date": "2027-02-28",
+          "link": "https://www.district.in/events/sbi-green-marathon-s7--chennai-buy-tickets",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
+          "name": "Azuraps TN Marathon 2027 - 6th Edition - Run for a Healthier Tomorrow",
+          "city": "Chennai",
+          "date": "2027-02-28",
+          "link": "https://registrations.indiarunning.com/azurapstnmarathon20276theditionrunforahealthiertomorrow-46068",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
+          "name": "VELACHERY WOMEN'S DAY RUN",
+          "city": "Chennai",
+          "date": "2027-03-14",
+          "link": "https://registrations.indiarunning.com/velachery_womens_day_run_17364",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
+          "name": "OOTYULTRA",
+          "city": "Ooty",
+          "date": "2027-03-21",
+          "link": "https://ootyultra.com/",
+          "status": "",
+          "dateNote": "",
+          "note": "15K to 90K trail ultra"
         }
       ]
     },
@@ -147,6 +228,15 @@
           "dateNote": "[TO CONFIRM] date from the AIMS race calendar; the official site does not show it yet",
           "link": "",
           "status": "",
+          "note": ""
+        },
+        {
+          "name": "DentCare Muvattupuzha Marathon 2027",
+          "city": "Muvattupuzha",
+          "date": "2027-02-07",
+          "link": "https://www.district.in/events/dentcare-muvattupuzha-marathon-2027-feb6-2027-buy-tickets",
+          "status": "",
+          "dateNote": "",
           "note": ""
         }
       ]

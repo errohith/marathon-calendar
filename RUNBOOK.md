@@ -41,3 +41,12 @@ Pushing that file to the `main` branch of the GitHub repo makes Vercel redeploy 
 
 Keep the four regions in that order even if one is empty. The page sorts by date, hides past dates,
 shows "No upcoming events found" for an empty region, and builds the Open items list itself.
+
+## Where to look (discovery; always confirm on the official or registration page)
+
+- Tamil Nadu needs a city-by-city sweep: indiarunning.com/city/Chennai (registration platform), nextlap.in/city/<city>
+  for chennai, coimbatore, madurai, erode, ooty, trichy, salem, tiruppur, vellore, tirunelveli, pondicherry, and the
+  District "fitness-events-in-chennai-book-tickets" page. Organiser sites seen: novarace.in, battlegroundindia.com,
+  tickets.kynhood.com, ootyultra.com, racesregistrations.com.
+- AIMS calendar (aims-worldrunning.org/countries/3.html) for the big annual races.
+- The site shows 5 rows per page per region, so long lists are fine.

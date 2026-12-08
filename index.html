@@ -78,6 +78,12 @@
   .reg.closed { background:transparent; color:var(--muted); border:1px solid var(--line); }
   .host { display:block; color:var(--muted); font-size:.75rem; margin-top:4px; max-width:240px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
   .none { color:var(--muted); font-style:italic; }
+  .pager { display:flex; justify-content:space-between; align-items:center; gap:10px; padding:10px 14px; border-top:1px solid var(--line); background:var(--soft); font-size:.88rem; }
+  .pager button { font:inherit; font-size:.85rem; padding:6px 12px; border-radius:999px; border:1px solid var(--line); background:var(--card); color:var(--text); cursor:pointer; }
+  .pager button:disabled { opacity:.4; cursor:default; }
+  .pager .dots { display:flex; gap:4px; }
+  .pager .dots button { min-width:32px; padding:6px 8px; }
+  .pager .dots button[aria-current="true"] { background:var(--brand-2); border-color:var(--brand-2); color:#fff; }
   .empty { padding:18px; margin:0; }
   .open { background:var(--card); border:1px dashed var(--line); border-radius:var(--radius); padding:16px 20px; }
   .open h2 { font-size:1.05rem; margin-bottom:8px; }
@@ -142,6 +148,8 @@ const daysTo = d => Math.round((new Date(d + "T00:00:00") - new Date(todayStr + 
 const horizon = (() => { const [y, m, d] = todayStr.split("-"); return `${+y + 1}-${m}-${d}`; })();
 
 let DATA = null, region = "all", query = "";
+const PAGE_SIZE = 5;
+const pages = {};
 
 function rowHtml(e) {
   const tbc = !!e.dateNote;
@@ -181,9 +189,19 @@ function render() {
     if (region !== "all" && region !== slug(r.name)) continue;
     const evs = q ? all.filter(e => (e.name + " " + e.city).toLowerCase().includes(q)) : all;
     if (q && !evs.length) continue;
-    html += `<section class="region" id="${slug(r.name)}"><div class="region-head"><h2>${esc(r.name)}</h2><span class="count">${evs.length} race${evs.length === 1 ? "" : "s"}</span></div><div class="card">`;
+    html += `<section class="region" id="${slug(r.name)}"><div class="region-head"><h2>${esc(r.name)}</h2><span class="count">${evs.length} race${evs.length === 1 ? "" : "s"}${evs.length > PAGE_SIZE ? ` · page ${Math.min(pages[slug(r.name)] || 1, Math.ceil(evs.length / PAGE_SIZE))} of ${Math.ceil(evs.length / PAGE_SIZE)}` : ""}</span></div><div class="card">`;
+    const id = slug(r.name);
+    const total = Math.max(1, Math.ceil(evs.length / PAGE_SIZE));
+    const pg = Math.min(pages[id] || 1, total);
+    pages[id] = pg;
+    const shown = evs.slice((pg - 1) * PAGE_SIZE, pg * PAGE_SIZE);
+    let pager = "";
+    if (total > 1) {
+      const dots = Array.from({ length: total }, (_, i) => `<button data-region="${id}" data-page="${i + 1}" aria-current="${i + 1 === pg}">${i + 1}</button>`).join("");
+      pager = `<div class="pager"><button data-region="${id}" data-page="${pg - 1}" ${pg === 1 ? "disabled" : ""}>‹ Prev</button><div class="dots">${dots}</div><button data-region="${id}" data-page="${pg + 1}" ${pg === total ? "disabled" : ""}>Next ›</button></div>`;
+    }
     html += evs.length
-      ? `<table><thead><tr><th>Name</th><th>City</th><th>Register link</th></tr></thead><tbody>${evs.map(rowHtml).join("")}</tbody></table>`
+      ? `<table><thead><tr><th>Name</th><th>City</th><th>Register link</th></tr></thead><tbody>${shown.map(rowHtml).join("")}</tbody></table>${pager}`
       : `<p class="none empty">No upcoming events found</p>`;
     html += `</div></section>`;
   }
@@ -216,7 +234,13 @@ document.getElementById("chips").addEventListener("click", ev => {
   document.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", String(c === b)));
   render();
 });
-document.getElementById("q").addEventListener("input", ev => { query = ev.target.value; render(); });
+document.getElementById("q").addEventListener("input", ev => { query = ev.target.value; for (const k in pages) pages[k] = 1; render(); });
+document.getElementById("content").addEventListener("click", ev => {
+  const b = ev.target.closest(".pager button"); if (!b || b.disabled) return;
+  pages[b.dataset.region] = +b.dataset.page;
+  render();
+  document.getElementById(b.dataset.region)?.scrollIntoView({ block: "start" });
+});
 
 document.getElementById("share").addEventListener("click", async () => {
   const btn = document.getElementById("share");
