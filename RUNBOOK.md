@@ -42,11 +42,26 @@ Pushing that file to the `main` branch of the GitHub repo makes Vercel redeploy 
 Keep the four regions in that order even if one is empty. The page sorts by date, hides past dates,
 shows "No upcoming events found" for an empty region, and builds the Open items list itself.
 
+## City-by-city sweep (every run, every city below)
+
+Search each city on its own; do not stop at a region-level search.
+- Bengaluru: Bengaluru city, Whitefield, Electronic City, Hosur Road/NICE Road, Nandi Hills.
+- Tamil Nadu: Chennai, Coimbatore, Madurai, Tiruchirappalli (Trichy), Salem, Tiruppur, Erode, Vellore, Tirunelveli,
+  Thoothukudi, Thanjavur, Karur, Namakkal, Dindigul, Kanyakumari/Nagercoil, Hosur, Krishnagiri, Ooty/Nilgiris,
+  Kodaikanal, Yercaud, Puducherry/Auroville.
+- Kerala: Kochi/Ernakulam, Thiruvananthapuram, Kozhikode, Thrissur, Kannur, Kollam, Kottayam, Alappuzha, Palakkad,
+  Malappuram, Muvattupuzha, Munnar/Idukki, Vagamon, Wayanad.
+- Other states (well-known races): Mumbai, Thane, Navi Mumbai, Pune, Delhi/New Delhi, Gurugram, Noida, Hyderabad,
+  Kolkata, Ahmedabad, Vadodara, Jaipur, Goa, Indore, Bhopal, Chandigarh, Visakhapatnam, Mysuru, Mangaluru, Leh/Ladakh.
+
+For every city, check at least: indiarunning.com/city/<City> (where the city has a page) and its search,
+nextlap.in/city/<city>, district.in fitness/running listings for that city, and a web search
+"<city> marathon OR half marathon OR 10K run <current year> <next year> registration".
+
 ## Where to look (discovery; always confirm on the official or registration page)
 
-- Tamil Nadu needs a city-by-city sweep: indiarunning.com/city/Chennai (registration platform), nextlap.in/city/<city>
-  for chennai, coimbatore, madurai, erode, ooty, trichy, salem, tiruppur, vellore, tirunelveli, pondicherry, and the
-  District "fitness-events-in-chennai-book-tickets" page. Organiser sites seen: novarace.in, battlegroundindia.com,
-  tickets.kynhood.com, ootyultra.com, racesregistrations.com.
+- Registration platforms: registrations.indiarunning.com, district.in, procam.in portals, racesregistrations.com,
+  novarace.in, battlegroundindia.com, tickets.kynhood.com, mysamay.in, ifinish.in, each race's own site.
 - AIMS calendar (aims-worldrunning.org/countries/3.html) for the big annual races.
+- Aggregators (fatmarathoner.com, nextlap.in, finishers.com, worldsmarathons.com) are for discovery only, never a source.
 - The site shows 5 rows per page per region, so long lists are fine.
