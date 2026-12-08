@@ -1,0 +1,43 @@
+{
+  "updated": "2026-12-08",
+  "regions": [
+    {
+      "name": "Bengaluru",
+      "events": [
+        {"name": "Thump Celebration Bengaluru | Half Marathon and 10K Run 2026", "city": "Bengaluru", "date": "2026-12-20", "link": "https://www.district.in/events/thump-celebration-bengaluru-12-marathon-and-10k-run-2026-dec19-2026-buy-tickets", "status": ""},
+        {"name": "Times Internet Half Marathon | Bengaluru", "city": "Bengaluru", "date": "2026-12-20", "link": "https://www.district.in/events/times-internet-half-marathon--bangalore-buy-tickets", "status": ""},
+        {"name": "Empire Heritage Walk | Run 2027", "city": "Bengaluru", "date": "2027-01-17", "dateNote": "[TO CONFIRM] official page shows both 16 and 17 Jan 2027", "link": "https://www.district.in/events/empire-heritage-walk-run-pedal-2027-jan16-2027-buy-tickets", "status": ""},
+        {"name": "The Unity Ultra Run", "city": "Bengaluru", "date": "2027-01-31", "link": "https://www.district.in/events/the-unity-ultra-run-jan31-2027-buy-tickets", "status": ""},
+        {"name": "TCS World 10K Bengaluru", "city": "Bengaluru", "date": "2027-04-25", "link": "", "status": "", "note": "Official site lists the date; 2027 registration link not yet published"}
+      ]
+    },
+    {
+      "name": "Tamil Nadu",
+      "events": [
+        {"name": "Walkaroo Coimbatore Marathon 2026", "city": "Coimbatore", "date": "2026-12-20", "link": "https://register.coimbatoremarathon.com/", "status": ""},
+        {"name": "Freshworks Chennai Marathon 2027", "city": "Chennai", "date": "2027-01-03", "link": "https://www.thechennaimarathon.com/", "status": "closed"},
+        {"name": "Auroville Marathon 2027", "city": "Auroville", "date": "2027-02-14", "link": "https://racesregistrations.com/event/610", "status": ""},
+        {"name": "World Women's Day Run – Namma Chennai 2027", "city": "Chennai", "date": "2027-03-21", "link": "https://www.district.in/events/world-womens-day-run-namma-chennai-2027-mar20-2027-buy-tickets", "status": ""}
+      ]
+    },
+    {
+      "name": "Kerala",
+      "events": [
+        {"name": "Vayalada Ultra", "city": "Balussery, Kozhikode", "date": "2026-12-14", "dateNote": "[TO CONFIRM] date seen only on a calendar site", "link": "", "status": ""},
+        {"name": "Kozhikode Marathon", "city": "Kozhikode", "date": "2026-12-20", "dateNote": "[TO CONFIRM] date seen only on a calendar site", "link": "", "status": ""},
+        {"name": "Climate Awareness Run India 2027 | Kochi", "city": "Kochi", "date": "2027-01-17", "link": "https://www.district.in/events/climate-awareness-run-india-2027-kochi-jan16-2027-buy-tickets", "status": ""},
+        {"name": "Federal Bank Kochi Marathon 2027", "city": "Kochi", "date": "2027-02-14", "link": "https://www.district.in/events/federal-bank-kochi-marathon-2027-buy-tickets", "status": ""}
+      ]
+    },
+    {
+      "name": "Other states",
+      "events": [
+        {"name": "Tata Steel World 25K Kolkata", "city": "Kolkata", "date": "2026-12-20", "link": "https://tatasteelworld25k.procam.in/", "status": ""},
+        {"name": "Tata Mumbai Marathon", "city": "Mumbai", "date": "2027-01-17", "link": "https://tatamumbaimarathon.procam.in/", "status": ""},
+        {"name": "IEM - UEM Kolkata Marathon 2027", "city": "Kolkata", "date": "2027-02-21", "link": "https://www.district.in/events/iem---uem-kolkata-marathon-2027-buy-tickets", "status": ""},
+        {"name": "New Delhi Marathon", "city": "New Delhi", "date": "2027-02-28", "dateNote": "[TO CONFIRM] official site gives no date; calendar sites say end of February 2027", "link": "", "status": ""},
+        {"name": "Chase Delhi Half marathon 2027", "city": "Delhi (Dwarka)", "date": "2027-03-14", "link": "https://www.district.in/events/chase-delhi-half-marathon-2027-mar14-2027-buy-tickets", "status": ""}
+      ]
+    }
+  ]
+}
