@@ -60,8 +60,16 @@ nextlap.in/city/<city>, district.in fitness/running listings for that city, and 
 
 ## Where to look (discovery; always confirm on the official or registration page)
 
+- FIRST check RacesIndia state pages, which list small-town races with their own domains:
+  racesindia.com/races/india/tamil-nadu, /kerala, /karnataka, /maharashtra, /delhi, /telangana, /west-bengal
+  (open every page with ?page=2, ?page=3 ... until no new races). Open each race page to get its official site,
+  then confirm on that site. Also check greenmarathon.in (SBI Green Marathon city editions).
+- For every Tamil Nadu district (all 38) and every Kerala district (all 14), web search
+  "<district or town> marathon <this year> <next year>" and "<town> half marathon 10K run registration".
+  Small-town races (for example Udumalpet, Konganapuram, Karimangalam, Ranipet, Peravoor) often have only
+  their own .in/.com site or a MyRace (reg.myraceindia.com) / NovaRace form.
 - Registration platforms: registrations.indiarunning.com, district.in, procam.in portals, racesregistrations.com,
-  novarace.in, battlegroundindia.com, tickets.kynhood.com, mysamay.in, ifinish.in, each race's own site.
+  novarace.in, reg.myraceindia.com, konfhub.com, tesports.in, battlegroundindia.com, tickets.kynhood.com, mysamay.in, ifinish.in, each race's own site.
 - AIMS calendar (aims-worldrunning.org/countries/3.html) for the big annual races.
 - Aggregators (fatmarathoner.com, nextlap.in, finishers.com, worldsmarathons.com) are for discovery only, never a source.
 - The site shows 5 rows per page per region, so long lists are fine.
