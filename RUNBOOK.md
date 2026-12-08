@@ -9,14 +9,17 @@ Pushing that file to the `main` branch of the GitHub repo makes Vercel redeploy 
 - Regions, in this order: Bengaluru; Tamil Nadu (Chennai, Coimbatore, Madurai, Tiruppur, Trichy, Salem and any other city);
   Kerala (Kochi, Thiruvananthapuram, Kozhikode and any other city); Other states (well-known marathons such as Mumbai,
   Delhi, Hyderabad, Kolkata, Pune, Ladakh).
-- Only events whose race day is after today. Full marathons, half marathons, 10K and ultra events.
+- Window: events whose race day is after today and no more than 12 months ahead (the page hides anything outside it).
+  Full marathons, half marathons, 10K and ultra events.
+- For big annual races whose next date is not on the official site yet, you may list them with the date from the AIMS calendar
+  (aims-worldrunning.org/countries/3.html) and a dateNote starting with [TO CONFIRM]. Replace it once the official site confirms.
 - A fact is only what the event's official website or official registration page says (race site, District, MyRaceIndia,
   Ticketgenie, Procam portal, racesregistrations, etc.). Calendar/blog/news sites can be used to discover events, never as the source.
 - Use the event name exactly as the official page writes it, sponsor included. Never invent a name, city, date or link.
 - No official registration link: leave `link` empty (the site shows "no link found").
 - Date or city not confirmed on an official page: set `dateNote` starting with `[TO CONFIRM]`.
 - Registration closed or sold out: keep the event and set `status` to `"closed"`.
-- No duplicates. Note: Townscript has shut down, so Townscript links are no longer valid.
+- Set dateNote to "" once a date is confirmed. No duplicates. Note: Townscript has shut down, so Townscript links are no longer valid.
 
 ## events.json format
 
@@ -26,7 +29,8 @@ Pushing that file to the `main` branch of the GitHub repo makes Vercel redeploy 
   "regions": [
     { "name": "Bengaluru", "events": [
       { "name": "...", "city": "...", "date": "YYYY-MM-DD", "link": "https://... or empty",
-        "status": "" or "closed", "dateNote": "optional, starts with [TO CONFIRM]" }
+        "status": "" or "closed", "dateNote": "optional, starts with [TO CONFIRM]",
+        "note": "optional short fact from the official page, e.g. registrations opening soon" }
     ]},
     { "name": "Tamil Nadu", "events": [] },
     { "name": "Kerala", "events": [] },

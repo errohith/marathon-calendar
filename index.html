@@ -4,103 +4,224 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Upcoming Marathons in India</title>
-<meta name="description" content="Upcoming marathons, half marathons, 10K and ultra runs in Bengaluru, Tamil Nadu, Kerala and across India, with official registration links. Updated daily.">
+<meta name="description" content="Marathons, half marathons, 10K and ultra runs in Bengaluru, Tamil Nadu, Kerala and across India for the next 12 months, with official registration links. Updated daily.">
 <meta property="og:title" content="Upcoming Marathons in India">
-<meta property="og:description" content="Race calendar with official registration links. Updated daily.">
+<meta property="og:description" content="Race calendar for the next 12 months with official registration links. Updated daily.">
+<meta name="theme-color" content="#0f3d33">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='16' fill='%230f3d33'/><path d='M9 21l5-10 4 6 2-3 3 7z' fill='%23f2c14e'/></svg>">
 <style>
-  :root { --bg:#f7f7f5; --card:#fff; --text:#1c1c1a; --muted:#6b6b66; --line:#e4e4df; --accent:#1f6f5c; --warn:#9a5b00; }
+  :root {
+    --bg:#f4f3ef; --card:#ffffff; --text:#1b1c1a; --muted:#686a64; --line:#e3e2dc;
+    --brand-2:#1f6f5c; --accent:#f2c14e; --soft:#e7f1ed;
+    --warn-bg:#fff4dc; --warn:#8a5a00; --closed-bg:#fde8e6; --closed:#a2332a;
+    --radius:14px; --shadow:0 1px 2px rgba(0,0,0,.04), 0 6px 20px rgba(0,0,0,.05);
+  }
   @media (prefers-color-scheme: dark) {
-    :root { --bg:#151514; --card:#1e1e1c; --text:#ececea; --muted:#a0a09a; --line:#33332f; --accent:#5cc3a6; --warn:#e0a54a; }
+    :root {
+      --bg:#121412; --card:#1b1e1b; --text:#ecece8; --muted:#a3a59e; --line:#2e322e;
+      --brand-2:#3fa587; --soft:#1d2b27;
+      --warn-bg:#3a2e14; --warn:#f0c46a; --closed-bg:#3b1d1a; --closed:#f19a91;
+      --shadow:none;
+    }
   }
   * { box-sizing:border-box; }
-  body { margin:0; font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); }
-  main { max-width:960px; margin:0 auto; padding:24px 16px 64px; }
-  header { display:flex; flex-wrap:wrap; gap:12px; align-items:flex-end; justify-content:space-between; margin-bottom:20px; }
-  h1 { margin:0; font-size:1.6rem; }
-  .sub { color:var(--muted); font-size:.9rem; margin-top:4px; }
-  button { font:inherit; padding:8px 14px; border-radius:8px; border:1px solid var(--line); background:var(--card); color:var(--text); cursor:pointer; }
-  button:hover { border-color:var(--accent); }
-  nav { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:16px; }
-  nav a { font-size:.9rem; color:var(--accent); text-decoration:none; padding:4px 10px; border:1px solid var(--line); border-radius:999px; background:var(--card); }
-  section { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; margin-bottom:20px; }
-  h2 { margin:0 0 12px; font-size:1.2rem; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; font:16px/1.5 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); }
+
+  .hero { background:linear-gradient(135deg,#0f3d33 0%,#1f6f5c 60%,#2f8f74 100%); color:#fff; }
+  .hero-in { max-width:1040px; margin:0 auto; padding:36px 20px 28px; }
+  .hero-top { display:flex; justify-content:space-between; align-items:flex-start; gap:16px; flex-wrap:wrap; }
+  .eyebrow { text-transform:uppercase; letter-spacing:.12em; font-size:.75rem; opacity:.8; }
+  h1 { margin:6px 0 6px; font-size:clamp(1.7rem,4vw,2.4rem); line-height:1.15; }
+  .lede { margin:0; opacity:.88; max-width:560px; }
+  .share { font:inherit; font-weight:600; padding:10px 16px; border-radius:999px; border:0; background:var(--accent); color:#1b1c1a; cursor:pointer; }
+  .share:hover { filter:brightness(1.05); }
+  .stats { display:flex; gap:12px; flex-wrap:wrap; margin-top:22px; }
+  .stat { background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.18); border-radius:12px; padding:10px 14px; min-width:120px; }
+  .stat b { display:block; font-size:1.35rem; }
+  .stat span { font-size:.8rem; opacity:.85; }
+
+  .bar { position:sticky; top:0; z-index:5; background:var(--bg); border-bottom:1px solid var(--line); }
+  .bar-in { max-width:1040px; margin:0 auto; padding:12px 20px; display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+  .search { flex:1 1 220px; padding:10px 14px; border-radius:999px; border:1px solid var(--line); background:var(--card); color:var(--text); font:inherit; }
+  .chips { display:flex; gap:6px; flex-wrap:wrap; }
+  .chip { font:inherit; font-size:.88rem; padding:7px 12px; border-radius:999px; border:1px solid var(--line); background:var(--card); color:var(--text); cursor:pointer; }
+  .chip[aria-pressed="true"] { background:var(--brand-2); border-color:var(--brand-2); color:#fff; }
+  .chip .n { opacity:.7; margin-left:5px; }
+
+  main { max-width:1040px; margin:0 auto; padding:20px 20px 64px; }
+  section.region { margin-bottom:28px; scroll-margin-top:70px; }
+  .region-head { display:flex; align-items:baseline; gap:10px; margin:0 0 10px; }
+  h2 { margin:0; font-size:1.25rem; }
+  .count { color:var(--muted); font-size:.9rem; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); overflow:hidden; }
   table { width:100%; border-collapse:collapse; }
-  th, td { text-align:left; padding:10px 8px; border-top:1px solid var(--line); vertical-align:top; }
-  th { border-top:none; font-size:.8rem; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); }
-  .date { display:block; color:var(--muted); font-size:.85rem; }
-  .flag { color:var(--warn); font-size:.85rem; }
-  a.reg { color:var(--accent); word-break:break-word; }
-  .closed { color:var(--warn); font-weight:600; margin-left:6px; }
+  th { text-align:left; font-size:.72rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); padding:12px 14px; background:var(--soft); }
+  td { padding:14px; border-top:1px solid var(--line); vertical-align:middle; }
+  tbody tr:first-child td { border-top:0; }
+  tbody tr:hover { background:color-mix(in srgb,var(--soft) 50%,transparent); }
+  .ev { display:flex; gap:14px; align-items:center; }
+  .cal { flex:0 0 54px; text-align:center; border-radius:10px; border:1px solid var(--line); overflow:hidden; background:var(--card); }
+  .cal .m { background:var(--brand-2); color:#fff; font-size:.68rem; font-weight:700; letter-spacing:.08em; padding:2px 0; }
+  .cal .d { font-size:1.25rem; font-weight:700; line-height:1.4; }
+  .cal.tbc .m { background:var(--warn); }
+  .ev-name { font-weight:600; }
+  .meta { color:var(--muted); font-size:.85rem; margin-top:2px; }
+  .mcity { display:none; }
+  .tag { display:inline-block; font-size:.75rem; font-weight:600; padding:2px 8px; border-radius:999px; margin:4px 6px 0 0; }
+  .tag.tbc { background:var(--warn-bg); color:var(--warn); cursor:help; }
+  .tag.closed { background:var(--closed-bg); color:var(--closed); }
+  .tag.soon { background:var(--soft); color:var(--brand-2); }
+  td.city { white-space:nowrap; }
+  .reg { display:inline-flex; align-items:center; gap:6px; padding:8px 14px; border-radius:999px; background:var(--brand-2); color:#fff; text-decoration:none; font-weight:600; font-size:.9rem; white-space:nowrap; }
+  .reg:hover { filter:brightness(1.08); }
+  .reg.closed { background:transparent; color:var(--muted); border:1px solid var(--line); }
+  .host { display:block; color:var(--muted); font-size:.75rem; margin-top:4px; max-width:240px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
   .none { color:var(--muted); font-style:italic; }
-  ul { margin:0; padding-left:20px; }
-  footer { color:var(--muted); font-size:.8rem; }
-  @media (max-width:560px) { th:nth-child(2), td:nth-child(2) { width:28%; } td { padding:8px 4px; } }
+  .empty { padding:18px; margin:0; }
+  .open { background:var(--card); border:1px dashed var(--line); border-radius:var(--radius); padding:16px 20px; }
+  .open h2 { font-size:1.05rem; margin-bottom:8px; }
+  .open ul { margin:0; padding-left:20px; color:var(--muted); }
+  footer { color:var(--muted); font-size:.82rem; margin-top:24px; }
+
+  @media (max-width:680px) {
+    thead { display:none; }
+    table, tbody, tr, td { display:block; width:100%; }
+    tbody tr { padding:12px 14px; border-top:1px solid var(--line); }
+    tbody tr:first-child { border-top:0; }
+    td, tbody tr:first-child td { padding:0; border:0; }
+    td.city { display:none; }
+    .mcity { display:inline; }
+    td.link { margin:10px 0 0 68px; width:auto; }
+    .host { max-width:none; }
+  }
 </style>
 </head>
 <body>
-<main>
-  <header>
-    <div>
-      <h1>Upcoming Marathons in India</h1>
-      <div class="sub" id="updated">Loading…</div>
+<header class="hero">
+  <div class="hero-in">
+    <div class="hero-top">
+      <div>
+        <div class="eyebrow">Race calendar · next 12 months</div>
+        <h1>Upcoming Marathons in India</h1>
+        <p class="lede">Full and half marathons, 10K and ultra runs in Bengaluru, Tamil Nadu, Kerala and India's big city races, with official registration links. Updated every morning.</p>
+      </div>
+      <button class="share" id="share" type="button">Share this page</button>
     </div>
-    <button id="share" type="button">Share this page</button>
-  </header>
-  <nav id="nav"></nav>
-  <div id="content"></div>
-  <section id="open-items" hidden>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<div class="bar">
+  <div class="bar-in">
+    <input class="search" id="q" type="search" placeholder="Search a race or city" aria-label="Search a race or city">
+    <div class="chips" id="chips"></div>
+  </div>
+</div>
+
+<main>
+  <div id="content"><p class="none">Loading…</p></div>
+  <div class="open" id="open-items" hidden>
     <h2>Open items</h2>
     <ul id="open-list"></ul>
-  </section>
+  </div>
   <footer>
-    Facts come only from each event's official website or official registration page. Always check the official page before you register.
-    Rows marked [TO CONFIRM] have a date or city that no official page confirms yet.
+    Facts come only from each event's official website or official registration page. Check the official page before you register.
+    TO CONFIRM means no official page confirms the date or city yet. "No link found" means there is no official registration page yet.
+    <span id="updated"></span>
   </footer>
 </main>
+
 <script>
-const fmt = d => new Date(d + "T00:00:00").toLocaleDateString("en-IN", { weekday:"short", day:"numeric", month:"short", year:"numeric" });
-const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+const MONTHS = ["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"];
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
 const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+const longDate = d => new Date(d + "T00:00:00").toLocaleDateString("en-IN", { weekday:"short", day:"numeric", month:"short", year:"numeric" });
+const todayStr = new Date().toLocaleDateString("en-CA", { timeZone:"Asia/Kolkata" });
+const daysTo = d => Math.round((new Date(d + "T00:00:00") - new Date(todayStr + "T00:00:00")) / 86400000);
+const horizon = (() => { const [y, m, d] = todayStr.split("-"); return `${+y + 1}-${m}-${d}`; })();
+
+let DATA = null, region = "all", query = "";
+
+function rowHtml(e) {
+  const tbc = !!e.dateNote;
+  const parts = (e.date || "").split("-");
+  const cal = e.date
+    ? `<div class="cal ${tbc ? "tbc" : ""}"><div class="m">${MONTHS[+parts[1] - 1]}</div><div class="d">${tbc ? "?" : +parts[2]}</div></div>`
+    : `<div class="cal tbc"><div class="m">TBC</div><div class="d">?</div></div>`;
+  const left = e.date ? daysTo(e.date) : null;
+  const when = !e.date ? "Date not announced"
+    : tbc ? `Expected around ${longDate(e.date)}`
+    : `${longDate(e.date)} · in ${left} day${left === 1 ? "" : "s"}`;
+  const tags = [
+    tbc ? `<span class="tag tbc" title="${esc(e.dateNote)}">TO CONFIRM</span>` : "",
+    e.status === "closed" ? `<span class="tag closed">Registration closed</span>` : "",
+    e.note ? `<span class="tag soon">${esc(e.note)}</span>` : "",
+  ].join("");
+  let link;
+  if (e.link) {
+    const host = e.link.replace(/^https?:\/\//, "").replace(/\/$/, "");
+    const closed = e.status === "closed";
+    link = `<a class="reg ${closed ? "closed" : ""}" href="${esc(e.link)}" target="_blank" rel="noopener">${closed ? "Official page" : "Register"} ↗</a><span class="host">${esc(host)}${closed ? " · closed" : ""}</span>`;
+  } else {
+    link = `<span class="none">no link found</span>`;
+  }
+  return `<tr><td><div class="ev">${cal}<div><div class="ev-name">${esc(e.name)}</div><div class="meta">${esc(when)}<span class="mcity"> · ${esc(e.city)}</span></div>${tags ? `<div>${tags}</div>` : ""}</div></div></td><td class="city">${esc(e.city)}</td><td class="link">${link}</td></tr>`;
+}
+
+const inWindow = e => !e.date || (e.date > todayStr && e.date <= horizon);
+
+function render() {
+  const q = query.trim().toLowerCase();
+  let html = "";
+  const open = [];
+  for (const r of DATA.regions) {
+    const all = r.events.filter(inWindow).sort((a, b) => (a.date || "9999").localeCompare(b.date || "9999"));
+    for (const e of all) if (e.dateNote || !e.link) open.push(`${esc(e.name)} (${esc(r.name)}): ${[e.dateNote ? "[TO CONFIRM]" : "", !e.link ? "no link found" : ""].filter(Boolean).join("; ")}`);
+    if (region !== "all" && region !== slug(r.name)) continue;
+    const evs = q ? all.filter(e => (e.name + " " + e.city).toLowerCase().includes(q)) : all;
+    if (q && !evs.length) continue;
+    html += `<section class="region" id="${slug(r.name)}"><div class="region-head"><h2>${esc(r.name)}</h2><span class="count">${evs.length} race${evs.length === 1 ? "" : "s"}</span></div><div class="card">`;
+    html += evs.length
+      ? `<table><thead><tr><th>Name</th><th>City</th><th>Register link</th></tr></thead><tbody>${evs.map(rowHtml).join("")}</tbody></table>`
+      : `<p class="none empty">No upcoming events found</p>`;
+    html += `</div></section>`;
+  }
+  document.getElementById("content").innerHTML = html || `<p class="none">No races match “${esc(query)}”.</p>`;
+  document.getElementById("open-list").innerHTML = open.map(o => `<li>${o}</li>`).join("");
+  document.getElementById("open-items").hidden = !open.length || !!q || region !== "all";
+}
 
 fetch("data/events.json", { cache: "no-store" }).then(r => r.json()).then(data => {
-  document.getElementById("updated").textContent = "Last updated " + fmt(data.updated) + " · sorted by race date";
-  const today = new Date().toISOString().slice(0, 10);
-  const open = [];
-  let html = "", nav = "";
-  for (const region of data.regions) {
-    const events = region.events.filter(e => !e.date || e.date > today).sort((a, b) => (a.date || "9999").localeCompare(b.date || "9999"));
-    const id = slug(region.name);
-    nav += `<a href="#${id}">${esc(region.name)}</a>`;
-    html += `<section id="${id}"><h2>${esc(region.name)}</h2>`;
-    if (!events.length) { html += `<p class="none">No upcoming events found</p></section>`; continue; }
-    html += `<table><thead><tr><th>Name</th><th>City</th><th>Register link</th></tr></thead><tbody>`;
-    for (const e of events) {
-      const flag = e.dateNote ? `<span class="flag">${esc(e.dateNote)}</span>` : "";
-      const link = e.link
-        ? `<a class="reg" href="${esc(e.link)}" target="_blank" rel="noopener">${esc(e.link.replace(/^https?:\/\//, "").replace(/\/$/, ""))}</a>`
-        : `<span class="none">no link found</span>`;
-      const closed = e.status === "closed" ? `<span class="closed">closed</span>` : "";
-      html += `<tr><td>${esc(e.name)}<span class="date">${e.date ? fmt(e.date) : ""}</span>${flag}</td><td>${esc(e.city)}</td><td>${link}${closed}</td></tr>`;
-      if (e.dateNote || !e.link) {
-        const why = [e.dateNote ? "date or city [TO CONFIRM]" : "", !e.link ? "no link found" : ""].filter(Boolean).join("; ");
-        open.push(`${esc(e.name)} (${esc(region.name)}): ${why}`);
-      }
-    }
-    html += `</tbody></table></section>`;
-  }
-  document.getElementById("nav").innerHTML = nav;
-  document.getElementById("content").innerHTML = html;
-  if (open.length) {
-    document.getElementById("open-list").innerHTML = open.map(o => `<li>${o}</li>`).join("");
-    document.getElementById("open-items").hidden = false;
-  }
+  DATA = data;
+  const upcoming = data.regions.flatMap(r => r.events.map(e => ({ ...e, region: r.name }))).filter(inWindow);
+  const next = upcoming.filter(e => e.date && !e.dateNote).sort((a, b) => a.date.localeCompare(b.date))[0];
+  const withLink = upcoming.filter(e => e.link && e.status !== "closed").length;
+  const short = s => s.length > 30 ? s.slice(0, 28) + "…" : s;
+  document.getElementById("stats").innerHTML =
+    `<div class="stat"><b>${upcoming.length}</b><span>races in the next 12 months</span></div>` +
+    `<div class="stat"><b>${withLink}</b><span>open register links</span></div>` +
+    (next ? `<div class="stat"><b>${daysTo(next.date)} days</b><span>to ${esc(short(next.name))}</span></div>` : "") +
+    `<div class="stat"><b>${new Date(data.updated + "T00:00:00").toLocaleDateString("en-IN", { day:"numeric", month:"short" })}</b><span>last updated</span></div>`;
+  document.getElementById("chips").innerHTML =
+    `<button class="chip" data-r="all" aria-pressed="true">All<span class="n">${upcoming.length}</span></button>` +
+    data.regions.map(r => `<button class="chip" data-r="${slug(r.name)}" aria-pressed="false">${esc(r.name)}<span class="n">${upcoming.filter(e => e.region === r.name).length}</span></button>`).join("");
+  document.getElementById("updated").textContent = ` Last updated ${longDate(data.updated)}.`;
+  render();
 }).catch(() => { document.getElementById("content").innerHTML = '<p class="none">Could not load the race list.</p>'; });
+
+document.getElementById("chips").addEventListener("click", ev => {
+  const b = ev.target.closest(".chip"); if (!b) return;
+  region = b.dataset.r;
+  document.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", String(c === b)));
+  render();
+});
+document.getElementById("q").addEventListener("input", ev => { query = ev.target.value; render(); });
 
 document.getElementById("share").addEventListener("click", async () => {
   const btn = document.getElementById("share");
-  const data = { title: document.title, url: location.href };
   try {
-    if (navigator.share) { await navigator.share(data); return; }
+    if (navigator.share) { await navigator.share({ title: document.title, text: "Upcoming marathons in India with official register links", url: location.href }); return; }
     await navigator.clipboard.writeText(location.href);
     btn.textContent = "Link copied";
     setTimeout(() => btn.textContent = "Share this page", 2000);
