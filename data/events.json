@@ -1,9 +1,36 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "regions": [
     {
       "name": "Bengaluru",
       "events": [
+        {
+          "name": "Bengaluru Chapter, BigFoot Backyard Ultra Series",
+          "city": "Bengaluru (Kanakapura Road)",
+          "date": "2026-12-12",
+          "link": "https://bigfootadventuresindia.com/chapters/bengaluru/",
+          "status": "closed",
+          "dateNote": "",
+          "note": ""
+        },
+        {
+          "name": "Lions Club Vision Run 2026",
+          "city": "Bengaluru (HSR Layout)",
+          "date": "2026-12-12",
+          "link": "https://www.novarace.in/events/lions-club-vision-run-2026",
+          "status": "closed",
+          "dateNote": "",
+          "note": ""
+        },
+        {
+          "name": "The Sarjapura Run 2026",
+          "city": "Bengaluru (Sarjapura)",
+          "date": "2026-12-13",
+          "link": "https://www.novarace.in/events/the-sarjapura-run-2026",
+          "status": "closed",
+          "dateNote": "",
+          "note": ""
+        },
         {
           "name": "Thump Celebration Bengaluru | Half Marathon and 10K Run 2026",
           "city": "Bengaluru",
@@ -23,13 +50,49 @@
           "note": ""
         },
         {
+          "name": "Bengaluru Corporate Wellness Run",
+          "city": "Bengaluru",
+          "date": "2027-01-10",
+          "link": "https://registrations.indiarunning.com/bengaluru_corporate_wellness_run_2026_27940",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
           "name": "Empire Heritage Walk | Run 2027",
           "city": "Bengaluru",
           "date": "2027-01-17",
           "dateNote": "[TO CONFIRM] official page shows both 16 and 17 Jan 2027",
           "link": "https://www.district.in/events/empire-heritage-walk-run-pedal-2027-jan16-2027-buy-tickets",
           "status": "",
+          "note": "Includes 10K and 21K"
+        },
+        {
+          "name": "JOSEPHITE RUN 2027",
+          "city": "Bengaluru",
+          "date": "2027-01-17",
+          "link": "https://members.sjbhsoba.net/public/events/the-josephite-run-2027",
+          "status": "",
+          "dateNote": "",
           "note": ""
+        },
+        {
+          "name": "MAHETHON 2027",
+          "city": "Bengaluru",
+          "date": "2027-01-24",
+          "link": "https://www.eventzalley.com/event-details/mahethon-2027-bengaluru-for-non-mahe",
+          "status": "",
+          "dateNote": "",
+          "note": "Registration closes 31 Dec 2026"
+        },
+        {
+          "name": "Zydus Pinkathon Presented By Mutual Funds Sahi Hai – Bengaluru",
+          "city": "Bengaluru",
+          "date": "2027-01-24",
+          "link": "https://pinkathon.eventsignuphub.com/bengaluru-2027",
+          "status": "",
+          "dateNote": "",
+          "note": "Up to 100K ultra; entries close 15 Jan 2027"
         },
         {
           "name": "The Unity Ultra Run",
@@ -41,6 +104,105 @@
           "note": ""
         },
         {
+          "name": "SBI Green Marathon S7 | Bengaluru",
+          "city": "Bengaluru",
+          "date": "2027-01-31",
+          "link": "https://racesregistrations.com/event/554",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
+          "name": "Bengaluru Mountain Festival 2027",
+          "city": "Bengaluru (Avathi Hills)",
+          "date": "2027-01-31",
+          "link": "",
+          "status": "",
+          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the organiser page does not show the event",
+          "note": ""
+        },
+        {
+          "name": "Skinathon 2027",
+          "city": "Bengaluru (Jayanagar)",
+          "date": "2027-01-31",
+          "link": "https://raceiq.in/skinathon/register",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
+          "name": "REVOLUTION RUN 2027",
+          "city": "Bengaluru",
+          "date": "2027-01-31",
+          "link": "https://bibevents.com/events/revolutionrun",
+          "status": "",
+          "dateNote": "",
+          "note": "Registration closes 15 Jan 2027"
+        },
+        {
+          "name": "AGI 10K RUN",
+          "city": "Bengaluru (Devanahalli)",
+          "date": "2027-01-31",
+          "link": "https://registrations.indiarunning.com/asdnasd_40311",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
+          "name": "Tuffman Bengaluru Half Marathon (3rd Edition)",
+          "city": "Bengaluru (NICE Road)",
+          "date": "2027-02-07",
+          "link": "https://konfhub.com/tuffman-bengaluru-half-marathon-3rd-edition",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
+          "name": "Bagmane Run 2.0",
+          "city": "Bengaluru",
+          "date": "2027-02-14",
+          "link": "https://registrations.indiarunning.com/bagmane_run_20_22923",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
+          "name": "Namma Hejje Bengaluru Half Marathon 2027 - 1st Edition",
+          "city": "Bengaluru",
+          "date": "2027-02-21",
+          "link": "https://bibevents.com/events/nammahejje2027",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
+          "name": "Namma Power Run",
+          "city": "Bengaluru (NICE Road)",
+          "date": "2027-03-14",
+          "link": "https://nammapowerrun.com/registration/",
+          "status": "",
+          "dateNote": "",
+          "note": "5th edition"
+        },
+        {
+          "name": "THE FEED INDIA RUN 2027",
+          "city": "Bengaluru (NICE Toll Plaza)",
+          "date": "2027-03-21",
+          "link": "https://www.citywoofer.com/e/the-feed-india-run-2027",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
+          "name": "Cubbon Classic 10K",
+          "city": "Bengaluru",
+          "date": "2027-03-21",
+          "link": "https://cubbonclassic10k.com/register",
+          "status": "",
+          "dateNote": "",
+          "note": "Edition 2"
+        },
+        {
           "name": "TCS World 10K Bengaluru",
           "city": "Bengaluru",
           "date": "2027-04-25",
@@ -50,21 +212,21 @@
           "dateNote": ""
         },
         {
+          "name": "The Glampies Intentionality Run",
+          "city": "Tumakuru (The Glampies)",
+          "date": "2027-06-27",
+          "link": "https://bibevents.com/events/intentionalityrun",
+          "status": "",
+          "dateNote": "",
+          "note": "5K to 100K"
+        },
+        {
           "name": "Wipro Bengaluru Marathon",
           "city": "Bengaluru",
           "date": "2027-09-26",
           "dateNote": "[TO CONFIRM] date from the AIMS race calendar; the official site does not show it yet",
           "link": "",
           "status": "",
-          "note": ""
-        },
-        {
-          "name": "SBI Green Marathon S7 | Bengaluru",
-          "city": "Bengaluru",
-          "date": "2027-01-31",
-          "link": "https://racesregistrations.com/event/554",
-          "status": "",
-          "dateNote": "",
           "note": ""
         }
       ]
@@ -73,10 +235,55 @@
       "name": "Tamil Nadu",
       "events": [
         {
+          "name": "KYN * VAMOS Chennai Half Marathon 2026",
+          "city": "Chennai",
+          "date": "2026-12-13",
+          "link": "https://tickets.kynhood.com/event/69b8e61f885a915fd7a0db37",
+          "status": "",
+          "dateNote": "[TO CONFIRM] official ticket page does not show the date; a race calendar lists 13 Dec 2026",
+          "note": ""
+        },
+        {
+          "name": "RUN FOR OUR NATIONAL HEROES 2026",
+          "city": "Chennai (Besant Nagar)",
+          "date": "2026-12-13",
+          "link": "https://registrations.indiarunning.com/run_for_our_national_heroes_2026_21239",
+          "status": "",
+          "dateNote": "",
+          "note": "10K and 16K timed"
+        },
+        {
           "name": "Walkaroo Coimbatore Marathon 2026",
           "city": "Coimbatore",
           "date": "2026-12-20",
           "link": "https://register.coimbatoremarathon.com/",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
+          "name": "Victory Marathon 2026",
+          "city": "Chennai",
+          "date": "2026-12-20",
+          "link": "https://racesregistrations.com/event/576",
+          "status": "",
+          "dateNote": "",
+          "note": "Registration closes 11 Dec 2026"
+        },
+        {
+          "name": "Ranipet Marathon 2026",
+          "city": "Ranipet",
+          "date": "2026-12-27",
+          "link": "https://www.jollyboysrunnersclub.in/marathon_register",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
+          "name": "Karimangalam Marathon 1st Edition",
+          "city": "Karimangalam, Dharmapuri",
+          "date": "2026-12-27",
+          "link": "https://www.novarace.in/events/karimangalam-marathon-1st-edition",
           "status": "",
           "dateNote": "",
           "note": ""
@@ -91,30 +298,12 @@
           "note": ""
         },
         {
-          "name": "Auroville Marathon 2027",
-          "city": "Auroville",
-          "date": "2027-02-14",
-          "link": "https://racesregistrations.com/event/610",
+          "name": "Kanyakumari Coastal Run",
+          "city": "Kanyakumari",
+          "date": "2027-01-03",
+          "link": "https://www.kanyakumaricoastalrun.com/supporter-kit",
           "status": "",
           "dateNote": "",
-          "note": ""
-        },
-        {
-          "name": "World Women's Day Run – Namma Chennai 2027",
-          "city": "Chennai",
-          "date": "2027-03-21",
-          "link": "https://www.district.in/events/world-womens-day-run-namma-chennai-2027-mar20-2027-buy-tickets",
-          "status": "",
-          "dateNote": "",
-          "note": ""
-        },
-        {
-          "name": "KYN * VAMOS Chennai Half Marathon 2026",
-          "city": "Chennai",
-          "date": "2026-12-13",
-          "link": "https://tickets.kynhood.com/event/69b8e61f885a915fd7a0db37",
-          "status": "",
-          "dateNote": "[TO CONFIRM] official ticket page does not show the date; a race calendar lists 13 Dec 2026",
           "note": ""
         },
         {
@@ -145,12 +334,66 @@
           "note": "Registration closes 10 Jan 2027"
         },
         {
+          "name": "K10K Cancer Awareness Run 2027",
+          "city": "Chennai",
+          "date": "2027-01-31",
+          "link": "https://reg.myraceindia.com/form/k10k-2027",
+          "status": "",
+          "dateNote": "[TO CONFIRM] date from the RacesIndia race listing; not yet seen on the official page",
+          "note": ""
+        },
+        {
+          "name": "Karam Yokathon",
+          "city": "Tirunelveli",
+          "date": "2027-01-31",
+          "link": "",
+          "status": "",
+          "dateNote": "",
+          "note": "Registration opens 15 Dec 2026"
+        },
+        {
+          "name": "Mutthu Marathon",
+          "city": "Konganapuram, Salem",
+          "date": "2027-01-31",
+          "link": "https://www.novarace.in/events/mutthu-marathon-2027",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
           "name": "Madurai Ultra",
           "city": "Madurai",
           "date": "2027-02-01",
           "link": "",
           "status": "",
           "dateNote": "[TO CONFIRM] seen only on a race calendar; official site did not load",
+          "note": ""
+        },
+        {
+          "name": "Udumalai Marathon 2027",
+          "city": "Udumalpet, Tiruppur",
+          "date": "2027-02-07",
+          "link": "https://reg.myraceindia.com/form/udumalaimarathon27",
+          "status": "",
+          "dateNote": "[TO CONFIRM] official site shows 2027 but no day; RacesIndia lists 7 Feb 2027",
+          "note": ""
+        },
+        {
+          "name": "MWC Marathon",
+          "city": "Chengalpattu",
+          "date": "2027-02-07",
+          "link": "",
+          "status": "",
+          "dateNote": "[TO CONFIRM] official site says only 'annual, February'; RacesIndia lists 7 Feb 2027",
+          "note": ""
+        },
+        {
+          "name": "Auroville Marathon 2027",
+          "city": "Auroville",
+          "date": "2027-02-14",
+          "link": "https://racesregistrations.com/event/610",
+          "status": "",
+          "dateNote": "",
           "note": ""
         },
         {
@@ -181,6 +424,24 @@
           "note": ""
         },
         {
+          "name": "Kodai Marathon 2027",
+          "city": "Kodaikanal",
+          "date": "2027-03-14",
+          "link": "https://konfhub.com/kodai-marathon-2027",
+          "status": "",
+          "dateNote": "[TO CONFIRM] date from the RacesIndia race listing; not yet seen on the official page",
+          "note": ""
+        },
+        {
+          "name": "World Women's Day Run – Namma Chennai 2027",
+          "city": "Chennai",
+          "date": "2027-03-21",
+          "link": "https://www.district.in/events/world-womens-day-run-namma-chennai-2027-mar20-2027-buy-tickets",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
           "name": "OOTYULTRA",
           "city": "Ooty",
           "date": "2027-03-21",
@@ -188,87 +449,6 @@
           "status": "",
           "dateNote": "",
           "note": "15K to 90K trail ultra"
-        },
-        {
-          "name": "Victory Marathon 2026",
-          "city": "Chennai",
-          "date": "2026-12-20",
-          "link": "",
-          "status": "",
-          "dateNote": "[TO CONFIRM] date from the RacesIndia race listing; not yet seen on the official page",
-          "note": ""
-        },
-        {
-          "name": "Ranipet Marathon 2026",
-          "city": "Ranipet",
-          "date": "2026-12-27",
-          "link": "https://www.jollyboysrunnersclub.in/marathon_register",
-          "status": "",
-          "dateNote": "",
-          "note": ""
-        },
-        {
-          "name": "Karimangalam Marathon 1st Edition",
-          "city": "Karimangalam, Dharmapuri",
-          "date": "2026-12-27",
-          "link": "https://www.novarace.in/events/karimangalam-marathon-1st-edition",
-          "status": "",
-          "dateNote": "",
-          "note": ""
-        },
-        {
-          "name": "Kanyakumari Coastal Run",
-          "city": "Kanyakumari",
-          "date": "2027-01-03",
-          "link": "https://www.kanyakumaricoastalrun.com/supporter-kit",
-          "status": "",
-          "dateNote": "",
-          "note": ""
-        },
-        {
-          "name": "K10K Cancer Awareness Run 2027",
-          "city": "Chennai",
-          "date": "2027-01-31",
-          "link": "https://reg.myraceindia.com/form/k10k-2027",
-          "status": "",
-          "dateNote": "[TO CONFIRM] date from the RacesIndia race listing; not yet seen on the official page",
-          "note": ""
-        },
-        {
-          "name": "Karam Yokathon",
-          "city": "Tirunelveli",
-          "date": "2027-01-31",
-          "link": "",
-          "status": "",
-          "dateNote": "",
-          "note": "Registration opens 15 Dec 2026"
-        },
-        {
-          "name": "Mutthu Marathon",
-          "city": "Konganapuram, Salem",
-          "date": "2027-01-31",
-          "link": "https://www.novarace.in/events/mutthu-marathon-2027",
-          "status": "",
-          "dateNote": "",
-          "note": ""
-        },
-        {
-          "name": "Udumalai Marathon 2027",
-          "city": "Udumalpet, Tiruppur",
-          "date": "2027-02-07",
-          "link": "https://reg.myraceindia.com/form/udumalaimarathon27",
-          "status": "",
-          "dateNote": "[TO CONFIRM] official site shows 2027 but no day; RacesIndia lists 7 Feb 2027",
-          "note": ""
-        },
-        {
-          "name": "MWC Marathon",
-          "city": "Chengalpattu",
-          "date": "2027-02-07",
-          "link": "",
-          "status": "",
-          "dateNote": "[TO CONFIRM] official site says only 'annual, February'; RacesIndia lists 7 Feb 2027",
-          "note": ""
         },
         {
           "name": "Bison Ultra",
@@ -285,7 +465,7 @@
           "date": "2027-08-01",
           "link": "",
           "status": "",
-          "dateNote": "[TO CONFIRM] date from the RacesIndia race listing; not yet seen on the official page",
+          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the official site still shows the 2026 edition",
           "note": ""
         }
       ]
@@ -293,51 +473,6 @@
     {
       "name": "Kerala",
       "events": [
-        {
-          "name": "Vayalada Ultra",
-          "city": "Balussery, Kozhikode",
-          "date": "2026-12-14",
-          "dateNote": "[TO CONFIRM] date seen only on a calendar site",
-          "link": "",
-          "status": "",
-          "note": ""
-        },
-        {
-          "name": "Climate Awareness Run India 2027 | Kochi",
-          "city": "Kochi",
-          "date": "2027-01-17",
-          "link": "https://www.district.in/events/climate-awareness-run-india-2027-kochi-jan16-2027-buy-tickets",
-          "status": "",
-          "dateNote": "",
-          "note": ""
-        },
-        {
-          "name": "Federal Bank Kochi Marathon 2027",
-          "city": "Kochi",
-          "date": "2027-02-14",
-          "link": "https://www.district.in/events/federal-bank-kochi-marathon-2027-buy-tickets",
-          "status": "",
-          "dateNote": "",
-          "note": ""
-        },
-        {
-          "name": "UST Trivandrum Marathon",
-          "city": "Thiruvananthapuram",
-          "date": "2027-11-14",
-          "dateNote": "[TO CONFIRM] date from the AIMS race calendar; the official site does not show it yet",
-          "link": "",
-          "status": "",
-          "note": ""
-        },
-        {
-          "name": "DentCare Muvattupuzha Marathon 2027",
-          "city": "Muvattupuzha",
-          "date": "2027-02-07",
-          "link": "https://www.district.in/events/dentcare-muvattupuzha-marathon-2027-feb6-2027-buy-tickets",
-          "status": "",
-          "dateNote": "",
-          "note": ""
-        },
         {
           "name": "SBI Kochi Navy Half Marathon 2026",
           "city": "Kochi",
@@ -353,17 +488,17 @@
           "date": "2026-12-19",
           "link": "https://reg.myraceindia.com/form/MND26",
           "status": "",
-          "dateNote": "[TO CONFIRM] date from the RacesIndia race listing; not yet seen on the official page",
+          "dateNote": "",
           "note": ""
         },
         {
-          "name": "Peravoor Marathon 2026",
+          "name": "Walkaroo Peravoor Marathon 2026",
           "city": "Peravoor, Kannur",
           "date": "2026-12-24",
-          "link": "https://www.peravoormarathon.com/",
-          "status": "",
-          "dateNote": "[TO CONFIRM] date from the RacesIndia race listing; not yet seen on the official page",
-          "note": ""
+          "link": "https://ifinish.in/running/peravoor_26",
+          "status": "closed",
+          "dateNote": "",
+          "note": "Online registration closed 7 Dec; spot registration 22-23 Dec subject to availability"
         },
         {
           "name": "Good Morning Kasargod Marathon 2026",
@@ -375,12 +510,12 @@
           "note": ""
         },
         {
-          "name": "Vagamon Ultrail 2027",
+          "name": "The Vagamon ULtrail",
           "city": "Vagamon",
           "date": "2027-01-09",
-          "link": "https://www.vagamonultrail.in/",
+          "link": "https://www.vagamonultrail.in/register-now",
           "status": "",
-          "dateNote": "[TO CONFIRM] date from the RacesIndia race listing; not yet seen on the official page",
+          "dateNote": "",
           "note": ""
         },
         {
@@ -402,21 +537,30 @@
           "note": ""
         },
         {
-          "name": "Pinkathon Kochi 2027",
+          "name": "Zydus Pinkathon Presented By Mutual Funds Sahi Hai – Kochi",
           "city": "Kochi",
           "date": "2027-01-10",
-          "link": "https://pinkathon.life/kochi/",
+          "link": "https://pinkathon.eventsignuphub.com/kochi-2027",
           "status": "",
-          "dateNote": "[TO CONFIRM] date from the RacesIndia race listing; not yet seen on the official page",
+          "dateNote": "",
+          "note": "Entries close 3 Jan 2027"
+        },
+        {
+          "name": "Climate Awareness Run India 2027 | Kochi",
+          "city": "Kochi",
+          "date": "2027-01-17",
+          "link": "https://www.district.in/events/climate-awareness-run-india-2027-kochi-jan16-2027-buy-tickets",
+          "status": "",
+          "dateNote": "",
           "note": ""
         },
         {
-          "name": "Harriers Nallaram Marathon 2027",
+          "name": "Harrier's Nallaram Marathon 2027",
           "city": "Vadakkencherry, Palakkad",
           "date": "2027-01-17",
           "link": "https://www.novarace.in/events/harriers-nallaram-marathon-2027",
           "status": "",
-          "dateNote": "[TO CONFIRM] date from the RacesIndia race listing; not yet seen on the official page",
+          "dateNote": "",
           "note": ""
         },
         {
@@ -441,9 +585,9 @@
           "name": "Thrissur Cultural Capital Marathon 2027",
           "city": "Thrissur",
           "date": "2027-01-31",
-          "link": "https://www.thrissurmarathon.com/",
+          "link": "https://reg.myraceindia.com/form/TCCM27",
           "status": "",
-          "dateNote": "[TO CONFIRM] official site did not load; RacesIndia lists 31 Jan 2027",
+          "dateNote": "",
           "note": ""
         },
         {
@@ -451,17 +595,35 @@
           "city": "Kannur",
           "date": "2027-01-31",
           "link": "https://www.indiarunning.com/events/kannur_beach_run_2026_54111",
-          "status": "",
+          "status": "closed",
           "dateNote": "[TO CONFIRM] listings show 31 Jan and 7 Feb 2027",
           "note": ""
         },
         {
-          "name": "Ultra5K Munroe Edition 2027",
+          "name": "DentCare Muvattupuzha Marathon 2027",
+          "city": "Muvattupuzha",
+          "date": "2027-02-07",
+          "link": "https://www.district.in/events/dentcare-muvattupuzha-marathon-2027-feb6-2027-buy-tickets",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
+          "name": "Ultra5K Munroe Edition",
           "city": "Munroe Island, Kollam",
           "date": "2027-02-13",
-          "link": "https://goatadvindia.com/",
+          "link": "https://goatadvindia.com/register.html",
           "status": "",
-          "dateNote": "[TO CONFIRM] date from the RacesIndia race listing; not yet seen on the official page",
+          "dateNote": "",
+          "note": ""
+        },
+        {
+          "name": "Federal Bank Kochi Marathon 2027",
+          "city": "Kochi",
+          "date": "2027-02-14",
+          "link": "https://www.district.in/events/federal-bank-kochi-marathon-2027-buy-tickets",
+          "status": "",
+          "dateNote": "",
           "note": ""
         },
         {
@@ -474,12 +636,21 @@
           "note": "7th edition; ultra on 27 Feb, marathon and half on 28 Feb"
         },
         {
-          "name": "Nammude Run Kochi 2027",
+          "name": "Nammude Run – Kochi 2027",
           "city": "Kochi",
           "date": "2027-02-28",
           "link": "https://www.tesports.in/event-details/nammude-run-kochi-2027.php",
           "status": "",
-          "dateNote": "[TO CONFIRM] date from the RacesIndia race listing; not yet seen on the official page",
+          "dateNote": "",
+          "note": ""
+        },
+        {
+          "name": "UST Trivandrum Marathon",
+          "city": "Thiruvananthapuram",
+          "date": "2027-11-14",
+          "dateNote": "[TO CONFIRM] date from the AIMS race calendar; the official site does not show it yet",
+          "link": "",
+          "status": "",
           "note": ""
         }
       ]
@@ -488,12 +659,66 @@
       "name": "Other states",
       "events": [
         {
+          "name": "Bajaj Pune Marathon 2026",
+          "city": "Pune",
+          "date": "2026-12-13",
+          "link": "https://registrations.indiarunning.com/bajajpunemarathon2026-48091",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
+          "name": "SKF Goa River Marathon",
+          "city": "Goa",
+          "date": "2026-12-13",
+          "link": "",
+          "status": "",
+          "dateNote": "[TO CONFIRM] date from the AIMS race calendar; the official site does not show it yet",
+          "note": ""
+        },
+        {
           "name": "Tata Steel World 25K Kolkata",
           "city": "Kolkata",
           "date": "2026-12-20",
           "link": "https://tatasteelworld25k.procam.in/",
           "status": "",
           "dateNote": "",
+          "note": ""
+        },
+        {
+          "name": "SBI Green Marathon S7 | Hyderabad",
+          "city": "Hyderabad",
+          "date": "2026-12-20",
+          "link": "https://racesregistrations.com/event/551",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
+          "name": "Indore Marathon",
+          "city": "Indore",
+          "date": "2026-12-20",
+          "link": "",
+          "status": "",
+          "dateNote": "[TO CONFIRM] date from the AIMS race calendar; the official site does not show it yet",
+          "note": ""
+        },
+        {
+          "name": "Zydus Pinkathon Presented By Mutual Funds Sahi Hai – Mumbai",
+          "city": "Mumbai",
+          "date": "2026-12-20",
+          "link": "https://pinkathon.eventsignuphub.com/mumbai-2026",
+          "status": "",
+          "dateNote": "",
+          "note": "Entries close 11 Dec 2026"
+        },
+        {
+          "name": "Saquib Rizvi Memorial Cancer Awareness Half Marathon",
+          "city": "Mumbai",
+          "date": "2026-12-27",
+          "link": "",
+          "status": "",
+          "dateNote": "[TO CONFIRM] date from the AIMS race calendar; the official site does not show it yet",
           "note": ""
         },
         {
@@ -506,6 +731,51 @@
           "note": ""
         },
         {
+          "name": "Telangana Half Marathon 2K27",
+          "city": "Hyderabad",
+          "date": "2027-01-24",
+          "link": "https://www.district.in/events/telangana-half-marathon-2k27-jan23-2027-buy-tickets",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
+          "name": "SBI Green Marathon S7 | Pune",
+          "city": "Pune",
+          "date": "2027-01-31",
+          "link": "https://racesregistrations.com/event/555",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
+          "name": "Vadodara International Marathon 2027",
+          "city": "Vadodara",
+          "date": "2027-02-07",
+          "link": "https://racesregistrations.com/event/453",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
+          "name": "SBI Green Marathon S7 | Delhi",
+          "city": "Delhi",
+          "date": "2027-02-14",
+          "link": "https://racesregistrations.com/event/557",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
+          "name": "AU Jaipur Marathon 2027",
+          "city": "Jaipur",
+          "date": "2027-02-14",
+          "link": "https://www.district.in/events/au-jaipur-marathon-2027-buy-tickets",
+          "status": "",
+          "dateNote": "",
+          "note": "18th edition"
+        },
+        {
           "name": "IEM - UEM Kolkata Marathon 2027",
           "city": "Kolkata",
           "date": "2027-02-21",
@@ -515,12 +785,48 @@
           "note": ""
         },
         {
+          "name": "SBI Green Marathon S7 | Mumbai",
+          "city": "Mumbai",
+          "date": "2027-02-21",
+          "link": "https://racesregistrations.com/event/559",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
+          "name": "KD Amdavad Marathon",
+          "city": "Ahmedabad",
+          "date": "2027-02-21",
+          "link": "",
+          "status": "",
+          "dateNote": "[TO CONFIRM] date from the AIMS race calendar; the official site does not show it yet",
+          "note": ""
+        },
+        {
           "name": "New Delhi Marathon",
           "city": "New Delhi",
           "date": "2027-02-28",
-          "dateNote": "[TO CONFIRM] date from the AIMS race calendar; the official site does not show it yet",
+          "dateNote": "[TO CONFIRM] date from AIMS and RacesIndia (listed as Cognizant New Delhi Marathon); the official site does not show it yet",
           "link": "",
           "status": "",
+          "note": ""
+        },
+        {
+          "name": "International Women's Day Run - Mana Hyderabad Half Marathon 2027",
+          "city": "Hyderabad",
+          "date": "2027-03-07",
+          "link": "https://www.district.in/events/international-womens-day-run-mana-hyderabad-half-marathon-2027-mar6-2027-buy-tickets",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
+          "name": "Pinkathon Delhi 2027",
+          "city": "Delhi",
+          "date": "2027-03-07",
+          "link": "",
+          "status": "",
+          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the official site still shows the 2026 edition",
           "note": ""
         },
         {
@@ -533,12 +839,12 @@
           "note": ""
         },
         {
-          "name": "Bajaj Pune Marathon 2026",
-          "city": "Pune",
-          "date": "2026-12-13",
-          "link": "https://registrations.indiarunning.com/bajajpunemarathon2026-48091",
+          "name": "Times Internet Half Marathon | Delhi",
+          "city": "Delhi",
+          "date": "2027-03-28",
+          "link": "https://www.district.in/events/times-internet-half-marathon--delhi-buy-tickets",
           "status": "",
-          "dateNote": "",
+          "dateNote": "[TO CONFIRM] official page shows Sunday 28 March without a year; RacesIndia lists 2027",
           "note": ""
         },
         {
@@ -548,6 +854,15 @@
           "dateNote": "[TO CONFIRM] date from the AIMS race calendar; the official site does not show it yet",
           "link": "",
           "status": "",
+          "note": ""
+        },
+        {
+          "name": "Mumbai Half Marathon",
+          "city": "Mumbai",
+          "date": "2027-08-29",
+          "link": "",
+          "status": "",
+          "dateNote": "[TO CONFIRM] date from the AIMS race calendar; the official site does not show it yet",
           "note": ""
         },
         {
@@ -578,39 +893,12 @@
           "note": ""
         },
         {
-          "name": "SBI Green Marathon S7 | Hyderabad",
-          "city": "Hyderabad",
-          "date": "2026-12-20",
-          "link": "https://racesregistrations.com/event/551",
+          "name": "Run Bhopal Run",
+          "city": "Bhopal",
+          "date": "2027-12-05",
+          "link": "",
           "status": "",
-          "dateNote": "",
-          "note": ""
-        },
-        {
-          "name": "SBI Green Marathon S7 | Pune",
-          "city": "Pune",
-          "date": "2027-01-31",
-          "link": "https://racesregistrations.com/event/555",
-          "status": "",
-          "dateNote": "",
-          "note": ""
-        },
-        {
-          "name": "SBI Green Marathon S7 | Delhi",
-          "city": "Delhi",
-          "date": "2027-02-14",
-          "link": "https://racesregistrations.com/event/557",
-          "status": "",
-          "dateNote": "",
-          "note": ""
-        },
-        {
-          "name": "SBI Green Marathon S7 | Mumbai",
-          "city": "Mumbai",
-          "date": "2027-02-21",
-          "link": "https://racesregistrations.com/event/559",
-          "status": "",
-          "dateNote": "",
+          "dateNote": "[TO CONFIRM] date from the AIMS race calendar; the official site does not show it yet",
           "note": ""
         }
       ]
