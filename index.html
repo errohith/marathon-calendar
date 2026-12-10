@@ -7,19 +7,27 @@
 <meta name="description" content="Marathons, half marathons, 10K and ultra runs in Tamil Nadu, Bengaluru, Kerala and across India for the next 12 months, with official registration links. Updated daily.">
 <meta property="og:title" content="Upcoming Marathons in India">
 <meta property="og:description" content="Race calendar for the next 12 months with official registration links. Updated daily.">
-<meta name="theme-color" content="#0f3d33">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='16' fill='%230f3d33'/><path d='M9 21l5-10 4 6 2-3 3 7z' fill='%23f2c14e'/></svg>">
+<meta name="theme-color" content="#0b1f4d">
+<link rel="icon" type="image/png" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Race Calendar">
+<meta property="og:image" content="img/icon-512.png">
 <style>
   :root {
-    --bg:#f4f3ef; --card:#ffffff; --text:#1b1c1a; --muted:#686a64; --line:#e3e2dc;
-    --brand-2:#1f6f5c; --accent:#f2c14e; --soft:#e7f1ed;
+    --bg:#f3f5f9; --card:#ffffff; --text:#111a2e; --muted:#5d6577; --line:#dfe4ec;
+    --navy:#0b1f4d; --orange:#fc6500; --orange-text:#c24e00;
+    --brand-2:#0b1f4d; --accent:#fc6500; --soft:#eaf0f8; --on-brand:#ffffff;
+    --ok-bg:#e3f5e8; --ok:#1d7a3a;
     --warn-bg:#fff4dc; --warn:#8a5a00; --closed-bg:#fde8e6; --closed:#a2332a;
     --radius:14px; --shadow:0 1px 2px rgba(0,0,0,.04), 0 6px 20px rgba(0,0,0,.05);
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg:#121412; --card:#1b1e1b; --text:#ecece8; --muted:#a3a59e; --line:#2e322e;
-      --brand-2:#3fa587; --soft:#1d2b27;
+      --bg:#0a1122; --card:#121b31; --text:#e9edf5; --muted:#9aa5bb; --line:#243150;
+      --brand-2:#ff8a33; --soft:#16223f; --on-brand:#0b1f4d; --orange-text:#ff9a4d;
+      --ok-bg:#12321f; --ok:#7fd69a;
       --warn-bg:#3a2e14; --warn:#f0c46a; --closed-bg:#3b1d1a; --closed:#f19a91;
       --shadow:none;
     }
@@ -28,7 +36,7 @@
   html { scroll-behavior:smooth; }
   body { margin:0; font:16px/1.5 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); }
 
-  .hero { background:linear-gradient(135deg,#0f3d33 0%,#1f6f5c 60%,#2f8f74 100%); color:#fff; }
+  .hero { background:radial-gradient(1200px 400px at 90% -10%,rgba(252,101,0,.35),transparent 60%),linear-gradient(135deg,#00142b 0%,#0b1f4d 55%,#183a7a 100%); color:#fff; }
   .hero-in { max-width:1040px; margin:0 auto; padding:36px 20px 28px; }
   .hero-top { display:flex; justify-content:space-between; align-items:flex-start; gap:16px; flex-wrap:wrap; }
   .brand { display:flex; align-items:center; gap:18px; flex:1 1 420px; }
@@ -37,7 +45,10 @@
   .eyebrow { text-transform:uppercase; letter-spacing:.12em; font-size:.75rem; opacity:.8; }
   h1 { margin:6px 0 6px; font-size:clamp(1.7rem,4vw,2.4rem); line-height:1.15; }
   .lede { margin:0; opacity:.88; max-width:560px; }
-  .share { font:inherit; font-weight:600; padding:10px 16px; border-radius:999px; border:0; background:var(--accent); color:#1b1c1a; cursor:pointer; }
+  .hero-btns { display:flex; gap:8px; flex-wrap:wrap; }
+  .share { font:inherit; font-weight:600; padding:10px 16px; border-radius:999px; border:0; background:var(--orange); color:#fff; cursor:pointer; }
+  .share.ghost { background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.35); }
+  .stat.next { background:rgba(252,101,0,.22); border-color:rgba(252,101,0,.6); }
   .share:hover { filter:brightness(1.05); }
   .quote { margin:20px 0 0; padding:14px 18px; border-left:4px solid var(--accent); background:rgba(0,0,0,.18); border-radius:0 12px 12px 0; max-width:720px; }
   .quote q { font-size:1.1rem; font-style:italic; quotes:"\201C" "\201D"; }
@@ -65,7 +76,7 @@
   .search { flex:1 1 220px; padding:10px 14px; border-radius:999px; border:1px solid var(--line); background:var(--card); color:var(--text); font:inherit; }
   .chips { display:flex; gap:6px; flex-wrap:wrap; }
   .chip { font:inherit; font-size:.88rem; padding:7px 12px; border-radius:999px; border:1px solid var(--line); background:var(--card); color:var(--text); cursor:pointer; }
-  .chip[aria-pressed="true"] { background:var(--brand-2); border-color:var(--brand-2); color:#fff; }
+  .chip[aria-pressed="true"] { background:var(--brand-2); border-color:var(--brand-2); color:var(--on-brand); }
   .chip .n { opacity:.7; margin-left:5px; }
 
   main { max-width:1040px; margin:0 auto; padding:20px 20px 64px; }
@@ -92,7 +103,7 @@
   .tag.closed { background:var(--closed-bg); color:var(--closed); }
   .tag.soon { background:var(--soft); color:var(--brand-2); }
   td.city { white-space:nowrap; }
-  .reg { display:inline-flex; align-items:center; gap:6px; padding:8px 14px; border-radius:999px; background:var(--brand-2); color:#fff; text-decoration:none; font-weight:600; font-size:.9rem; white-space:nowrap; }
+  .reg { display:inline-flex; align-items:center; gap:6px; padding:9px 18px; border-radius:999px; background:var(--brand-2); color:var(--on-brand); text-decoration:none; font-weight:600; font-size:.9rem; white-space:nowrap; }
   .reg:hover { filter:brightness(1.08); }
   .reg.closed { background:transparent; color:var(--muted); border:1px solid var(--line); }
   .host { display:block; color:var(--muted); font-size:.75rem; margin-top:4px; max-width:240px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
@@ -102,7 +113,7 @@
   .pager button:disabled { opacity:.4; cursor:default; }
   .pager .dots { display:flex; gap:4px; }
   .pager .dots button { min-width:32px; padding:6px 8px; }
-  .pager .dots button[aria-current="true"] { background:var(--brand-2); border-color:var(--brand-2); color:#fff; }
+  .pager .dots button[aria-current="true"] { background:var(--brand-2); border-color:var(--brand-2); color:var(--on-brand); }
   .empty { padding:18px; margin:0; }
   .open { background:var(--card); border:1px dashed var(--line); border-radius:var(--radius); padding:16px 20px; }
   .open h2 { font-size:1.05rem; margin-bottom:8px; }
@@ -122,6 +133,48 @@
   }
   @media (max-width:600px) { .stats { display:grid; grid-template-columns:1fr 1fr; gap:8px; } .stat { min-width:0; } .stat b { font-size:1.15rem; } .stat span { display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; } }
   details.past a { color:var(--brand-2); }
+  /* race cards */
+  .races { display:grid; gap:12px; }
+  .race { display:grid; grid-template-columns:84px 1fr auto; gap:16px; align-items:center; background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); padding:14px 16px; border-left:4px solid var(--brand-2); }
+  .race.is-closed { border-left-color:var(--line); }
+  .race.is-urgent { border-left-color:var(--orange); }
+  .dblock { text-align:center; border-radius:12px; background:var(--soft); padding:8px 0 6px; line-height:1.05; }
+  .dblock .dw { display:block; font-size:.7rem; font-weight:700; letter-spacing:.1em; color:var(--muted); }
+  .dblock .dd { display:block; font-size:2.1rem; font-weight:800; color:var(--brand-2); margin:2px 0; }
+  .dblock .dm { display:block; font-size:.78rem; font-weight:700; letter-spacing:.12em; color:var(--orange-text); }
+  .dblock.tbc .dd { color:var(--warn); }
+  .rtop { display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin-bottom:4px; }
+  .badge { font-size:.72rem; font-weight:700; padding:2px 9px; border-radius:999px; letter-spacing:.02em; }
+  .badge.open { background:var(--ok-bg); color:var(--ok); }
+  .badge.closed { background:var(--closed-bg); color:var(--closed); }
+  .badge.nolink { background:var(--soft); color:var(--muted); }
+  .badge.urgent { background:#fde4d4; color:#a4400b; }
+  .count-pill { font-size:.72rem; font-weight:700; color:var(--orange-text); }
+  .rname { margin:0; font-size:1.05rem; line-height:1.3; }
+  .rmeta { display:flex; flex-wrap:wrap; gap:4px 14px; color:var(--muted); font-size:.86rem; margin-top:4px; }
+  .rmeta span { display:inline-flex; align-items:center; gap:5px; }
+  .ico { width:15px; height:15px; flex:none; stroke:currentColor; fill:none; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+  .rcta { text-align:right; }
+  .rcta .host { margin-left:auto; }
+  .pager { border:1px solid var(--line); border-radius:var(--radius); margin-top:10px; }
+  .empty-card { background:var(--card); border:1px solid var(--line); border-radius:var(--radius); }
+  .totop { position:fixed; right:16px; bottom:18px; z-index:9; width:46px; height:46px; border-radius:50%; border:0; background:var(--orange); color:#fff; font-size:1.3rem; box-shadow:0 6px 18px rgba(0,0,0,.25); cursor:pointer; }
+  .toast { position:fixed; left:50%; bottom:20px; transform:translateX(-50%); z-index:10; background:var(--navy); color:#fff; padding:12px 16px; border-radius:12px; max-width:90vw; font-size:.9rem; box-shadow:0 6px 18px rgba(0,0,0,.3); }
+  @media (max-width:680px) {
+    .race { grid-template-columns:64px 1fr; gap:12px; padding:12px; }
+    .dblock .dd { font-size:1.6rem; }
+    .rcta { grid-column:1 / -1; text-align:left; display:flex; flex-wrap:wrap; align-items:center; gap:6px 12px; }
+    .rcta .host { margin:0; }
+    .rcta .acts { width:100%; margin-top:2px; }
+    .chips { flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; -webkit-overflow-scrolling:touch; width:100%; }
+    .chips::-webkit-scrollbar { display:none; }
+    .chip { flex:none; }
+    .bar-in { padding:10px 14px; gap:8px; }
+    .pager { padding:8px; gap:6px; }
+    .pager button { white-space:nowrap; padding:6px 10px; }
+    .pager .dots { overflow-x:auto; scrollbar-width:none; }
+    .pager .dots button { min-width:30px; flex:none; }
+  }
 </style>
 </head>
 <body>
@@ -136,7 +189,10 @@
         <p class="lede">Full and half marathons, 10K and ultra runs in Tamil Nadu, Bengaluru, Kerala and India's big city races, with official registration links. Updated every morning around 6 AM IST.</p>
         </div>
       </div>
-      <button class="share" id="share" type="button">Share this page</button>
+      <div class="hero-btns">
+        <button class="share ghost" id="install" type="button" hidden>Add to home screen</button>
+        <button class="share" id="share" type="button">Share this page</button>
+      </div>
     </div>
     <div class="stats" id="stats"></div>
     <blockquote class="quote" id="quote"></blockquote>
@@ -173,7 +229,14 @@
   </footer>
 </main>
 
+<button class="totop" id="totop" type="button" aria-label="Back to top" hidden>↑</button>
 <script>
+const ICONS = {
+  pin: '<svg class="ico" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',
+  cal: '<svg class="ico" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
+  run: '<svg class="ico" viewBox="0 0 24 24"><circle cx="14" cy="4" r="2"/><path d="M6 21l3-6 3 2 1 4M9 15l1-5 4 1 3 3M10 10l-3 2"/></svg>',
+};
+const WEEKDAYS = ["SUN","MON","TUE","WED","THU","FRI","SAT"];
 const MONTHS = ["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"];
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
 const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, "-");
@@ -234,29 +297,32 @@ const pages = {};
 function rowHtml(e) {
   const tbc = !!e.dateNote;
   const parts = (e.date || "").split("-");
-  const cal = e.date
-    ? `<div class="cal ${tbc ? "tbc" : ""}"><div class="m">${MONTHS[+parts[1] - 1]}</div><div class="d">${tbc ? "?" : +parts[2]}</div></div>`
-    : `<div class="cal tbc"><div class="m">TBC</div><div class="d">?</div></div>`;
+  const dblock = e.date
+    ? `<div class="dblock ${tbc ? "tbc" : ""}"><span class="dw">${tbc ? "ABOUT" : WEEKDAYS[new Date(e.date + "T00:00:00").getDay()]}</span><span class="dd">${tbc ? "?" : +parts[2]}</span><span class="dm">${MONTHS[+parts[1] - 1]}</span></div>`
+    : `<div class="dblock tbc"><span class="dw">DATE</span><span class="dd">?</span><span class="dm">TBC</span></div>`;
   const left = e.date ? daysTo(e.date) : null;
-  const when = !e.date ? "Date not announced"
-    : tbc ? `Expected around ${longDate(e.date)}`
-    : `${longDate(e.date)} · in ${left} day${left === 1 ? "" : "s"}`;
-  const tags = [
-    tbc ? `<span class="tag tbc" title="${esc(e.dateNote)}">TO CONFIRM</span>` : "",
-    e.status === "closed" ? `<span class="tag closed">Registration closed</span>` : "",
-    e.note ? `<span class="tag soon">${esc(e.note)}</span>` : "",
-  ].join("") + distances(e).map(d => `<span class="tag dist">${esc(d)}</span>`).join("");
+  const when = !e.date ? "Date not announced" : tbc ? `Expected around ${longDate(e.date)}` : longDate(e.date);
+  const countdown = left == null ? "" : `<span class="count-pill">${tbc ? "about " : ""}${left === 1 ? "Tomorrow" : `${left} days to go`}</span>`;
+  const closed = e.status === "closed";
+  const soldOut = closed && /sold\s*out/i.test(`${e.note || ""} ${e.status}`);
   const cl = closesOn(e);
   const clDays = cl ? daysTo(cl) : null;
-  const urgent = cl && e.status !== "closed" && clDays >= 0 && clDays <= 7
-    ? `<span class="tag urgent">Registration closing ${clDays === 0 ? "today" : clDays === 1 ? "tomorrow" : `in ${clDays} days`}</span>` : "";
-  let link;
+  const urgentOn = !closed && e.link && cl && clDays >= 0 && clDays <= 7;
+  const badge = closed ? `<span class="badge closed">${soldOut ? "Sold out" : "Registration closed"}</span>`
+    : urgentOn ? `<span class="badge urgent">Closing ${clDays === 0 ? "today" : clDays === 1 ? "tomorrow" : `in ${clDays} days`}</span>`
+    : e.link ? `<span class="badge open">Registration open</span>`
+    : `<span class="badge nolink">No link yet</span>`;
+  const dists = distances(e);
+  const tags = [
+    tbc ? `<span class="tag tbc" title="${esc(e.dateNote)}">TO CONFIRM</span>` : "",
+    e.note ? `<span class="tag soon">${esc(e.note)}</span>` : "",
+  ].join("");
+  let cta;
   if (e.link) {
     const host = e.link.replace(/^https?:\/\//, "").replace(/\/$/, "");
-    const closed = e.status === "closed";
-    link = `<a class="reg ${closed ? "closed" : ""}" href="${esc(e.link)}" target="_blank" rel="noopener">${closed ? "Official page" : "Register"} ↗</a><span class="host">${esc(host)}${closed ? " · closed" : ""}</span>`;
+    cta = `<a class="reg ${closed ? "closed" : ""}" href="${esc(e.link)}" target="_blank" rel="noopener">${closed ? "Official page" : "Register"} ↗</a><span class="host">${esc(host)}</span>`;
   } else {
-    link = `<span class="none">no link found</span>`;
+    cta = `<span class="none">no link found</span>`;
   }
   const shareText = `${e.name}\n${e.date ? (tbc ? "Expected around " : "") + longDate(e.date) : "Date not announced"} · ${e.city}\n${e.link ? "Register: " + e.link + "\n" : ""}More races: ${SITE_URL}`;
   let acts = `<a href="https://wa.me/?text=${encodeURIComponent(shareText)}" target="_blank" rel="noopener">Share on WhatsApp</a>`;
@@ -264,10 +330,14 @@ function rowHtml(e) {
     const title = e.name + (tbc ? " (date to confirm)" : "");
     const details = `${e.link ? "Register: " + e.link + "\n" : ""}From the Koduvai Runners race calendar: ${SITE_URL}`;
     const g = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(title)}&dates=${ymd(e.date)}/${ymd(nextDay(e.date))}&location=${encodeURIComponent(e.city)}&details=${encodeURIComponent(details)}`;
-    acts = `<a href="${esc(g)}" target="_blank" rel="noopener">+ Google Calendar</a><button type="button" class="ics" data-ics="${esc(JSON.stringify({ title, date: e.date, city: e.city, details }))}">+ Phone calendar (.ics)</button>` + acts;
+    acts = `<a href="${esc(g)}" target="_blank" rel="noopener">+ Google Calendar</a><button type="button" class="ics" data-ics="${esc(JSON.stringify({ title, date: e.date, city: e.city, details }))}">+ Phone calendar</button>` + acts;
   }
-  link += `<div class="acts">${acts}</div>`;
-  return `<tr><td><div class="ev">${cal}<div><div class="ev-name">${esc(e.name)}</div><div class="meta">${esc(when)}<span class="mcity"> · ${esc(e.city)}</span></div>${tags || urgent ? `<div>${urgent}${tags}</div>` : ""}</div></div></td><td class="city">${esc(e.city)}</td><td class="link">${link}</td></tr>`;
+  return `<article class="race ${closed ? "is-closed" : ""} ${urgentOn ? "is-urgent" : ""}">${dblock}
+    <div class="rbody"><div class="rtop">${badge}${countdown}</div>
+      <h3 class="rname">${esc(e.name)}</h3>
+      <div class="rmeta"><span>${ICONS.pin}${esc(e.city)}</span><span>${ICONS.cal}${esc(when)}</span>${dists.length ? `<span>${ICONS.run}${esc(dists.join(" · "))}</span>` : ""}</div>
+      ${tags ? `<div>${tags}</div>` : ""}</div>
+    <div class="rcta">${cta}<div class="acts">${acts}</div></div></article>`;
 }
 
 const inWindow = e => !e.date || (e.date > todayStr && e.date <= horizon);
@@ -283,7 +353,7 @@ function render() {
     let evs = q ? all.filter(e => (e.name + " " + e.city + " " + r.name).toLowerCase().includes(q)) : all;
     if (region === "soon") { evs = evs.filter(e => e.date && daysTo(e.date) <= 30); if (!evs.length) continue; }
     if (q && !evs.length) continue;
-    html += `<section class="region" id="${slug(r.name)}"><div class="region-head"><h2>${esc(r.name)}</h2><span class="count">${evs.length} race${evs.length === 1 ? "" : "s"}${evs.length > PAGE_SIZE ? ` · page ${Math.min(pages[slug(r.name)] || 1, Math.ceil(evs.length / PAGE_SIZE))} of ${Math.ceil(evs.length / PAGE_SIZE)}` : ""}</span></div><div class="card">`;
+    html += `<section class="region" id="${slug(r.name)}"><div class="region-head"><h2>${esc(r.name)}</h2><span class="count">${evs.length} race${evs.length === 1 ? "" : "s"}${evs.length > PAGE_SIZE ? ` · page ${Math.min(pages[slug(r.name)] || 1, Math.ceil(evs.length / PAGE_SIZE))} of ${Math.ceil(evs.length / PAGE_SIZE)}` : ""}</span></div><div>`;
     const id = slug(r.name);
     const total = Math.max(1, Math.ceil(evs.length / PAGE_SIZE));
     const pg = Math.min(pages[id] || 1, total);
@@ -295,8 +365,8 @@ function render() {
       pager = `<div class="pager"><button data-region="${id}" data-page="${pg - 1}" ${pg === 1 ? "disabled" : ""}>‹ Prev</button><div class="dots">${dots}</div><button data-region="${id}" data-page="${pg + 1}" ${pg === total ? "disabled" : ""}>Next ›</button></div>`;
     }
     html += evs.length
-      ? `<table><thead><tr><th>Name</th><th>City</th><th>Register link</th></tr></thead><tbody>${shown.map(rowHtml).join("")}</tbody></table>${pager}`
-      : `<p class="none empty">No upcoming events found</p>`;
+      ? `<div class="races">${shown.map(rowHtml).join("")}</div>${pager}`
+      : `<p class="none empty empty-card">No upcoming events found</p>`;
     html += `</div></section>`;
   }
   document.getElementById("content").innerHTML = html || `<p class="none">${q ? `No races match “${esc(query)}”.` : "No races in the next 30 days."}</p>`;
@@ -317,7 +387,7 @@ fetch("data/events.json", { cache: "no-store" }).then(r => r.json()).then(data =
   document.getElementById("stats").innerHTML =
     `<div class="stat"><b>${upcoming.length}</b><span>races in the next 12 months</span></div>` +
     `<div class="stat"><b>${withLink}</b><span>open register links</span></div>` +
-    (next ? `<div class="stat"><b>${daysTo(next.date)} days</b><span>to ${esc(short(next.name))}</span></div>` : "") +
+    (next ? `<div class="stat next"><b>${daysTo(next.date) === 1 ? "Tomorrow" : daysTo(next.date) + " days to go"}</b><span>${esc(short(next.name))}</span></div>` : "") +
     `<div class="stat"><b>${new Date(data.updated + "T00:00:00").toLocaleDateString("en-IN", { day:"numeric", month:"short" })}</b><span>last updated${data.updatedAt ? ", " + new Date(data.updatedAt).toLocaleTimeString("en-IN", { hour:"numeric", minute:"2-digit", timeZone:"Asia/Kolkata" }) + " IST" : ""}</span></div>`;
   window.__past = data.regions.flatMap(r => r.events.filter(e => e.date && e.date <= todayStr && !e.dateNote).map(e => ({ ...e, region: r.name })));
   renderPast();
@@ -382,6 +452,27 @@ document.getElementById("content").addEventListener("click", ev => {
   a.download = slug(d.title).slice(0, 60) + ".ics";
   document.body.appendChild(a); a.click(); a.remove();
 });
+
+const toTop = document.getElementById("totop");
+addEventListener("scroll", () => { toTop.hidden = scrollY < 700; }, { passive: true });
+toTop.addEventListener("click", () => scrollTo({ top: 0, behavior: "smooth" }));
+
+function toast(msg) {
+  const t = document.createElement("div"); t.className = "toast"; t.textContent = msg;
+  document.body.appendChild(t); setTimeout(() => t.remove(), 6000);
+}
+let installEvt = null;
+const installBtn = document.getElementById("install");
+const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
+if (isIOS && !standalone) installBtn.hidden = false;
+addEventListener("beforeinstallprompt", ev => { ev.preventDefault(); installEvt = ev; installBtn.hidden = false; });
+addEventListener("appinstalled", () => { installBtn.hidden = true; });
+installBtn.addEventListener("click", async () => {
+  if (installEvt) { installEvt.prompt(); await installEvt.userChoice; installEvt = null; installBtn.hidden = true; return; }
+  toast("On iPhone: tap the Share button in Safari, then \"Add to Home Screen\".");
+});
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 
 document.getElementById("share").addEventListener("click", async () => {
   const btn = document.getElementById("share");
