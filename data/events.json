@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "regions": [
     {
       "name": "Bengaluru",
@@ -45,9 +45,9 @@
           "city": "Bengaluru",
           "date": "2026-12-20",
           "link": "https://www.district.in/events/times-internet-half-marathon--bangalore-buy-tickets",
-          "status": "",
+          "status": "closed",
           "dateNote": "",
-          "note": ""
+          "note": "Official page shows sold out"
         },
         {
           "name": "Bengaluru Corporate Wellness Run",
@@ -677,6 +677,15 @@
           "note": ""
         },
         {
+          "name": "Amc Half Marathon 2026",
+          "city": "Pune (Magarpatta City)",
+          "date": "2026-12-13",
+          "link": "https://www.district.in/events/amc-half-marathon-2026-dec13-2026-buy-tickets",
+          "status": "closed",
+          "dateNote": "",
+          "note": "21K, 10K, 5K; sold out"
+        },
+        {
           "name": "Tata Steel World 25K Kolkata",
           "city": "Kolkata",
           "date": "2026-12-20",
@@ -722,6 +731,15 @@
           "note": ""
         },
         {
+          "name": "I-Run Goa Marathon 2027",
+          "city": "Goa (Goa University, Taleigao)",
+          "date": "2027-01-10",
+          "link": "https://www.district.in/events/irun-goa-marathon-2027-jan9-2027-buy-tickets",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
           "name": "Tata Mumbai Marathon",
           "city": "Mumbai",
           "date": "2027-01-17",
@@ -756,6 +774,15 @@
           "status": "",
           "dateNote": "",
           "note": ""
+        },
+        {
+          "name": "Hare Krishna Run 2027 - 2nd Edition",
+          "city": "Hyderabad (Sanjeevaiah Park)",
+          "date": "2027-02-07",
+          "link": "https://www.district.in/events/hare-krishna-run-2027-2nd-edition-feb6-2027-buy-tickets",
+          "status": "",
+          "dateNote": "",
+          "note": "10K timed"
         },
         {
           "name": "SBI Green Marathon S7 | Delhi",
