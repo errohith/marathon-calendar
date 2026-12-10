@@ -50,7 +50,7 @@ Search each city on its own; do not stop at a region-level search.
   Thoothukudi, Thanjavur, Karur, Namakkal, Dindigul, Kanyakumari/Nagercoil, Hosur, Krishnagiri, Ooty/Nilgiris,
   Kodaikanal, Yercaud, Puducherry/Auroville.
 - Kerala: Kochi/Ernakulam, Thiruvananthapuram, Kozhikode, Thrissur, Kannur, Kollam, Kottayam, Alappuzha, Palakkad,
-  Malappuram, Muvattupuzha, Munnar/Idukki, Vagamon, Wayanad.
+  Malappuram, Muvattupuzha, Munnar/Idukki, Vagamon, Wayanad, Chalakudy/Athirappilly.
 - Other states (well-known races): Mumbai, Thane, Navi Mumbai, Pune, Delhi/New Delhi, Gurugram, Noida, Hyderabad,
   Kolkata, Ahmedabad, Vadodara, Jaipur, Goa, Indore, Bhopal, Chandigarh, Visakhapatnam, Mysuru, Mangaluru, Leh/Ladakh.
 
@@ -73,3 +73,12 @@ nextlap.in/city/<city>, district.in fitness/running listings for that city, and 
 - AIMS calendar (aims-worldrunning.org/countries/3.html) for the big annual races.
 - Aggregators (fatmarathoner.com, nextlap.in, finishers.com, worldsmarathons.com) are for discovery only, never a source.
 - The site shows 5 rows per page per region, so long lists are fine.
+
+## Known annual races with their own sites (check every run)
+
+These races sit on their own domain and are often missing from District, IndiaRunning and NextLap, so city searches miss them.
+Open each site directly and list the next edition if its date is after today.
+- Athirappilly Run (Chalakudy Central Rotary, Athirappilly, Thrissur): athirappillyrun.com, registration on reg.myraceindia.com.
+  Held Feb to April each year. Missed on 2026-12-10 because the Kerala sweep had no Chalakudy/Athirappilly search and
+  the race is not listed on the aggregators the sweep checks.
+- When a new race like this is reported missing, add it to this list.
