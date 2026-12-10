@@ -31,6 +31,9 @@
   .hero { background:linear-gradient(135deg,#0f3d33 0%,#1f6f5c 60%,#2f8f74 100%); color:#fff; }
   .hero-in { max-width:1040px; margin:0 auto; padding:36px 20px 28px; }
   .hero-top { display:flex; justify-content:space-between; align-items:flex-start; gap:16px; flex-wrap:wrap; }
+  .brand { display:flex; align-items:center; gap:18px; flex:1 1 420px; }
+  .club-logo { width:96px; height:96px; border-radius:50%; background:#fff; flex:none; box-shadow:0 4px 14px rgba(0,0,0,.25); }
+  @media (max-width:600px) { .club-logo { width:64px; height:64px; } .brand { gap:12px; align-items:flex-start; } }
   .eyebrow { text-transform:uppercase; letter-spacing:.12em; font-size:.75rem; opacity:.8; }
   h1 { margin:6px 0 6px; font-size:clamp(1.7rem,4vw,2.4rem); line-height:1.15; }
   .lede { margin:0; opacity:.88; max-width:560px; }
@@ -107,10 +110,13 @@
 <header class="hero">
   <div class="hero-in">
     <div class="hero-top">
-      <div>
+      <div class="brand">
+        <img class="club-logo" src="img/koduvai-runners-logo.jpg" alt="Koduvai Runners" width="96" height="96">
+        <div>
         <div class="eyebrow">Race calendar · next 12 months</div>
         <h1>Upcoming Marathons in India</h1>
-        <p class="lede">Full and half marathons, 10K and ultra runs in Bengaluru, Tamil Nadu, Kerala and India's big city races, with official registration links. Updated every morning.</p>
+        <p class="lede">Full and half marathons, 10K and ultra runs in Tamil Nadu, Bengaluru, Kerala and India's big city races, with official registration links. Updated every morning.</p>
+        </div>
       </div>
       <button class="share" id="share" type="button">Share this page</button>
     </div>
@@ -211,6 +217,10 @@ function render() {
 }
 
 fetch("data/events.json", { cache: "no-store" }).then(r => r.json()).then(data => {
+  // Fixed region order on the page, whatever order events.json uses.
+  const REGION_ORDER = ["Tamil Nadu", "Bengaluru", "Kerala", "Other states"];
+  const rank = n => { const i = REGION_ORDER.indexOf(n); return i < 0 ? REGION_ORDER.length : i; };
+  data.regions.sort((a, b) => rank(a.name) - rank(b.name));
   DATA = data;
   const upcoming = data.regions.flatMap(r => r.events.map(e => ({ ...e, region: r.name }))).filter(inWindow);
   const next = upcoming.filter(e => e.date && !e.dateNote).sort((a, b) => a.date.localeCompare(b.date))[0];
