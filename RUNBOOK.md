@@ -3,11 +3,11 @@
 The site is static: `index.html` reads `data/events.json`. The daily job only rewrites `data/events.json`.
 Pushing that file to the `main` branch of the GitHub repo makes Vercel redeploy the site.
 
-## Rules for each run (from the project instructions)
+## Rules for each run (from the project instructions, with Rohith's later changes)
 
 - Search the web fresh every run. Do not copy rows from the previous file without re-checking them.
-- Regions, in this order: Bengaluru; Tamil Nadu (Chennai, Coimbatore, Madurai, Tiruppur, Trichy, Salem and any other city);
-  Kerala (Kochi, Thiruvananthapuram, Kozhikode and any other city); Other states (well-known marathons such as Mumbai,
+- Regions, in this order: Tamil Nadu (Chennai, Coimbatore, Madurai, Tiruppur, Trichy, Salem and any other city);
+  Bengaluru; Kerala (Kochi, Thiruvananthapuram, Kozhikode and any other city); Other states (well-known marathons such as Mumbai,
   Delhi, Hyderabad, Kolkata, Pune, Ladakh).
 - Window: events whose race day is after today and no more than 12 months ahead (the page hides anything outside it).
   Full marathons, half marathons, 10K and ultra events.
@@ -27,28 +27,33 @@ Pushing that file to the `main` branch of the GitHub repo makes Vercel redeploy 
 {
   "updated": "YYYY-MM-DD",
   "regions": [
-    { "name": "Bengaluru", "events": [
+    { "name": "Tamil Nadu", "events": [
       { "name": "...", "city": "...", "date": "YYYY-MM-DD", "link": "https://... or empty",
         "status": "" or "closed", "dateNote": "optional, starts with [TO CONFIRM]",
         "note": "optional short fact from the official page, e.g. registrations opening soon" }
     ]},
-    { "name": "Tamil Nadu", "events": [] },
+    { "name": "Bengaluru", "events": [] },
     { "name": "Kerala", "events": [] },
     { "name": "Other states", "events": [] }
   ]
 }
 ```
 
-Keep the four regions in that order even if one is empty. The page sorts by date, hides past dates,
+Keep the four regions in that order (Tamil Nadu, Bengaluru, Kerala, Other states) even if one is empty.
+Rohith asked on 2026-12-10 for Tamil Nadu first, then Bengaluru, then Kerala, then other states. This overrides the
+older Bengaluru-first order in the project instructions. index.html also forces this order (REGION_ORDER), so keep the
+region names exactly "Tamil Nadu", "Bengaluru", "Kerala", "Other states".
+Do not touch index.html, img/ or the Koduvai Runners club logo in the header; the daily job only rewrites data/events.json.
+The page sorts by date, hides past dates,
 shows "No upcoming events found" for an empty region, and builds the Open items list itself.
 
 ## City-by-city sweep (every run, every city below)
 
 Search each city on its own; do not stop at a region-level search.
-- Bengaluru: Bengaluru city, Whitefield, Electronic City, Hosur Road/NICE Road, Nandi Hills.
 - Tamil Nadu: Chennai, Coimbatore, Madurai, Tiruchirappalli (Trichy), Salem, Tiruppur, Erode, Vellore, Tirunelveli,
   Thoothukudi, Thanjavur, Karur, Namakkal, Dindigul, Kanyakumari/Nagercoil, Hosur, Krishnagiri, Ooty/Nilgiris,
   Kodaikanal, Yercaud, Puducherry/Auroville.
+- Bengaluru: Bengaluru city, Whitefield, Electronic City, Hosur Road/NICE Road, Nandi Hills.
 - Kerala: Kochi/Ernakulam, Thiruvananthapuram, Kozhikode, Thrissur, Kannur, Kollam, Kottayam, Alappuzha, Palakkad,
   Malappuram, Muvattupuzha, Munnar/Idukki, Vagamon, Wayanad, Chalakudy/Athirappilly.
 - Other states (well-known races): Mumbai, Thane, Navi Mumbai, Pune, Delhi/New Delhi, Gurugram, Noida, Hyderabad,
