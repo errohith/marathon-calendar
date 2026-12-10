@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Upcoming Marathons in India</title>
-<meta name="description" content="Marathons, half marathons, 10K and ultra runs in Bengaluru, Tamil Nadu, Kerala and across India for the next 12 months, with official registration links. Updated daily.">
+<title>Koduvai Runners Race Calendar · Upcoming Marathons in India</title>
+<meta name="description" content="Marathons, half marathons, 10K and ultra runs in Tamil Nadu, Bengaluru, Kerala and across India for the next 12 months, with official registration links. Updated daily.">
 <meta property="og:title" content="Upcoming Marathons in India">
 <meta property="og:description" content="Race calendar for the next 12 months with official registration links. Updated daily.">
 <meta name="theme-color" content="#0f3d33">
@@ -39,6 +39,22 @@
   .lede { margin:0; opacity:.88; max-width:560px; }
   .share { font:inherit; font-weight:600; padding:10px 16px; border-radius:999px; border:0; background:var(--accent); color:#1b1c1a; cursor:pointer; }
   .share:hover { filter:brightness(1.05); }
+  .quote { margin:20px 0 0; padding:14px 18px; border-left:4px solid var(--accent); background:rgba(0,0,0,.18); border-radius:0 12px 12px 0; max-width:720px; }
+  .quote q { font-size:1.1rem; font-style:italic; quotes:"\201C" "\201D"; }
+  .quote cite { display:block; margin-top:4px; font-size:.85rem; font-style:normal; opacity:.8; }
+  .acts { display:flex; flex-wrap:wrap; gap:4px 12px; margin-top:6px; font-size:.78rem; }
+  .acts a, .acts button { color:var(--brand-2); text-decoration:none; font-weight:600; background:none; border:0; padding:0; font:inherit; font-size:.78rem; font-weight:600; cursor:pointer; }
+  .acts a:hover, .acts button:hover { text-decoration:underline; }
+  .tag.dist { background:transparent; border:1px solid var(--line); color:var(--muted); }
+  .tag.urgent { background:#fde4d4; color:#a4400b; }
+  .chip.soon[aria-pressed="false"] { border-color:var(--brand-2); color:var(--brand-2); }
+  details.past { margin-top:28px; }
+  details.past summary { cursor:pointer; font-weight:700; font-size:1.1rem; padding:6px 0; }
+  details.past table td { font-size:.9rem; }
+  .club-foot { display:flex; flex-wrap:wrap; gap:10px 18px; align-items:center; margin:28px 0 10px; padding:16px 20px; background:var(--card); border:1px solid var(--line); border-radius:var(--radius); }
+  .club-foot img { width:44px; height:44px; border-radius:50%; }
+  .club-foot b { margin-right:auto; color:var(--text); }
+  .club-foot a { color:var(--brand-2); font-weight:600; text-decoration:none; }
   .stats { display:flex; gap:12px; flex-wrap:wrap; margin-top:22px; }
   .stat { background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.18); border-radius:12px; padding:10px 14px; min-width:120px; }
   .stat b { display:block; font-size:1.35rem; }
@@ -104,6 +120,8 @@
     td.link { margin:10px 0 0 68px; width:auto; }
     .host { max-width:none; }
   }
+  @media (max-width:600px) { .stats { display:grid; grid-template-columns:1fr 1fr; gap:8px; } .stat { min-width:0; } .stat b { font-size:1.15rem; } .stat span { display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; } }
+  details.past a { color:var(--brand-2); }
 </style>
 </head>
 <body>
@@ -113,14 +131,15 @@
       <div class="brand">
         <img class="club-logo" src="img/koduvai-runners-logo.jpg" alt="Koduvai Runners" width="96" height="96">
         <div>
-        <div class="eyebrow">Race calendar · next 12 months</div>
-        <h1>Upcoming Marathons in India</h1>
-        <p class="lede">Full and half marathons, 10K and ultra runs in Tamil Nadu, Bengaluru, Kerala and India's big city races, with official registration links. Updated every morning.</p>
+        <div class="eyebrow">Koduvai Runners · Race calendar · next 12 months</div>
+        <h1>Find your next start line</h1>
+        <p class="lede">Full and half marathons, 10K and ultra runs in Tamil Nadu, Bengaluru, Kerala and India's big city races, with official registration links. Updated every morning around 6 AM IST.</p>
         </div>
       </div>
       <button class="share" id="share" type="button">Share this page</button>
     </div>
     <div class="stats" id="stats"></div>
+    <blockquote class="quote" id="quote"></blockquote>
   </div>
 </header>
 
@@ -136,6 +155,16 @@
   <div class="open" id="open-items" hidden>
     <h2>Open items</h2>
     <ul id="open-list"></ul>
+  </div>
+  <details class="past" id="past" hidden>
+    <summary>Past races and club results</summary>
+    <div id="past-body"></div>
+  </details>
+  <div class="club-foot">
+    <img src="img/koduvai-runners-logo.jpg" alt="" width="44" height="44">
+    <b>Koduvai Runners</b>
+    <span id="club-links"></span>
+    <a id="suggest" href="#" target="_blank" rel="noopener">Suggest a missing race</a>
   </div>
   <footer>
     Facts come only from each event's official website or official registration page. Check the official page before you register.
@@ -153,7 +182,52 @@ const todayStr = new Date().toLocaleDateString("en-CA", { timeZone:"Asia/Kolkata
 const daysTo = d => Math.round((new Date(d + "T00:00:00") - new Date(todayStr + "T00:00:00")) / 86400000);
 const horizon = (() => { const [y, m, d] = todayStr.split("-"); return `${+y + 1}-${m}-${d}`; })();
 
+const QUOTES = [
+  ["Chase the sun, not the spotlight.", "Koduvai Runners"],
+  ["If you want to run, run a mile. If you want to experience a different life, run a marathon.", "Emil Zátopek"],
+  ["No human is limited.", "Eliud Kipchoge"],
+  ["Only the disciplined ones in life are free. If you are undisciplined, you are a slave to your moods and your passions.", "Eliud Kipchoge"],
+  ["The miracle isn't that I finished. The miracle is that I had the courage to start.", "John Bingham"],
+  ["Ask yourself: 'Can I give more?' The answer is usually: 'Yes.'", "Paul Tergat"],
+  ["Run when you can, walk if you have to, crawl if you must; just never give up.", "Dean Karnazes"],
+  ["The real purpose of running isn't to win a race, it's to test the limits of the human heart.", "Bill Bowerman"],
+  ["Pain is inevitable. Suffering is optional.", "Haruki Murakami"],
+  ["To give anything less than your best is to sacrifice the gift.", "Steve Prefontaine"],
+  ["A lot of people run a race to see who is fastest. I run to see who has the most guts.", "Steve Prefontaine"],
+  ["Hills are speedwork in disguise.", "Frank Shorter"],
+  ["The marathon can humble you.", "Bill Rodgers"],
+  ["Don't dream of winning, train for it.", "Mo Farah"],
+  ["Mental will is a muscle that needs exercise, just like the muscles of the body.", "Lynn Jennings"],
+  ["Running has given me the courage to start, the determination to keep trying, and the childlike spirit to have fun along the way.", "Bart Yasso"],
+  ["If you are losing faith in human nature, go out and watch a marathon.", "Kathrine Switzer"],
+  ["We run, not because we think it is doing us good, but because we enjoy it and cannot help ourselves.", "Roger Bannister"],
+  ["Everyone who has run knows that its most important value is in removing tension and allowing a release from whatever other cares the day may bring.", "Jimmy Carter"],
+  ["Your body will argue that there is no justifiable reason to continue. Your only recourse is to call on your spirit, which fortunately functions independently of logic.", "Tim Noakes"],
+];
+const SITE_URL = location.origin + location.pathname;
+const ymd = d => d.replace(/-/g, "");
+const nextDay = d => { const x = new Date(d + "T00:00:00Z"); x.setUTCDate(x.getUTCDate() + 1); return x.toISOString().slice(0, 10); };
+const MONTH_NAMES = ["jan","feb","mar","apr","may","jun","jul","aug","sep","oct","nov","dec"];
+function closesOn(e) {
+  if (e.regCloses) return e.regCloses;
+  const m = /registrations? close[sd]?\s+(?:on\s+)?(\d{1,2})\s+([a-z]{3})[a-z]*\s+(\d{4})/i.exec(e.note || "");
+  if (!m) return "";
+  const mi = MONTH_NAMES.indexOf(m[2].toLowerCase());
+  return mi < 0 ? "" : `${m[3]}-${String(mi + 1).padStart(2, "0")}-${m[1].padStart(2, "0")}`;
+}
+function distances(e) {
+  if (Array.isArray(e.distances) && e.distances.length) return e.distances;
+  const t = `${e.name} ${e.note || ""}`;
+  const out = [];
+  if (/\bultra\b|\b(50|75|100)\s?k\b|backyard/i.test(t)) out.push("Ultra");
+  if (/full marathon|\b42(\.2)?\s?k\b/i.test(t)) out.push("Full");
+  if (/half marathon|\b21(\.1)?\s?k\b/i.test(t)) out.push("Half");
+  if (/\b10\s?k\b/i.test(t)) out.push("10K");
+  return out;
+}
+
 let DATA = null, region = "all", query = "";
+let CLUB = { links: [], suggestUrl: "", results: [] }, PAST = [];
 const PAGE_SIZE = 5;
 const pages = {};
 
@@ -171,7 +245,11 @@ function rowHtml(e) {
     tbc ? `<span class="tag tbc" title="${esc(e.dateNote)}">TO CONFIRM</span>` : "",
     e.status === "closed" ? `<span class="tag closed">Registration closed</span>` : "",
     e.note ? `<span class="tag soon">${esc(e.note)}</span>` : "",
-  ].join("");
+  ].join("") + distances(e).map(d => `<span class="tag dist">${esc(d)}</span>`).join("");
+  const cl = closesOn(e);
+  const clDays = cl ? daysTo(cl) : null;
+  const urgent = cl && e.status !== "closed" && clDays >= 0 && clDays <= 7
+    ? `<span class="tag urgent">Registration closing ${clDays === 0 ? "today" : clDays === 1 ? "tomorrow" : `in ${clDays} days`}</span>` : "";
   let link;
   if (e.link) {
     const host = e.link.replace(/^https?:\/\//, "").replace(/\/$/, "");
@@ -180,7 +258,16 @@ function rowHtml(e) {
   } else {
     link = `<span class="none">no link found</span>`;
   }
-  return `<tr><td><div class="ev">${cal}<div><div class="ev-name">${esc(e.name)}</div><div class="meta">${esc(when)}<span class="mcity"> · ${esc(e.city)}</span></div>${tags ? `<div>${tags}</div>` : ""}</div></div></td><td class="city">${esc(e.city)}</td><td class="link">${link}</td></tr>`;
+  const shareText = `${e.name}\n${e.date ? (tbc ? "Expected around " : "") + longDate(e.date) : "Date not announced"} · ${e.city}\n${e.link ? "Register: " + e.link + "\n" : ""}More races: ${SITE_URL}`;
+  let acts = `<a href="https://wa.me/?text=${encodeURIComponent(shareText)}" target="_blank" rel="noopener">Share on WhatsApp</a>`;
+  if (e.date) {
+    const title = e.name + (tbc ? " (date to confirm)" : "");
+    const details = `${e.link ? "Register: " + e.link + "\n" : ""}From the Koduvai Runners race calendar: ${SITE_URL}`;
+    const g = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(title)}&dates=${ymd(e.date)}/${ymd(nextDay(e.date))}&location=${encodeURIComponent(e.city)}&details=${encodeURIComponent(details)}`;
+    acts = `<a href="${esc(g)}" target="_blank" rel="noopener">+ Google Calendar</a><button type="button" class="ics" data-ics="${esc(JSON.stringify({ title, date: e.date, city: e.city, details }))}">+ Phone calendar (.ics)</button>` + acts;
+  }
+  link += `<div class="acts">${acts}</div>`;
+  return `<tr><td><div class="ev">${cal}<div><div class="ev-name">${esc(e.name)}</div><div class="meta">${esc(when)}<span class="mcity"> · ${esc(e.city)}</span></div>${tags || urgent ? `<div>${urgent}${tags}</div>` : ""}</div></div></td><td class="city">${esc(e.city)}</td><td class="link">${link}</td></tr>`;
 }
 
 const inWindow = e => !e.date || (e.date > todayStr && e.date <= horizon);
@@ -192,8 +279,9 @@ function render() {
   for (const r of DATA.regions) {
     const all = r.events.filter(inWindow).sort((a, b) => (a.date || "9999").localeCompare(b.date || "9999"));
     for (const e of all) if (e.dateNote || !e.link) open.push(`${esc(e.name)} (${esc(r.name)}): ${[e.dateNote ? "[TO CONFIRM]" : "", !e.link ? "no link found" : ""].filter(Boolean).join("; ")}`);
-    if (region !== "all" && region !== slug(r.name)) continue;
-    const evs = q ? all.filter(e => (e.name + " " + e.city).toLowerCase().includes(q)) : all;
+    if (region !== "all" && region !== "soon" && region !== slug(r.name)) continue;
+    let evs = q ? all.filter(e => (e.name + " " + e.city + " " + r.name).toLowerCase().includes(q)) : all;
+    if (region === "soon") { evs = evs.filter(e => e.date && daysTo(e.date) <= 30); if (!evs.length) continue; }
     if (q && !evs.length) continue;
     html += `<section class="region" id="${slug(r.name)}"><div class="region-head"><h2>${esc(r.name)}</h2><span class="count">${evs.length} race${evs.length === 1 ? "" : "s"}${evs.length > PAGE_SIZE ? ` · page ${Math.min(pages[slug(r.name)] || 1, Math.ceil(evs.length / PAGE_SIZE))} of ${Math.ceil(evs.length / PAGE_SIZE)}` : ""}</span></div><div class="card">`;
     const id = slug(r.name);
@@ -211,7 +299,7 @@ function render() {
       : `<p class="none empty">No upcoming events found</p>`;
     html += `</div></section>`;
   }
-  document.getElementById("content").innerHTML = html || `<p class="none">No races match “${esc(query)}”.</p>`;
+  document.getElementById("content").innerHTML = html || `<p class="none">${q ? `No races match “${esc(query)}”.` : "No races in the next 30 days."}</p>`;
   document.getElementById("open-list").innerHTML = open.map(o => `<li>${o}</li>`).join("");
   document.getElementById("open-items").hidden = !open.length || !!q || region !== "all";
 }
@@ -230,9 +318,12 @@ fetch("data/events.json", { cache: "no-store" }).then(r => r.json()).then(data =
     `<div class="stat"><b>${upcoming.length}</b><span>races in the next 12 months</span></div>` +
     `<div class="stat"><b>${withLink}</b><span>open register links</span></div>` +
     (next ? `<div class="stat"><b>${daysTo(next.date)} days</b><span>to ${esc(short(next.name))}</span></div>` : "") +
-    `<div class="stat"><b>${new Date(data.updated + "T00:00:00").toLocaleDateString("en-IN", { day:"numeric", month:"short" })}</b><span>last updated</span></div>`;
+    `<div class="stat"><b>${new Date(data.updated + "T00:00:00").toLocaleDateString("en-IN", { day:"numeric", month:"short" })}</b><span>last updated${data.updatedAt ? ", " + new Date(data.updatedAt).toLocaleTimeString("en-IN", { hour:"numeric", minute:"2-digit", timeZone:"Asia/Kolkata" }) + " IST" : ""}</span></div>`;
+  window.__past = data.regions.flatMap(r => r.events.filter(e => e.date && e.date <= todayStr && !e.dateNote).map(e => ({ ...e, region: r.name })));
+  renderPast();
   document.getElementById("chips").innerHTML =
     `<button class="chip" data-r="all" aria-pressed="true">All<span class="n">${upcoming.length}</span></button>` +
+    `<button class="chip soon" data-r="soon" aria-pressed="false">Next 30 days<span class="n">${upcoming.filter(e => e.date && daysTo(e.date) <= 30).length}</span></button>` +
     data.regions.map(r => `<button class="chip" data-r="${slug(r.name)}" aria-pressed="false">${esc(r.name)}<span class="n">${upcoming.filter(e => e.region === r.name).length}</span></button>`).join("");
   document.getElementById("updated").textContent = ` Last updated ${longDate(data.updated)}.`;
   render();
@@ -250,6 +341,46 @@ document.getElementById("content").addEventListener("click", ev => {
   pages[b.dataset.region] = +b.dataset.page;
   render();
   document.getElementById(b.dataset.region)?.scrollIntoView({ block: "start" });
+});
+
+const doy = Math.floor((new Date(todayStr + "T00:00:00Z") - Date.UTC(+todayStr.slice(0, 4), 0, 0)) / 86400000);
+const [qt, qa] = QUOTES[doy % QUOTES.length];
+document.getElementById("quote").innerHTML = `<q>${esc(qt)}</q><cite>${esc(qa)} · a new quote every day</cite>`;
+
+function renderPast() {
+  const seen = new Set();
+  const past = [...(window.__past || []), ...PAST].filter(e => {
+    const k = (e.name + "|" + e.date).toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true;
+  }).sort((a, b) => b.date.localeCompare(a.date));
+  const res = (CLUB.results || []).slice().sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+  let h = "";
+  if (res.length) h += `<h3>Koduvai Runners results</h3><div class="card"><table><thead><tr><th>Race</th><th>Runner</th><th>Distance</th><th>Time</th></tr></thead><tbody>${res.map(r => `<tr><td>${esc(r.race)}<div class="meta">${r.date ? esc(longDate(r.date)) : ""}</div></td><td>${esc(r.runner)}</td><td>${esc(r.distance || "")}</td><td>${esc(r.time || "")}</td></tr>`).join("")}</tbody></table></div>`;
+  if (past.length) h += `<h3>Past races</h3><div class="card"><table><thead><tr><th>Name</th><th>City</th><th>Date</th></tr></thead><tbody>${past.map(e => `<tr><td>${e.link ? `<a href="${esc(e.link)}" target="_blank" rel="noopener">${esc(e.name)}</a>` : esc(e.name)}</td><td class="city">${esc(e.city)}</td><td>${esc(longDate(e.date))}</td></tr>`).join("")}</tbody></table></div>`;
+  document.getElementById("past-body").innerHTML = h;
+  document.getElementById("past").hidden = !h;
+}
+function renderClub() {
+  document.getElementById("club-links").innerHTML = (CLUB.links || []).filter(l => /^https:\/\//.test(l.url || ""))
+    .map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join(" · ");
+  const sugText = `Missing race for the Koduvai Runners race calendar (${SITE_URL}):\nName:\nCity:\nDate:\nOfficial link:`;
+  document.getElementById("suggest").href = CLUB.suggestUrl && /^https:\/\//.test(CLUB.suggestUrl) ? CLUB.suggestUrl : `https://wa.me/?text=${encodeURIComponent(sugText)}`;
+}
+renderClub();
+fetch("data/club.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(c => { if (c) { CLUB = c; renderClub(); renderPast(); } }).catch(() => {});
+fetch("data/past.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(p => { if (p && Array.isArray(p.events)) { PAST = p.events.filter(e => e.date); renderPast(); } }).catch(() => {});
+
+document.getElementById("content").addEventListener("click", ev => {
+  const b = ev.target.closest("button.ics"); if (!b) return;
+  const d = JSON.parse(b.dataset.ics);
+  const escI = t => String(t).replace(/[\\;,]/g, m => "\\" + m).replace(/\n/g, "\\n");
+  const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Koduvai Runners//Race calendar//EN", "BEGIN:VEVENT",
+    `UID:${ymd(d.date)}-${slug(d.title)}@koduvai-runners`, `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, "").slice(0, 15)}Z`,
+    `DTSTART;VALUE=DATE:${ymd(d.date)}`, `DTEND;VALUE=DATE:${ymd(nextDay(d.date))}`,
+    `SUMMARY:${escI(d.title)}`, `LOCATION:${escI(d.city)}`, `DESCRIPTION:${escI(d.details)}`, "END:VEVENT", "END:VCALENDAR"].join("\r\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" }));
+  a.download = slug(d.title).slice(0, 60) + ".ics";
+  document.body.appendChild(a); a.click(); a.remove();
 });
 
 document.getElementById("share").addEventListener("click", async () => {

@@ -26,11 +26,14 @@ Pushing that file to the `main` branch of the GitHub repo makes Vercel redeploy 
 ```json
 {
   "updated": "YYYY-MM-DD",
+  "updatedAt": "YYYY-MM-DDTHH:MM:SS+05:30",
   "regions": [
     { "name": "Tamil Nadu", "events": [
       { "name": "...", "city": "...", "date": "YYYY-MM-DD", "link": "https://... or empty",
         "status": "" or "closed", "dateNote": "optional, starts with [TO CONFIRM]",
-        "note": "optional short fact from the official page, e.g. registrations opening soon" }
+        "note": "optional short fact from the official page, e.g. registrations opening soon",
+        "distances": ["Full", "Half", "10K", "Ultra"],
+        "regCloses": "YYYY-MM-DD" }
     ]},
     { "name": "Bengaluru", "events": [] },
     { "name": "Kerala", "events": [] },
@@ -39,11 +42,19 @@ Pushing that file to the `main` branch of the GitHub repo makes Vercel redeploy 
 }
 ```
 
+Optional fields, fill them only from the official page:
+- `updatedAt`: the time you write the file, ISO 8601 with +05:30. The page shows it as "last updated".
+- `distances`: the race categories the official page lists, using only "Full", "Half", "10K", "Ultra"
+  (5K or fun runs are not listed). Leave it out if the page does not say. The page shows these as tags.
+- `regCloses`: the registration closing date the official page states. The page shows a
+  "Registration closing" badge in the last 7 days. Leave it out if the page does not say.
+
 Keep the four regions in that order (Tamil Nadu, Bengaluru, Kerala, Other states) even if one is empty.
 Rohith asked on 2026-12-10 for Tamil Nadu first, then Bengaluru, then Kerala, then other states. This overrides the
 older Bengaluru-first order in the project instructions. index.html also forces this order (REGION_ORDER), so keep the
 region names exactly "Tamil Nadu", "Bengaluru", "Kerala", "Other states".
-Do not touch index.html, img/ or the Koduvai Runners club logo in the header; the daily job only rewrites data/events.json.
+Do not touch index.html, img/, data/club.json (club links and results, edited by hand) or data/past.json
+(filled by the "Archive past races" GitHub workflow from races you drop); the daily job only rewrites data/events.json.
 The page sorts by date, hides past dates,
 shows "No upcoming events found" for an empty region, and builds the Open items list itself.
 
@@ -52,7 +63,10 @@ shows "No upcoming events found" for an empty region, and builds the Open items 
 Search each city on its own; do not stop at a region-level search.
 - Tamil Nadu: Chennai, Coimbatore, Madurai, Tiruchirappalli (Trichy), Salem, Tiruppur, Erode, Vellore, Tirunelveli,
   Thoothukudi, Thanjavur, Karur, Namakkal, Dindigul, Kanyakumari/Nagercoil, Hosur, Krishnagiri, Ooty/Nilgiris,
-  Kodaikanal, Yercaud, Puducherry/Auroville.
+  Kodaikanal, Yercaud, Puducherry/Auroville, Pollachi, Udumalpet, Mettupalayam, Gobichettipalayam, Bhavani,
+  Kumbakonam, Pudukkottai, Sivakasi, Virudhunagar, Rajapalayam, Ramanathapuram, Sivaganga, Karaikudi, Theni,
+  Tenkasi, Cuddalore, Villupuram, Kallakurichi, Tiruvannamalai, Kanchipuram, Chengalpattu, Tambaram,
+  Tiruvallur, Ranipet, Tirupattur, Dharmapuri, Nagapattinam, Mayiladuthurai, Ariyalur, Perambalur.
 - Bengaluru: Bengaluru city, Whitefield, Electronic City, Hosur Road/NICE Road, Nandi Hills.
 - Kerala: Kochi/Ernakulam, Thiruvananthapuram, Kozhikode, Thrissur, Kannur, Kollam, Kottayam, Alappuzha, Palakkad,
   Malappuram, Muvattupuzha, Munnar/Idukki, Vagamon, Wayanad, Chalakudy/Athirappilly.
@@ -78,6 +92,14 @@ nextlap.in/city/<city>, district.in fitness/running listings for that city, and 
 - AIMS calendar (aims-worldrunning.org/countries/3.html) for the big annual races.
 - Aggregators (fatmarathoner.com, nextlap.in, finishers.com, worldsmarathons.com) are for discovery only, never a source.
 - The site shows 5 rows per page per region, so long lists are fine.
+
+## Club-run races (Tamil Nadu first)
+
+Many small races are run by local running clubs and are announced only on the club's own site or registration form.
+For each Tamil Nadu city above, also web search "<town> runners club marathon", "<town> runners 10K run" and
+"<town> road runners half marathon". Club Instagram/Facebook posts may be used only to discover the race;
+list it only once its own site or an official registration page (MyRace, NovaRace, District, IndiaRunning,
+Ticketgenie, Konfhub) confirms it. If a club race keeps coming back, add it to the list below.
 
 ## Known annual races with their own sites (check every run)
 
