@@ -1,0 +1,29 @@
+name: Archive past races
+
+on:
+  push:
+    branches: [main]
+    paths: [data/events.json]
+
+permissions:
+  contents: write
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Move finished races to data/past.json
+        run: |
+          git show HEAD~1:data/events.json > /tmp/prev-events.json || echo '{}' > /tmp/prev-events.json
+          python3 scripts/archive_past.py /tmp/prev-events.json
+      - name: Commit
+        run: |
+          if git diff --quiet data/past.json; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/past.json
+          git commit -m "Archive past races"
+          git push
