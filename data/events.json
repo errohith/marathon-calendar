@@ -1,5 +1,6 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
+  "updatedAt": "2026-12-11T05:51:02+05:30",
   "regions": [
     {
       "name": "Tamil Nadu",
@@ -406,6 +407,18 @@
           "note": ""
         },
         {
+          "status": "",
+          "dateNote": "",
+          "note": "10K, 5K and 3K",
+          "name": "MyPragati Founders Run 2027",
+          "city": "Bengaluru (St. Joseph's School Ground)",
+          "date": "2027-02-14",
+          "link": "https://www.novarace.in/events/mypragati-founders-run-2027/",
+          "distances": [
+            "10K"
+          ]
+        },
+        {
           "name": "Namma Hejje Bengaluru Half Marathon 2027 - 1st Edition",
           "city": "Bengaluru",
           "date": "2027-02-21",
@@ -510,6 +523,20 @@
           "note": ""
         },
         {
+          "status": "",
+          "dateNote": "",
+          "note": "Registration extended to 25 Dec 2026",
+          "name": "20th Cochin Carnival Marathon",
+          "city": "Kochi (Fort Kochi)",
+          "date": "2026-12-27",
+          "link": "https://www.cochincarnivalmarathon.com/",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "regCloses": "2026-12-25"
+        },
+        {
           "name": "The Vagamon ULtrail",
           "city": "Vagamon",
           "date": "2027-01-09",
@@ -544,6 +571,15 @@
           "status": "",
           "dateNote": "",
           "note": "Entries close 3 Jan 2027"
+        },
+        {
+          "status": "",
+          "dateNote": "[TO CONFIRM] official page shows 10-01-2027 without the month spelled out; RacesIndia lists 10 Jan 2027",
+          "note": "",
+          "name": "Vibrant Vypin Marathon 2027 – Toofan: Run Against Drugs",
+          "city": "Vypin, Kochi",
+          "date": "2027-01-10",
+          "link": "https://raceproonline.com/event-details/vibrant-vypin-marathon-2027-toofan-run-against-drugs"
         },
         {
           "name": "Climate Awareness Run India 2027 | Kochi",
@@ -695,6 +731,15 @@
           "note": "21K, 10K, 5K; sold out"
         },
         {
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "name": "Mysuru Marathon 2026",
+          "city": "Mysuru",
+          "date": "2026-12-13",
+          "link": "https://www.mysurumarathon.com/"
+        },
+        {
           "name": "Tata Steel World 25K Kolkata",
           "city": "Kolkata",
           "date": "2026-12-20",
@@ -728,7 +773,8 @@
           "link": "https://pinkathon.eventsignuphub.com/mumbai-2026",
           "status": "",
           "dateNote": "",
-          "note": "Entries close 11 Dec 2026"
+          "note": "11th edition; entries close 15 Dec 2026",
+          "regCloses": "2026-12-15"
         },
         {
           "name": "Saquib Rizvi Memorial Cancer Awareness Half Marathon",
@@ -776,6 +822,20 @@
           "note": ""
         },
         {
+          "status": "",
+          "dateNote": "",
+          "note": "7th edition; entries close 22 Jan 2027",
+          "name": "Zydus Pinkathon presented by Mutual Funds Sahi Hai - Hyderabad",
+          "city": "Hyderabad",
+          "date": "2027-01-31",
+          "link": "https://pinkathon.eventsignuphub.com/hyderabad-2027",
+          "distances": [
+            "10K",
+            "Ultra"
+          ],
+          "regCloses": "2027-01-22"
+        },
+        {
           "name": "Vadodara International Marathon 2027",
           "city": "Vadodara",
           "date": "2027-02-07",
@@ -792,6 +852,20 @@
           "status": "",
           "dateNote": "",
           "note": "10K timed"
+        },
+        {
+          "status": "",
+          "dateNote": "[TO CONFIRM] official site does not show the day; RacesIndia lists 7 Feb 2027",
+          "note": "",
+          "name": "Kolkata Full Marathon",
+          "city": "Kolkata (Salt Lake)",
+          "date": "2027-02-07",
+          "link": "https://kolkatafullmarathon.com/",
+          "distances": [
+            "Full",
+            "Half",
+            "10K"
+          ]
         },
         {
           "name": "SBI Green Marathon S7 | Delhi",
@@ -939,6 +1013,5 @@
         }
       ]
     }
-  ],
-  "window": "Next 12 months"
+  ]
 }
