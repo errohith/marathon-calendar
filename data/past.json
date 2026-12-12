@@ -1,4 +1,19 @@
 {
   "_help": "Filled automatically by .github/workflows/archive-past-races.yml when the daily update drops a race whose date has passed.",
-  "events": []
+  "events": [
+    {
+      "name": "Bengaluru Chapter, BigFoot Backyard Ultra Series",
+      "city": "Bengaluru (Kanakapura Road)",
+      "region": "Bengaluru",
+      "date": "2026-12-12",
+      "link": "https://bigfootadventuresindia.com/chapters/bengaluru/"
+    },
+    {
+      "name": "Lions Club Vision Run 2026",
+      "city": "Bengaluru (HSR Layout)",
+      "region": "Bengaluru",
+      "date": "2026-12-12",
+      "link": "https://www.novarace.in/events/lions-club-vision-run-2026"
+    }
+  ]
 }
