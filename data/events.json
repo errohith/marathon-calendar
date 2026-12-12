@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11",
-  "updatedAt": "2026-12-11T05:51:02+05:30",
+  "updated": "2026-12-12",
+  "updatedAt": "2026-12-12T05:51:07+05:30",
   "regions": [
     {
       "name": "Tamil Nadu",
@@ -37,9 +37,9 @@
           "city": "Chennai",
           "date": "2026-12-20",
           "link": "https://racesregistrations.com/event/576",
-          "status": "",
+          "status": "closed",
           "dateNote": "",
-          "note": "Registration closes 11 Dec 2026"
+          "note": "Registration closed 11 Dec 2026"
         },
         {
           "name": "Ranipet Marathon 2026",
@@ -48,7 +48,12 @@
           "link": "https://www.jollyboysrunnersclub.in/marathon_register",
           "status": "",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "Full",
+            "Half",
+            "10K"
+          ]
         },
         {
           "name": "Karimangalam Marathon 1st Edition",
@@ -57,7 +62,11 @@
           "link": "https://www.novarace.in/events/karimangalam-marathon-1st-edition",
           "status": "",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "Half",
+            "10K"
+          ]
         },
         {
           "name": "Freshworks Chennai Marathon 2027",
@@ -111,7 +120,10 @@
           "link": "https://reg.myraceindia.com/form/k10k-2027",
           "status": "",
           "dateNote": "[TO CONFIRM] date from the RacesIndia race listing; not yet seen on the official page",
-          "note": ""
+          "note": "",
+          "distances": [
+            "10K"
+          ]
         },
         {
           "name": "Karam Yokathon",
@@ -147,7 +159,11 @@
           "link": "https://reg.myraceindia.com/form/udumalaimarathon27",
           "status": "",
           "dateNote": "[TO CONFIRM] official site shows 2027 but no day; RacesIndia lists 7 Feb 2027",
-          "note": ""
+          "note": "",
+          "distances": [
+            "Half",
+            "10K"
+          ]
         },
         {
           "name": "MWC Marathon",
@@ -244,24 +260,6 @@
     {
       "name": "Bengaluru",
       "events": [
-        {
-          "name": "Bengaluru Chapter, BigFoot Backyard Ultra Series",
-          "city": "Bengaluru (Kanakapura Road)",
-          "date": "2026-12-12",
-          "link": "https://bigfootadventuresindia.com/chapters/bengaluru/",
-          "status": "closed",
-          "dateNote": "",
-          "note": ""
-        },
-        {
-          "name": "Lions Club Vision Run 2026",
-          "city": "Bengaluru (HSR Layout)",
-          "date": "2026-12-12",
-          "link": "https://www.novarace.in/events/lions-club-vision-run-2026",
-          "status": "closed",
-          "dateNote": "",
-          "note": ""
-        },
         {
           "name": "The Sarjapura Run 2026",
           "city": "Bengaluru (Sarjapura)",
@@ -502,7 +500,10 @@
           "link": "https://reg.myraceindia.com/form/MND26",
           "status": "",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "10K"
+          ]
         },
         {
           "name": "Walkaroo Peravoor Marathon 2026",
@@ -716,9 +717,9 @@
           "name": "SKF Goa River Marathon",
           "city": "Goa",
           "date": "2026-12-13",
-          "link": "",
+          "link": "https://www.skfgoarivermarathon.com/",
           "status": "",
-          "dateNote": "[TO CONFIRM] date from the AIMS race calendar; the official site does not show it yet",
+          "dateNote": "",
           "note": ""
         },
         {
@@ -811,6 +812,21 @@
           "status": "",
           "dateNote": "",
           "note": ""
+        },
+        {
+          "name": "Putzmeister Goa Marathon 2027",
+          "city": "Panaji, Goa",
+          "date": "2027-01-24",
+          "link": "https://www.runindia.in/events/DsZ2gUEhFgjpGWOcifSqrg",
+          "status": "",
+          "dateNote": "",
+          "note": "Start and finish at SAG Ground, Campal; entries close 15 Jan 2027",
+          "distances": [
+            "Full",
+            "Half",
+            "10K"
+          ],
+          "regCloses": "2027-01-15"
         },
         {
           "name": "SBI Green Marathon S7 | Pune",
