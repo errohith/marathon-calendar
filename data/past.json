@@ -2,6 +2,55 @@
   "_help": "Filled automatically by .github/workflows/archive-past-races.yml when the daily update drops a race whose date has passed.",
   "events": [
     {
+      "name": "RUN FOR OUR NATIONAL HEROES 2026",
+      "city": "Chennai (Besant Nagar)",
+      "region": "Tamil Nadu",
+      "date": "2026-12-13",
+      "link": "https://registrations.indiarunning.com/run_for_our_national_heroes_2026_21239"
+    },
+    {
+      "name": "The Sarjapura Run 2026",
+      "city": "Bengaluru (Sarjapura)",
+      "region": "Bengaluru",
+      "date": "2026-12-13",
+      "link": "https://www.novarace.in/events/the-sarjapura-run-2026"
+    },
+    {
+      "name": "SBI Kochi Navy Half Marathon 2026",
+      "city": "Kochi",
+      "region": "Kerala",
+      "date": "2026-12-13",
+      "link": "https://www.kochinavymarathon.com/"
+    },
+    {
+      "name": "Bajaj Pune Marathon 2026",
+      "city": "Pune",
+      "region": "Other states",
+      "date": "2026-12-13",
+      "link": "https://registrations.indiarunning.com/bajajpunemarathon2026-48091"
+    },
+    {
+      "name": "SKF Goa River Marathon",
+      "city": "Goa",
+      "region": "Other states",
+      "date": "2026-12-13",
+      "link": "https://www.skfgoarivermarathon.com/"
+    },
+    {
+      "name": "Amc Half Marathon 2026",
+      "city": "Pune (Magarpatta City)",
+      "region": "Other states",
+      "date": "2026-12-13",
+      "link": "https://www.district.in/events/amc-half-marathon-2026-dec13-2026-buy-tickets"
+    },
+    {
+      "name": "Mysuru Marathon 2026",
+      "city": "Mysuru",
+      "region": "Other states",
+      "date": "2026-12-13",
+      "link": "https://www.mysurumarathon.com/"
+    },
+    {
       "name": "Bengaluru Chapter, BigFoot Backyard Ultra Series",
       "city": "Bengaluru (Kanakapura Road)",
       "region": "Bengaluru",
