@@ -1,28 +1,10 @@
 {
-  "updated": "2026-12-12",
-  "updatedAt": "2026-12-12T05:51:07+05:30",
+  "updated": "2026-12-13",
+  "updatedAt": "2026-12-13T00:45:00+05:30",
   "regions": [
     {
       "name": "Tamil Nadu",
       "events": [
-        {
-          "name": "KYN * VAMOS Chennai Half Marathon 2026",
-          "city": "Chennai",
-          "date": "2026-12-13",
-          "link": "https://tickets.kynhood.com/event/69b8e61f885a915fd7a0db37",
-          "status": "",
-          "dateNote": "[TO CONFIRM] official ticket page does not show the date; a race calendar lists 13 Dec 2026",
-          "note": ""
-        },
-        {
-          "name": "RUN FOR OUR NATIONAL HEROES 2026",
-          "city": "Chennai (Besant Nagar)",
-          "date": "2026-12-13",
-          "link": "https://registrations.indiarunning.com/run_for_our_national_heroes_2026_21239",
-          "status": "",
-          "dateNote": "",
-          "note": "10K and 16K timed"
-        },
         {
           "name": "Walkaroo Coimbatore Marathon 2026",
           "city": "Coimbatore",
@@ -252,8 +234,8 @@
           "date": "2027-08-01",
           "link": "",
           "status": "",
-          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the official site still shows the 2026 edition",
-          "note": ""
+          "dateNote": "",
+          "note": "Registrations opening soon on the official Pinkathon registration site"
         }
       ]
     },
@@ -261,22 +243,17 @@
       "name": "Bengaluru",
       "events": [
         {
-          "name": "The Sarjapura Run 2026",
-          "city": "Bengaluru (Sarjapura)",
-          "date": "2026-12-13",
-          "link": "https://www.novarace.in/events/the-sarjapura-run-2026",
-          "status": "closed",
-          "dateNote": "",
-          "note": ""
-        },
-        {
           "name": "Thump Celebration Bengaluru | Half Marathon and 10K Run 2026",
           "city": "Bengaluru",
           "date": "2026-12-20",
           "link": "https://www.district.in/events/thump-celebration-bengaluru-12-marathon-and-10k-run-2026-dec19-2026-buy-tickets",
           "status": "",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "Half",
+            "10K"
+          ]
         },
         {
           "name": "Times Internet Half Marathon | Bengaluru",
@@ -300,10 +277,14 @@
           "name": "Empire Heritage Walk | Run 2027",
           "city": "Bengaluru",
           "date": "2027-01-17",
-          "dateNote": "[TO CONFIRM] official page shows both 16 and 17 Jan 2027",
+          "dateNote": "",
           "link": "https://www.district.in/events/empire-heritage-walk-run-pedal-2027-jan16-2027-buy-tickets",
           "status": "",
-          "note": "Includes 10K and 21K"
+          "note": "10K and 21K timed; kit collection 16 Jan 2027",
+          "distances": [
+            "Half",
+            "10K"
+          ]
         },
         {
           "name": "JOSEPHITE RUN 2027",
@@ -330,7 +311,12 @@
           "link": "https://pinkathon.eventsignuphub.com/bengaluru-2027",
           "status": "",
           "dateNote": "",
-          "note": "Up to 100K ultra; entries close 15 Jan 2027"
+          "note": "Up to 100K ultra; entries close 15 Jan 2027",
+          "distances": [
+            "10K",
+            "Ultra"
+          ],
+          "regCloses": "2027-01-15"
         },
         {
           "name": "The Unity Ultra Run",
@@ -485,22 +471,13 @@
       "name": "Kerala",
       "events": [
         {
-          "name": "SBI Kochi Navy Half Marathon 2026",
-          "city": "Kochi",
-          "date": "2026-12-13",
-          "link": "https://www.kochinavymarathon.com/",
-          "status": "closed",
-          "dateNote": "",
-          "note": ""
-        },
-        {
           "name": "Midnight Neon Dash 2026",
           "city": "Kochi",
           "date": "2026-12-19",
           "link": "https://reg.myraceindia.com/form/MND26",
           "status": "",
           "dateNote": "",
-          "note": "",
+          "note": "Night run at Wellington Island, 6:30 PM start",
           "distances": [
             "10K"
           ]
@@ -521,7 +498,11 @@
           "link": "https://reg.myraceindia.com/form/Kasargod26",
           "status": "",
           "dateNote": "[TO CONFIRM] date from the RacesIndia race listing; not yet seen on the official page",
-          "note": ""
+          "note": "",
+          "distances": [
+            "Half",
+            "10K"
+          ]
         },
         {
           "status": "",
@@ -607,7 +588,11 @@
           "link": "https://reg.myraceindia.com/form/REPUBLICDAY",
           "status": "",
           "dateNote": "[TO CONFIRM] date from the RacesIndia race listing; not yet seen on the official page",
-          "note": ""
+          "note": "",
+          "distances": [
+            "Half",
+            "10K"
+          ]
         },
         {
           "name": "GTech Marathon 2027",
@@ -705,42 +690,6 @@
       "name": "Other states",
       "events": [
         {
-          "name": "Bajaj Pune Marathon 2026",
-          "city": "Pune",
-          "date": "2026-12-13",
-          "link": "https://registrations.indiarunning.com/bajajpunemarathon2026-48091",
-          "status": "",
-          "dateNote": "",
-          "note": ""
-        },
-        {
-          "name": "SKF Goa River Marathon",
-          "city": "Goa",
-          "date": "2026-12-13",
-          "link": "https://www.skfgoarivermarathon.com/",
-          "status": "",
-          "dateNote": "",
-          "note": ""
-        },
-        {
-          "name": "Amc Half Marathon 2026",
-          "city": "Pune (Magarpatta City)",
-          "date": "2026-12-13",
-          "link": "https://www.district.in/events/amc-half-marathon-2026-dec13-2026-buy-tickets",
-          "status": "closed",
-          "dateNote": "",
-          "note": "21K, 10K, 5K; sold out"
-        },
-        {
-          "status": "",
-          "dateNote": "",
-          "note": "",
-          "name": "Mysuru Marathon 2026",
-          "city": "Mysuru",
-          "date": "2026-12-13",
-          "link": "https://www.mysurumarathon.com/"
-        },
-        {
           "name": "Tata Steel World 25K Kolkata",
           "city": "Kolkata",
           "date": "2026-12-20",
@@ -776,6 +725,18 @@
           "dateNote": "",
           "note": "11th edition; entries close 15 Dec 2026",
           "regCloses": "2026-12-15"
+        },
+        {
+          "name": "NAMMA RUN MANGALORE",
+          "city": "Mangaluru",
+          "date": "2026-12-20",
+          "link": "https://www.indiarunning.com/events/namma_run_mangalore_27808",
+          "status": "",
+          "dateNote": "",
+          "note": "Canara High School Association grounds; 5K and 10K timed",
+          "distances": [
+            "10K"
+          ]
         },
         {
           "name": "Saquib Rizvi Memorial Cancer Awareness Half Marathon",
@@ -938,6 +899,20 @@
           "note": ""
         },
         {
+          "name": "Zydus Pinkathon presented by Mutual Funds Sahi Hai - Ahmedabad",
+          "city": "Ahmedabad",
+          "date": "2027-02-28",
+          "link": "https://pinkathon.eventsignuphub.com/ahmedabad-2027",
+          "status": "",
+          "dateNote": "",
+          "note": "4th edition; entries close 19 Feb 2027",
+          "distances": [
+            "10K",
+            "Ultra"
+          ],
+          "regCloses": "2027-02-19"
+        },
+        {
           "name": "International Women's Day Run - Mana Hyderabad Half Marathon 2027",
           "city": "Hyderabad",
           "date": "2027-03-07",
@@ -952,8 +927,8 @@
           "date": "2027-03-07",
           "link": "",
           "status": "",
-          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the official site still shows the 2026 edition",
-          "note": ""
+          "dateNote": "",
+          "note": "Registrations opening soon on the official Pinkathon registration site"
         },
         {
           "name": "Chase Delhi Half marathon 2027",
@@ -965,6 +940,15 @@
           "note": ""
         },
         {
+          "name": "Pinkathon Indore 2027",
+          "city": "Indore",
+          "date": "2027-03-21",
+          "link": "",
+          "status": "",
+          "dateNote": "",
+          "note": "Registrations opening soon on the official Pinkathon registration site"
+        },
+        {
           "name": "Times Internet Half Marathon | Delhi",
           "city": "Delhi",
           "date": "2027-03-28",
@@ -972,6 +956,15 @@
           "status": "",
           "dateNote": "[TO CONFIRM] official page shows Sunday 28 March without a year; RacesIndia lists 2027",
           "note": ""
+        },
+        {
+          "name": "Pinkathon Kolkata 2027",
+          "city": "Kolkata",
+          "date": "2027-04-11",
+          "link": "",
+          "status": "",
+          "dateNote": "",
+          "note": "Registrations opening soon on the official Pinkathon registration site"
         },
         {
           "name": "NMDC Hyderabad Marathon",
@@ -999,6 +992,15 @@
           "link": "",
           "status": "",
           "note": "14th edition, 9 to 12 Sep 2027; registrations opening soon"
+        },
+        {
+          "name": "Pinkathon Jaipur 2027",
+          "city": "Jaipur",
+          "date": "2027-09-12",
+          "link": "",
+          "status": "",
+          "dateNote": "",
+          "note": "Registrations opening soon on the official Pinkathon registration site"
         },
         {
           "name": "Vedanta Delhi Half Marathon",
