@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14",
-  "updatedAt": "2026-12-14T00:55:00+05:30",
+  "updated": "2026-12-15",
+  "updatedAt": "2026-12-15T05:51:45+05:30",
   "regions": [
     {
       "name": "Tamil Nadu",
@@ -60,15 +60,6 @@
           "note": ""
         },
         {
-          "name": "Kanyakumari Coastal Run",
-          "city": "Kanyakumari",
-          "date": "2027-01-03",
-          "link": "https://www.kanyakumaricoastalrun.com/supporter-kit",
-          "status": "",
-          "dateNote": "",
-          "note": ""
-        },
-        {
           "name": "National Youth Day Marathon 2027",
           "city": "Chennai",
           "date": "2027-01-09",
@@ -76,6 +67,18 @@
           "status": "",
           "dateNote": "",
           "note": "Registration closes 15 Dec 2026"
+        },
+        {
+          "name": "Kanyakumari Coastal Run",
+          "city": "Kanyakumari",
+          "date": "2027-01-17",
+          "link": "https://www.kanyakumaricoastalrun.com/supporter-kit",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "10K"
+          ]
         },
         {
           "name": "Erode Global Tamizhan Marathon 2027",
@@ -247,7 +250,7 @@
           "city": "Bengaluru",
           "date": "2026-12-20",
           "link": "https://www.district.in/events/thump-celebration-bengaluru-12-marathon-and-10k-run-2026-dec19-2026-buy-tickets",
-          "status": "",
+          "status": "closed",
           "dateNote": "",
           "note": "",
           "distances": [
@@ -787,12 +790,12 @@
           "regCloses": "2026-12-15"
         },
         {
-          "name": "Saquib Rizvi Memorial Cancer Awareness Half Marathon",
-          "city": "Mumbai",
+          "name": "Saquib Rizvi Memorial Cancer Awareness Marathon",
+          "city": "Mumbai (BKC)",
           "date": "2026-12-27",
-          "link": "",
+          "link": "https://konfhub.com/saquib-rizvi-memorial-cancer-awareness-marathon",
           "status": "",
-          "dateNote": "[TO CONFIRM] date from the AIMS race calendar; the official site does not show it yet",
+          "dateNote": "",
           "note": ""
         },
         {
@@ -804,6 +807,31 @@
           "distances": [
             "Half",
             "10K"
+          ]
+        },
+        {
+          "name": "EKAL RUN PUNE MARATHON EDITION 4",
+          "city": "Pune",
+          "date": "2027-01-03",
+          "link": "https://alpharacingsolution.com/e/Ekal-Run-Pune-Marathon-Edition4",
+          "status": "",
+          "dateNote": "",
+          "distances": [
+            "Full",
+            "Half",
+            "10K"
+          ],
+          "regCloses": "2026-12-27"
+        },
+        {
+          "name": "Hyderabad Winter Run (Hyderabad City Slam)",
+          "city": "Hyderabad",
+          "date": "2027-01-03",
+          "link": "https://thehigh5tribe.com/hyderabad-city-slam/",
+          "status": "",
+          "dateNote": "",
+          "distances": [
+            "Half"
           ]
         },
         {
@@ -832,6 +860,18 @@
           "date": "2027-01-10",
           "link": "https://registrations.indiarunning.com/kisna_diamond_marathon_2027__run_for_swachh_bharat_31896",
           "status": "",
+          "distances": [
+            "Half",
+            "10K"
+          ]
+        },
+        {
+          "name": "INDIA REPUBLIC HALF MARATHON",
+          "city": "New Delhi (JLN Stadium)",
+          "date": "2027-01-17",
+          "link": "https://www.indiarunning.com/events/india_republic_half_marathon_69047",
+          "status": "",
+          "dateNote": "",
           "distances": [
             "Half",
             "10K"
@@ -1012,6 +1052,19 @@
           ]
         },
         {
+          "name": "CLUB RUN 2027",
+          "city": "Hyderabad (University of Hyderabad, Gachibowli)",
+          "date": "2027-02-21",
+          "link": "https://hyderabadrunners.com/club-run-2027/",
+          "status": "",
+          "dateNote": "",
+          "note": "18th edition, run by Hyderabad Runners",
+          "distances": [
+            "Half",
+            "10K"
+          ]
+        },
+        {
           "name": "IEM - UEM Kolkata Marathon 2027",
           "city": "Kolkata",
           "date": "2027-02-21",
@@ -1138,9 +1191,14 @@
           "city": "Leh, Ladakh",
           "date": "2027-09-12",
           "dateNote": "",
-          "link": "",
+          "link": "https://ladakhmarathon.com/how-to-register/",
           "status": "",
-          "note": "14th edition, 9 to 12 Sep 2027; registrations opening soon"
+          "note": "Registrations opening soon",
+          "distances": [
+            "Full",
+            "Half",
+            "Ultra"
+          ]
         },
         {
           "name": "Pinkathon Jaipur 2027",
