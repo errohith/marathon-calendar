@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15",
-  "updatedAt": "2026-12-15T05:51:45+05:30",
+  "updated": "2026-12-16",
+  "updatedAt": "2026-12-16T05:51:50+05:30",
   "regions": [
     {
       "name": "Tamil Nadu",
@@ -66,7 +66,7 @@
           "link": "https://registrations.indiarunning.com/national_youth_day_marathon_2027_50756",
           "status": "",
           "dateNote": "",
-          "note": "Registration closes 15 Dec 2026"
+          "note": ""
         },
         {
           "name": "Kanyakumari Coastal Run",
@@ -114,10 +114,15 @@
           "name": "Karam Yokathon",
           "city": "Tirunelveli",
           "date": "2027-01-31",
-          "link": "",
+          "link": "https://yokathon.yokesociety.org/",
           "status": "",
           "dateNote": "",
-          "note": "Registration opens 15 Dec 2026"
+          "note": "11th edition at Nadukkallur; free entry, online applications 15 Dec 2026 to 15 Jan 2027",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "regCloses": "2027-01-15"
         },
         {
           "name": "Mutthu Marathon",
@@ -141,7 +146,7 @@
           "name": "MWC Marathon",
           "city": "Chengalpattu",
           "date": "2027-02-07",
-          "link": "",
+          "link": "https://reg.myraceindia.com/form/MWC27",
           "status": "",
           "dateNote": "[TO CONFIRM] official site says only 'annual, February'; RacesIndia lists 7 Feb 2027",
           "note": ""
@@ -157,6 +162,18 @@
           "distances": [
             "Half",
             "10K"
+          ]
+        },
+        {
+          "name": "Erode Stadium Run 2027",
+          "city": "Erode",
+          "date": "2027-02-13",
+          "link": "",
+          "status": "",
+          "dateNote": "",
+          "note": "12-hour and 6-hour overnight runs at VOC Stadium, 13 to 14 Feb; online registration opens soon on soulsoferode.com/esr",
+          "distances": [
+            "Ultra"
           ]
         },
         {
@@ -784,9 +801,9 @@
           "city": "Mumbai",
           "date": "2026-12-20",
           "link": "https://pinkathon.eventsignuphub.com/mumbai-2026",
-          "status": "",
+          "status": "closed",
           "dateNote": "",
-          "note": "11th edition; entries close 15 Dec 2026",
+          "note": "11th edition; entries closed 15 Dec 2026",
           "regCloses": "2026-12-15"
         },
         {
@@ -1045,7 +1062,7 @@
           "date": "2027-02-14",
           "link": "https://www.district.in/events/times-internet-half-marathon--mumbai-buy-tickets",
           "status": "",
-          "dateNote": "[TO CONFIRM] official page shows Sunday 14 February without a year; NextLap lists 2027",
+          "dateNote": "",
           "distances": [
             "Half",
             "10K"
@@ -1156,13 +1173,17 @@
           "date": "2027-03-28",
           "link": "https://www.district.in/events/times-internet-half-marathon--delhi-buy-tickets",
           "status": "",
-          "dateNote": "[TO CONFIRM] official page shows Sunday 28 March without a year; RacesIndia lists 2027",
-          "note": ""
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "Half",
+            "10K"
+          ]
         },
         {
           "name": "Pinkathon Kolkata 2027",
           "city": "Kolkata",
-          "date": "2027-04-11",
+          "date": "2027-04-04",
           "link": "",
           "status": "",
           "dateNote": "",
