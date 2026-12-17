@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16",
-  "updatedAt": "2026-12-16T05:51:50+05:30",
+  "updated": "2026-12-17",
+  "updatedAt": "2026-12-17T05:52:59+05:30",
   "regions": [
     {
       "name": "Tamil Nadu",
@@ -285,6 +285,15 @@
           "note": "Official page shows sold out"
         },
         {
+          "name": "Bengaluru Corporate Wellness Run",
+          "city": "Bengaluru",
+          "date": "2027-01-10",
+          "link": "https://registrations.indiarunning.com/bengaluru_corporate_wellness_run_2026_27940",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
           "name": "BENGALURU RUN FOR EMPOWERMENT by KAR IES",
           "city": "Bengaluru",
           "date": "2027-01-10",
@@ -294,15 +303,6 @@
           "distances": [
             "10K"
           ]
-        },
-        {
-          "name": "Bengaluru Corporate Wellness Run",
-          "city": "Bengaluru",
-          "date": "2027-01-10",
-          "link": "https://registrations.indiarunning.com/bengaluru_corporate_wellness_run_2026_27940",
-          "status": "",
-          "dateNote": "",
-          "note": ""
         },
         {
           "name": "Empire Heritage Walk | Run 2027",
@@ -774,6 +774,15 @@
           "note": ""
         },
         {
+          "name": "Tata Steel World 25K Kolkata",
+          "city": "Kolkata",
+          "date": "2026-12-20",
+          "link": "https://tatasteelworld25k.procam.in/",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
           "name": "TELANGANA ULTRA MARATHON 0.2",
           "city": "Hyderabad (Gandipet)",
           "date": "2026-12-20",
@@ -788,13 +797,17 @@
           ]
         },
         {
-          "name": "Tata Steel World 25K Kolkata",
-          "city": "Kolkata",
+          "name": "Yashada Pimpri Chinchwad Half Marathon 2026",
+          "city": "Pune (Pimple Saudagar, Pimpri-Chinchwad)",
           "date": "2026-12-20",
-          "link": "https://tatasteelworld25k.procam.in/",
+          "link": "https://www.indiarunning.com/events/yashadapimprichinchwadhalfmarathon2026-37225",
           "status": "",
           "dateNote": "",
-          "note": ""
+          "note": "6th edition",
+          "distances": [
+            "Half",
+            "10K"
+          ]
         },
         {
           "name": "Zydus Pinkathon Presented By Mutual Funds Sahi Hai – Mumbai",
@@ -807,6 +820,19 @@
           "regCloses": "2026-12-15"
         },
         {
+          "name": "Kolkata Half Marathon 2026",
+          "city": "Kolkata (Jadavpur)",
+          "date": "2026-12-27",
+          "link": "https://www.citywoofer.com/e/kolkata-half-marathon-2026",
+          "status": "",
+          "dateNote": "",
+          "note": "Start at Jyoti Sangha Club, Baghajatin",
+          "distances": [
+            "Half",
+            "10K"
+          ]
+        },
+        {
           "name": "Saquib Rizvi Memorial Cancer Awareness Marathon",
           "city": "Mumbai (BKC)",
           "date": "2026-12-27",
@@ -814,6 +840,18 @@
           "status": "",
           "dateNote": "",
           "note": ""
+        },
+        {
+          "name": "Zero Hour – Run into the New Year",
+          "city": "Hyderabad (Gachibowli Stadium)",
+          "date": "2026-12-31",
+          "link": "https://www.district.in/events/zero-hour-run-into-the-new-year-dec31-2026-buy-tickets",
+          "status": "",
+          "dateNote": "",
+          "note": "Midnight run, 11 PM start; 3K, 5K and 10K",
+          "distances": [
+            "10K"
+          ]
         },
         {
           "name": "Aamchi Mumbai Marathon - 03-01-2027",
@@ -849,6 +887,19 @@
           "dateNote": "",
           "distances": [
             "Half"
+          ]
+        },
+        {
+          "name": "TRIDHARA 21K (3rd Edition)",
+          "city": "Kolkata (Deshapriya Park)",
+          "date": "2027-01-03",
+          "link": "https://athlenic.com/tridhara27",
+          "status": "closed",
+          "dateNote": "",
+          "note": "All categories show registration closed",
+          "distances": [
+            "Half",
+            "10K"
           ]
         },
         {
@@ -1045,6 +1096,19 @@
           "distances": [
             "Full",
             "Half"
+          ]
+        },
+        {
+          "name": "DDR Dwarka Half Marathon 2027",
+          "city": "New Delhi (Dwarka)",
+          "date": "2027-02-14",
+          "link": "https://allevents.in/new-delhi/ddr-dwarka-half-marathon-2027-tickets/80001612986583",
+          "status": "",
+          "dateNote": "",
+          "note": "4th edition by Delhi Dwarka Runners; venue not yet confirmed",
+          "distances": [
+            "Half",
+            "10K"
           ]
         },
         {
