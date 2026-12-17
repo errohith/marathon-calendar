@@ -175,6 +175,56 @@
     .pager .dots { overflow-x:auto; scrollbar-width:none; }
     .pager .dots button { min-width:30px; flex:none; }
   }
+  /* state dashboard and filters */
+  .dash { max-width:1040px; margin:0 auto; padding:22px 20px 4px; }
+  .dash-h { display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:12px; }
+  .dash-h h2 { font-size:1.2rem; }
+  .linkbtn { font:inherit; font-size:.9rem; color:var(--brand-2); background:none; border:0; font-weight:600; padding:0; cursor:pointer; }
+  .linkbtn:hover { text-decoration:underline; }
+  .tiles { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+  .tile { background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); padding:14px 16px; text-align:left; font:inherit; color:var(--text); cursor:pointer; position:relative; }
+  .tile b { display:block; font-size:2.1rem; line-height:1.1; color:var(--brand-2); font-weight:800; }
+  .tile .t { display:block; font-weight:700; font-size:1.02rem; }
+  .tile .s { display:block; color:var(--muted); font-size:.82rem; margin-top:3px; }
+  .tile .go { position:absolute; right:14px; top:12px; color:var(--orange-text); font-weight:800; }
+  .tile[aria-pressed="true"] { border:2px solid var(--orange); padding:13px 15px; background:linear-gradient(0deg,var(--card),var(--soft)); }
+  .dpanel { margin-top:14px; background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:14px 16px; }
+  .dpanel-h { display:flex; justify-content:space-between; align-items:baseline; gap:8px; flex-wrap:wrap; margin-bottom:10px; }
+  .dpanel-h h3 { margin:0; font-size:1.05rem; }
+  .dtiles { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:8px; }
+  .dtile { display:flex; justify-content:space-between; align-items:center; gap:8px; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:9px 12px; font:inherit; font-weight:600; color:var(--text); text-align:left; cursor:pointer; }
+  .dtile .sub { display:block; font-weight:400; color:var(--muted); font-size:.74rem; }
+  .dtile .n { background:var(--soft); color:var(--brand-2); border-radius:999px; font-size:.8rem; padding:2px 9px; font-weight:700; flex:none; }
+  .dtile[aria-pressed="true"] { border-color:var(--orange); background:color-mix(in srgb,var(--orange) 10%,var(--card)); }
+  .dtile[aria-pressed="true"] .n { background:var(--orange); color:#fff; }
+  .dhint { color:var(--muted); font-size:.8rem; margin:10px 0 0; }
+  .fsel { font:inherit; font-size:.88rem; padding:7px 10px; border-radius:999px; border:1px solid var(--line); background:var(--card); color:var(--text); flex:none; }
+  .fsel.on { background:var(--brand-2); border-color:var(--brand-2); color:var(--on-brand); }
+  .chips .sep { flex:none; width:1px; background:var(--line); margin:4px 2px; }
+  .resbar { display:flex; align-items:center; gap:8px 14px; flex-wrap:wrap; margin:0 0 14px; }
+  .resbar b { font-size:1.02rem; }
+  .resbar .right { margin-left:auto; }
+  .resbar .hidden-note { color:var(--muted); font-size:.85rem; }
+  .tick { display:inline-flex; align-items:center; gap:6px; font-size:.78rem; font-weight:600; color:var(--muted); cursor:pointer; margin-right:4px; }
+  .tick input { width:18px; height:18px; accent-color:var(--orange); margin:0; cursor:pointer; }
+  .race.sel { outline:2px solid var(--orange); outline-offset:-1px; }
+  .dtag { font-size:.72rem; font-weight:700; padding:2px 9px; border-radius:999px; background:var(--soft); color:var(--brand-2); }
+  .sharebar { position:fixed; left:0; right:0; bottom:0; z-index:9; background:var(--navy); color:#fff; box-shadow:0 -6px 18px rgba(0,0,0,.2); }
+  .sharebar-in { max-width:1040px; margin:0 auto; padding:10px 20px; display:flex; align-items:center; gap:12px; }
+  .sharebar .clr { color:#fff; opacity:.85; background:none; border:0; font:inherit; text-decoration:underline; cursor:pointer; }
+  .sharebar .wa { margin-left:auto; background:#25d366; color:#06361b; font:inherit; font-weight:800; border-radius:999px; padding:10px 18px; border:0; text-decoration:none; }
+  body.has-sel main { padding-bottom:90px; }
+  body.has-sel .totop { bottom:84px; }
+  @media (max-width:680px) {
+    .dash { padding:16px 14px 2px; }
+    .tiles { grid-template-columns:1fr 1fr; gap:10px; }
+    .tile b { font-size:1.7rem; }
+    .dtiles { grid-template-columns:1fr 1fr; }
+    .sharebar-in { padding:10px 14px; }
+    .sharebar .wa { padding:10px 14px; }
+  }
+  #content { scroll-margin-top:76px; }
+  @media (max-width:680px) { #content { scroll-margin-top:120px; } }
 </style>
 </head>
 <body>
@@ -198,6 +248,12 @@
     <blockquote class="quote" id="quote"></blockquote>
   </div>
 </header>
+
+<section class="dash" id="dash" aria-label="Races by state">
+  <div class="dash-h"><h2>Races by state</h2><span class="count" id="dash-total"></span><button class="linkbtn" id="show-all" type="button" hidden>Show all India</button></div>
+  <div class="tiles" id="tiles"></div>
+  <div class="dpanel" id="dpanel" hidden></div>
+</section>
 
 <div class="bar">
   <div class="bar-in">
@@ -289,7 +345,77 @@ function distances(e) {
   return out;
 }
 
-let DATA = null, region = "all", query = "";
+let DATA = null, query = "";
+// Filters. All of them combine: a race shows only if it passes every one.
+const F = { state: "", districts: new Set(), dist: new Set(), when: "", open: false, unknownDist: false };
+const ticked = new Set();
+let UPCOMING = [];
+
+// State and district. events.json groups races into regions; the page shows them by state.
+// A race may carry its own "state" and "district" fields (the daily job fills them for new races);
+// otherwise they are worked out from the city with the tables below.
+const STATES = ["Tamil Nadu", "Karnataka", "Kerala", "Other states"];
+const TOWN_DISTRICT = {
+  // Tamil Nadu
+  "Udumalpet": "Tiruppur", "Udumalai": "Tiruppur", "Avinashi": "Tiruppur", "Dharapuram": "Tiruppur", "Palladam": "Tiruppur", "Kangeyam": "Tiruppur",
+  "Pollachi": "Coimbatore", "Mettupalayam": "Coimbatore", "Valparai": "Coimbatore",
+  "Yercaud": "Salem", "Konganapuram": "Salem", "Attur": "Salem", "Mettur": "Salem",
+  "Gobichettipalayam": "Erode", "Bhavani": "Erode", "Sathyamangalam": "Erode", "Perundurai": "Erode",
+  "Ooty": "Nilgiris", "Udhagamandalam": "Nilgiris", "Coonoor": "Nilgiris", "Kotagiri": "Nilgiris",
+  "Kodaikanal": "Dindigul", "Palani": "Dindigul", "Auroville": "Viluppuram", "Mahabalipuram": "Chengalpattu", "Mamallapuram": "Chengalpattu",
+  "Tambaram": "Chengalpattu", "Hosur": "Krishnagiri", "Karimangalam": "Dharmapuri", "Trichy": "Tiruchirappalli", "Tiruchi": "Tiruchirappalli",
+  "Nagercoil": "Kanyakumari", "Rameswaram": "Ramanathapuram", "Kumbakonam": "Thanjavur", "Pondicherry": "Puducherry", "Pondy": "Puducherry",
+  // Karnataka
+  "Devanahalli": "Bengaluru Rural", "Avathi": "Bengaluru Rural", "Nandi Hills": "Chikkaballapur", "Bengaluru": "Bengaluru Urban", "Bangalore": "Bengaluru Urban",
+  "Mangaluru": "Dakshina Kannada", "Mangalore": "Dakshina Kannada", "Mysuru": "Mysuru", "Mysore": "Mysuru", "Coorg": "Kodagu", "Madikeri": "Kodagu",
+  "Hubballi": "Dharwad", "Hubli": "Dharwad", "Belagavi": "Belagavi", "Belgaum": "Belagavi", "Udupi": "Udupi", "Manipal": "Udupi", "Chikkamagaluru": "Chikkamagaluru", "Tumakuru": "Tumakuru", "Hampi": "Vijayanagara",
+  // Kerala
+  "Kochi": "Ernakulam", "Cochin": "Ernakulam", "Vypin": "Ernakulam", "Muvattupuzha": "Ernakulam", "Puttumanoor": "Ernakulam", "Aluva": "Ernakulam", "Kakkanad": "Ernakulam",
+  "Munnar": "Idukki", "Vagamon": "Idukki", "Thekkady": "Idukki", "Athirappilly": "Thrissur", "Guruvayur": "Thrissur", "Peravoor": "Kannur", "Thalassery": "Kannur",
+  "Munroe": "Kollam", "Vadakkencherry": "Palakkad", "Trivandrum": "Thiruvananthapuram", "Varkala": "Thiruvananthapuram", "Kovalam": "Thiruvananthapuram",
+  "Calicut": "Kozhikode", "Kasargod": "Kasaragod", "Alleppey": "Alappuzha", "Wayanad": "Wayanad", "Kalpetta": "Wayanad",
+};
+const DISTRICTS = {
+  "Tamil Nadu": ["Ariyalur","Chengalpattu","Chennai","Coimbatore","Cuddalore","Dharmapuri","Dindigul","Erode","Kallakurichi","Kancheepuram","Kanyakumari","Karur","Krishnagiri","Madurai","Mayiladuthurai","Nagapattinam","Namakkal","Nilgiris","Perambalur","Pudukkottai","Ramanathapuram","Ranipet","Salem","Sivaganga","Tenkasi","Thanjavur","Theni","Thoothukudi","Tiruchirappalli","Tirunelveli","Tirupathur","Tiruppur","Tiruvallur","Tiruvannamalai","Tiruvarur","Vellore","Viluppuram","Virudhunagar"],
+  "Kerala": ["Alappuzha","Ernakulam","Idukki","Kannur","Kasaragod","Kollam","Kottayam","Kozhikode","Malappuram","Palakkad","Pathanamthitta","Thiruvananthapuram","Thrissur","Wayanad"],
+  "Karnataka": ["Bagalkot","Ballari","Belagavi","Bidar","Chamarajanagar","Chikkaballapur","Chikkamagaluru","Chitradurga","Dakshina Kannada","Davanagere","Dharwad","Gadag","Hassan","Haveri","Kalaburagi","Kodagu","Kolar","Koppal","Mandya","Mysuru","Raichur","Ramanagara","Shivamogga","Tumakuru","Udupi","Uttara Kannada","Vijayapura","Yadgir"],
+};
+const OTHER_STATE = {
+  "Mumbai": "Maharashtra", "Pune": "Maharashtra", "Pimpri": "Maharashtra", "Nagpur": "Maharashtra", "Nashik": "Maharashtra", "Satara": "Maharashtra", "Thane": "Maharashtra", "Navi Mumbai": "Maharashtra",
+  "New Delhi": "Delhi", "Delhi": "Delhi", "Noida": "Uttar Pradesh", "Lucknow": "Uttar Pradesh", "Varanasi": "Uttar Pradesh", "Gurugram": "Haryana", "Gurgaon": "Haryana",
+  "Goa": "Goa", "Panaji": "Goa", "Hyderabad": "Telangana", "Secunderabad": "Telangana", "Visakhapatnam": "Andhra Pradesh", "Vizag": "Andhra Pradesh", "Vijayawada": "Andhra Pradesh",
+  "Kolkata": "West Bengal", "Indore": "Madhya Pradesh", "Bhopal": "Madhya Pradesh", "Ahmedabad": "Gujarat", "Vadodara": "Gujarat", "Surat": "Gujarat",
+  "Jaipur": "Rajasthan", "Udaipur": "Rajasthan", "Chandigarh": "Chandigarh", "Leh": "Ladakh", "Ladakh": "Ladakh", "Bhubaneswar": "Odisha", "Guwahati": "Assam",
+  "Shillong": "Meghalaya", "Dehradun": "Uttarakhand", "Rishikesh": "Uttarakhand", "Shimla": "Himachal Pradesh", "Manali": "Himachal Pradesh", "Srinagar": "Jammu and Kashmir", "Patna": "Bihar", "Raipur": "Chhattisgarh", "Ranchi": "Jharkhand",
+};
+const KARNATAKA_TOWNS = /bengaluru|bangalore|mysuru|mysore|mangaluru|mangalore|hubballi|hubli|belagavi|belgaum|udupi|manipal|coorg|madikeri|chikkamagaluru|tumakuru|hampi|nandi hills|kodagu/i;
+const findKey = (map, city) => Object.keys(map).sort((a, b) => b.length - a.length).find(k => new RegExp(`\\b${k}\\b`, "i").test(city));
+function stateOf(e) {
+  if (e.state) return STATES.includes(e.state) ? e.state : (e.state === "Bengaluru" ? "Karnataka" : "Other states");
+  if (e.region === "Bengaluru" || (e.region === "Other states" && KARNATAKA_TOWNS.test(e.city))) return "Karnataka";
+  return STATES.includes(e.region) ? e.region : "Other states";
+}
+// District for Tamil Nadu, Karnataka and Kerala; the state name for races in other states.
+function districtOf(e) {
+  const city = e.city || "";
+  if (e.stateGroup === "Other states") {
+    if (e.state && !STATES.includes(e.state)) return e.state;
+    const k = findKey(OTHER_STATE, city); return k ? OTHER_STATE[k] : "Other";
+  }
+  if (e.district) return e.district;
+  const inParens = (/\((.*?)\)/.exec(city) || [])[1];
+  if (inParens) { const k = findKey(TOWN_DISTRICT, inParens); if (k && TOWN_DISTRICT[k] !== "Bengaluru Urban") return TOWN_DISTRICT[k]; }
+  // Words after a comma are usually the district ("Udumalpet, Tiruppur"), so try them first.
+  const parts = city.replace(/\(.*?\)/g, "").split(",").map(s => s.trim()).filter(Boolean).reverse();
+  for (const p of parts) {
+    const d = (DISTRICTS[e.stateGroup] || []).find(x => x.toLowerCase() === p.toLowerCase());
+    if (d) return d;
+    const k = findKey(TOWN_DISTRICT, p); if (k) return TOWN_DISTRICT[k];
+  }
+  const k = findKey(TOWN_DISTRICT, city); if (k) return TOWN_DISTRICT[k];
+  return parts[parts.length - 1] || "Other";
+}
+const keyOf = e => slug(`${e.name}-${e.date || ""}`);
 let CLUB = { links: [], suggestUrl: "", results: [] }, PAST = [];
 const PAGE_SIZE = 5;
 const pages = {};
@@ -332,8 +458,11 @@ function rowHtml(e) {
     const g = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(title)}&dates=${ymd(e.date)}/${ymd(nextDay(e.date))}&location=${encodeURIComponent(e.city)}&details=${encodeURIComponent(details)}`;
     acts = `<a href="${esc(g)}" target="_blank" rel="noopener">+ Google Calendar</a><button type="button" class="ics" data-ics="${esc(JSON.stringify({ title, date: e.date, city: e.city, details }))}">+ Phone calendar</button>` + acts;
   }
-  return `<article class="race ${closed ? "is-closed" : ""} ${urgentOn ? "is-urgent" : ""}">${dblock}
-    <div class="rbody"><div class="rtop">${badge}${countdown}</div>
+  const picked = ticked.has(e.key);
+  const pick = e.key ? `<label class="tick"><input type="checkbox" data-k="${esc(e.key)}" ${picked ? "checked" : ""} aria-label="Pick ${esc(e.name)} to share">Pick</label>` : "";
+  const dtag = e.district ? `<span class="dtag">${esc(e.district)}</span>` : "";
+  return `<article class="race ${closed ? "is-closed" : ""} ${urgentOn ? "is-urgent" : ""} ${picked ? "sel" : ""}">${dblock}
+    <div class="rbody"><div class="rtop">${pick}${badge}${dtag}${countdown}</div>
       <h3 class="rname">${esc(e.name)}</h3>
       <div class="rmeta"><span>${ICONS.pin}${esc(e.city)}</span><span>${ICONS.cal}${esc(when)}</span>${dists.length ? `<span>${ICONS.run}${esc(dists.join(" · "))}</span>` : ""}</div>
       ${tags ? `<div>${tags}</div>` : ""}</div>
@@ -342,37 +471,130 @@ function rowHtml(e) {
 
 const inWindow = e => !e.date || (e.date > todayStr && e.date <= horizon);
 
-function render() {
+function anyFilter() { return !!(F.state || F.districts.size || F.dist.size || F.when || F.open || query.trim()); }
+function passes(e, skip = "") {
   const q = query.trim().toLowerCase();
-  let html = "";
-  const open = [];
-  for (const r of DATA.regions) {
-    const all = r.events.filter(inWindow).sort((a, b) => (a.date || "9999").localeCompare(b.date || "9999"));
-    for (const e of all) if (e.dateNote || !e.link) open.push(`${esc(e.name)} (${esc(r.name)}): ${[e.dateNote ? "[TO CONFIRM]" : "", !e.link ? "no link found" : ""].filter(Boolean).join("; ")}`);
-    if (region !== "all" && region !== "soon" && region !== slug(r.name)) continue;
-    let evs = q ? all.filter(e => (e.name + " " + e.city + " " + r.name).toLowerCase().includes(q)) : all;
-    if (region === "soon") { evs = evs.filter(e => e.date && daysTo(e.date) <= 30); if (!evs.length) continue; }
-    if (q && !evs.length) continue;
-    html += `<section class="region" id="${slug(r.name)}"><div class="region-head"><h2>${esc(r.name)}</h2><span class="count">${evs.length} race${evs.length === 1 ? "" : "s"}${evs.length > PAGE_SIZE ? ` · page ${Math.min(pages[slug(r.name)] || 1, Math.ceil(evs.length / PAGE_SIZE))} of ${Math.ceil(evs.length / PAGE_SIZE)}` : ""}</span></div><div>`;
-    const id = slug(r.name);
+  if (skip !== "state" && F.state && e.stateGroup !== F.state) return false;
+  if (skip !== "state" && F.districts.size && !F.districts.has(e.district)) return false;
+  if (q && !`${e.name} ${e.city} ${e.district} ${e.stateGroup} ${e.region}`.toLowerCase().includes(q)) return false;
+  if (F.dist.size) {
+    const ds = distances(e);
+    if (!ds.length) { if (!F.unknownDist) return false; }
+    else if (!ds.some(d => F.dist.has(d))) return false;
+  }
+  if (F.when === "30" && !(e.date && daysTo(e.date) <= 30)) return false;
+  if (/^\d{4}-\d{2}$/.test(F.when) && !(e.date || "").startsWith(F.when)) return false;
+  if (F.open && (e.status === "closed" || !e.link)) return false;
+  return true;
+}
+const shortDate = d => { const [, m, day] = d.split("-"); return `${+day} ${MONTHS[+m - 1].charAt(0)}${MONTHS[+m - 1].slice(1).toLowerCase()}`; };
+
+function renderDash() {
+  document.getElementById("dash-total").textContent = `${UPCOMING.length} upcoming races`;
+  document.getElementById("show-all").hidden = !F.state;
+  document.getElementById("tiles").innerHTML = STATES.map(s => {
+    const ev = UPCOMING.filter(e => e.stateGroup === s);
+    const open = ev.filter(e => e.link && e.status !== "closed").length;
+    const n = new Set(ev.map(e => e.district)).size;
+    return `<button class="tile" type="button" data-state="${esc(s)}" aria-pressed="${F.state === s}"><span class="go">›</span><b>${ev.length}</b><span class="t">${esc(s)}</span><span class="s">${open} open · ${n} ${s === "Other states" ? (n === 1 ? "state" : "states") : (n === 1 ? "district" : "districts")}</span></button>`;
+  }).join("");
+  const panel = document.getElementById("dpanel");
+  if (!F.state) { panel.hidden = true; panel.innerHTML = ""; return; }
+  const ev = UPCOMING.filter(e => e.stateGroup === F.state);
+  const by = {};
+  for (const e of ev) { const d = by[e.district] ||= { n: 0, next: "" }; d.n++; if (e.date && (!d.next || e.date < d.next)) d.next = e.date; }
+  const word = F.state === "Other states" ? "state" : "district";
+  const rows = Object.entries(by).sort((a, b) => b[1].n - a[1].n || a[0].localeCompare(b[0]));
+  panel.hidden = false;
+  panel.innerHTML = `<div class="dpanel-h"><h3>${esc(F.state)} · ${ev.length} races in ${rows.length} ${word}${rows.length === 1 ? "" : "s"}</h3>${F.districts.size ? `<button class="linkbtn" type="button" data-act="all-districts">All ${word}s</button>` : ""}</div>
+    <div class="dtiles">${rows.map(([d, v]) => `<button class="dtile" type="button" data-district="${esc(d)}" aria-pressed="${F.districts.has(d)}"><span>${esc(d)}${v.next ? `<span class="sub">next: ${shortDate(v.next)}</span>` : ""}</span><span class="n">${v.n}</span></button>`).join("")}</div>
+    <p class="dhint">Tap a ${word} to see its races. Tap more than one to combine them.</p>`;
+}
+
+function renderChips() {
+  const months = [...new Set(UPCOMING.filter(e => e.date).map(e => e.date.slice(0, 7)))].sort();
+  const mName = ym => { const [y, m] = ym.split("-"); return `${MONTHS[+m - 1].charAt(0)}${MONTHS[+m - 1].slice(1).toLowerCase()} ${y}`; };
+  const isMonth = /^\d{4}-\d{2}$/.test(F.when);
+  document.getElementById("chips").innerHTML =
+    ["10K", "Half", "Full", "Ultra"].map(d => `<button class="chip" type="button" data-f="dist" data-v="${d}" aria-pressed="${F.dist.has(d)}">${d}</button>`).join("") +
+    `<span class="sep"></span><button class="chip soon" type="button" data-f="when" data-v="30" aria-pressed="${F.when === "30"}">Next 30 days</button>` +
+    `<select class="fsel ${isMonth ? "on" : ""}" id="month" aria-label="Month"><option value="">Any month</option>${months.map(m => `<option value="${m}" ${F.when === m ? "selected" : ""}>${mName(m)}</option>`).join("")}</select>` +
+    `<span class="sep"></span><button class="chip" type="button" data-f="open" aria-pressed="${F.open}">Open for registration</button>`;
+}
+
+function render() {
+  renderDash();
+  renderChips();
+  const shownAll = UPCOMING.filter(e => passes(e));
+  const noDist = F.dist.size && !F.unknownDist ? UPCOMING.filter(e => { if (distances(e).length) return false; const d = F.dist; F.dist = new Set(); const ok = passes(e); F.dist = d; return ok; }).length : 0;
+  const allTicked = shownAll.length && shownAll.every(e => ticked.has(e.key));
+  let html = `<div class="resbar"><b>${shownAll.length} race${shownAll.length === 1 ? "" : "s"} shown</b>` +
+    (anyFilter() ? `<button class="linkbtn" type="button" data-act="clear">Clear filters</button>` : "") +
+    (noDist ? `<span class="hidden-note">${noDist} more don't list distances. <button class="linkbtn" type="button" data-act="unknown">Show them</button></span>` : "") +
+    (shownAll.length ? `<span class="right"><label class="tick"><input type="checkbox" data-act="selall" ${allTicked ? "checked" : ""}>Select all shown</label></span>` : "") + `</div>`;
+  for (const s of STATES) {
+    if (F.state && F.state !== s) continue;
+    const evs = shownAll.filter(e => e.stateGroup === s).sort((a, b) => (a.date || "9999").localeCompare(b.date || "9999"));
+    if (!evs.length && (anyFilter())) continue;
+    const id = slug(s);
     const total = Math.max(1, Math.ceil(evs.length / PAGE_SIZE));
     const pg = Math.min(pages[id] || 1, total);
     pages[id] = pg;
-    const shown = evs.slice((pg - 1) * PAGE_SIZE, pg * PAGE_SIZE);
+    const title = F.districts.size && F.state === s ? `${s} · ${[...F.districts].join(", ")}` : s;
+    html += `<section class="region" id="${id}"><div class="region-head"><h2>${esc(title)}</h2><span class="count">${evs.length} race${evs.length === 1 ? "" : "s"}${total > 1 ? ` · page ${pg} of ${total}` : ""}</span></div><div>`;
     let pager = "";
     if (total > 1) {
       const dots = Array.from({ length: total }, (_, i) => `<button data-region="${id}" data-page="${i + 1}" aria-current="${i + 1 === pg}">${i + 1}</button>`).join("");
       pager = `<div class="pager"><button data-region="${id}" data-page="${pg - 1}" ${pg === 1 ? "disabled" : ""}>‹ Prev</button><div class="dots">${dots}</div><button data-region="${id}" data-page="${pg + 1}" ${pg === total ? "disabled" : ""}>Next ›</button></div>`;
     }
-    html += evs.length
-      ? `<div class="races">${shown.map(rowHtml).join("")}</div>${pager}`
-      : `<p class="none empty empty-card">No upcoming events found</p>`;
+    html += evs.length ? `<div class="races">${evs.slice((pg - 1) * PAGE_SIZE, pg * PAGE_SIZE).map(rowHtml).join("")}</div>${pager}` : `<p class="none empty empty-card">No upcoming events found</p>`;
     html += `</div></section>`;
   }
-  document.getElementById("content").innerHTML = html || `<p class="none">${q ? `No races match “${esc(query)}”.` : "No races in the next 30 days."}</p>`;
+  if (!shownAll.length) html += `<p class="none">${query.trim() ? `No races match “${esc(query)}” with these filters.` : "No races match these filters."}</p>`;
+  document.getElementById("content").innerHTML = html;
+  const open = UPCOMING.filter(e => e.dateNote || !e.link).map(e => `${esc(e.name)} (${esc(e.region)}): ${[e.dateNote ? "[TO CONFIRM]" : "", !e.link ? "no link found" : ""].filter(Boolean).join("; ")}`);
   document.getElementById("open-list").innerHTML = open.map(o => `<li>${o}</li>`).join("");
-  document.getElementById("open-items").hidden = !open.length || !!q || region !== "all";
+  document.getElementById("open-items").hidden = !open.length || anyFilter();
+  saveUrl();
+  renderShare();
 }
+
+function renderShare() {
+  let bar = document.getElementById("sharebar");
+  const picked = UPCOMING.filter(e => ticked.has(e.key)).sort((a, b) => (a.date || "9999").localeCompare(b.date || "9999"));
+  document.body.classList.toggle("has-sel", picked.length > 0);
+  if (!picked.length) { bar?.remove(); return; }
+  if (!bar) { bar = document.createElement("div"); bar.id = "sharebar"; bar.className = "sharebar"; document.body.appendChild(bar); }
+  const lines = picked.map((e, i) => `${i + 1}. ${e.name}\n   ${e.date ? (e.dateNote ? "Expected around " : "") + longDate(e.date) : "Date not announced"} · ${e.city}\n   ${e.link ? (e.status === "closed" ? "Registration closed: " : "Register: ") + e.link : "No register link yet"}`);
+  const text = `Races picked from the Koduvai Runners race calendar\n\n${lines.join("\n\n")}\n\nMore races: ${location.href}`;
+  bar.innerHTML = `<div class="sharebar-in"><b>${picked.length} selected</b><button class="clr" type="button" data-act="unpick">Clear</button><a class="wa" href="https://wa.me/?text=${encodeURIComponent(text)}" target="_blank" rel="noopener">Share on WhatsApp</a></div>`;
+}
+
+function saveUrl() {
+  const p = new URLSearchParams();
+  if (F.state) p.set("state", slug(F.state));
+  if (F.districts.size) p.set("d", [...F.districts].map(slug).join(","));
+  if (F.dist.size) p.set("dist", [...F.dist].join(",").toLowerCase());
+  if (F.when) p.set("when", F.when);
+  if (F.open) p.set("open", "1");
+  if (query.trim()) p.set("q", query.trim());
+  const qs = p.toString().replace(/%2C/g, ",");
+  history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
+}
+function loadUrl() {
+  const p = new URLSearchParams(location.search);
+  F.state = STATES.find(s => slug(s) === p.get("state")) || "";
+  const ds = (p.get("d") || "").split(",").filter(Boolean);
+  const names = [...new Set(UPCOMING.filter(e => !F.state || e.stateGroup === F.state).map(e => e.district))];
+  F.districts = new Set(names.filter(n => ds.includes(slug(n))));
+  F.dist = new Set((p.get("dist") || "").split(",").map(x => ({ "10k": "10K", half: "Half", full: "Full", ultra: "Ultra" }[x])).filter(Boolean));
+  F.when = /^(30|\d{4}-\d{2})$/.test(p.get("when") || "") ? p.get("when") : "";
+  F.open = p.get("open") === "1";
+  query = p.get("q") || "";
+  document.getElementById("q").value = query;
+}
+function resetPages() { for (const k in pages) pages[k] = 1; }
+function goToList() { document.getElementById("content").scrollIntoView({ block: "start", behavior: "smooth" }); }
 
 fetch("data/events.json", { cache: "no-store" }).then(r => r.json()).then(data => {
   // Fixed region order on the page, whatever order events.json uses.
@@ -381,6 +603,12 @@ fetch("data/events.json", { cache: "no-store" }).then(r => r.json()).then(data =
   data.regions.sort((a, b) => rank(a.name) - rank(b.name));
   DATA = data;
   const upcoming = data.regions.flatMap(r => r.events.map(e => ({ ...e, region: r.name }))).filter(inWindow);
+  const seenKeys = new Set();
+  for (const e of upcoming) {
+    e.stateGroup = stateOf(e); e.district = districtOf(e);
+    let k = keyOf(e); while (seenKeys.has(k)) k += "-x"; seenKeys.add(k); e.key = k;
+  }
+  UPCOMING = upcoming;
   const next = upcoming.filter(e => e.date && !e.dateNote).sort((a, b) => a.date.localeCompare(b.date))[0];
   const withLink = upcoming.filter(e => e.link && e.status !== "closed").length;
   const short = s => s.length > 30 ? s.slice(0, 28) + "…" : s;
@@ -391,27 +619,54 @@ fetch("data/events.json", { cache: "no-store" }).then(r => r.json()).then(data =
     `<div class="stat"><b>${new Date(data.updated + "T00:00:00").toLocaleDateString("en-IN", { day:"numeric", month:"short" })}</b><span>last updated${data.updatedAt ? ", " + new Date(data.updatedAt).toLocaleTimeString("en-IN", { hour:"numeric", minute:"2-digit", timeZone:"Asia/Kolkata" }) + " IST" : ""}</span></div>`;
   window.__past = data.regions.flatMap(r => r.events.filter(e => e.date && e.date <= todayStr && !e.dateNote).map(e => ({ ...e, region: r.name })));
   renderPast();
-  document.getElementById("chips").innerHTML =
-    `<button class="chip" data-r="all" aria-pressed="true">All<span class="n">${upcoming.length}</span></button>` +
-    `<button class="chip soon" data-r="soon" aria-pressed="false">Next 30 days<span class="n">${upcoming.filter(e => e.date && daysTo(e.date) <= 30).length}</span></button>` +
-    data.regions.map(r => `<button class="chip" data-r="${slug(r.name)}" aria-pressed="false">${esc(r.name)}<span class="n">${upcoming.filter(e => e.region === r.name).length}</span></button>`).join("");
   document.getElementById("updated").textContent = ` Last updated ${longDate(data.updated)}.`;
+  loadUrl();
   render();
 }).catch(() => { document.getElementById("content").innerHTML = '<p class="none">Could not load the race list.</p>'; });
 
+document.getElementById("tiles").addEventListener("click", ev => {
+  const b = ev.target.closest(".tile"); if (!b) return;
+  F.state = F.state === b.dataset.state ? "" : b.dataset.state;
+  F.districts.clear(); resetPages(); render();
+});
+document.getElementById("dpanel").addEventListener("click", ev => {
+  if (ev.target.closest('[data-act="all-districts"]')) { F.districts.clear(); resetPages(); render(); return; }
+  const b = ev.target.closest(".dtile"); if (!b) return;
+  const d = b.dataset.district;
+  F.districts.has(d) ? F.districts.delete(d) : F.districts.add(d);
+  resetPages(); render();
+  if (F.districts.size) goToList();
+});
+document.getElementById("show-all").addEventListener("click", () => { F.state = ""; F.districts.clear(); resetPages(); render(); });
 document.getElementById("chips").addEventListener("click", ev => {
   const b = ev.target.closest(".chip"); if (!b) return;
-  region = b.dataset.r;
-  document.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", String(c === b)));
-  render();
+  if (b.dataset.f === "dist") { const v = b.dataset.v; F.dist.has(v) ? F.dist.delete(v) : F.dist.add(v); if (!F.dist.size) F.unknownDist = false; }
+  if (b.dataset.f === "when") F.when = F.when === "30" ? "" : "30";
+  if (b.dataset.f === "open") F.open = !F.open;
+  resetPages(); render();
 });
-document.getElementById("q").addEventListener("input", ev => { query = ev.target.value; for (const k in pages) pages[k] = 1; render(); });
+document.getElementById("chips").addEventListener("change", ev => {
+  if (ev.target.id !== "month") return;
+  F.when = ev.target.value; resetPages(); render();
+});
+document.getElementById("q").addEventListener("input", ev => { query = ev.target.value; resetPages(); render(); });
 document.getElementById("content").addEventListener("click", ev => {
   const b = ev.target.closest(".pager button"); if (!b || b.disabled) return;
   pages[b.dataset.region] = +b.dataset.page;
   render();
   document.getElementById(b.dataset.region)?.scrollIntoView({ block: "start" });
 });
+document.getElementById("content").addEventListener("click", ev => {
+  const a = ev.target.closest("button[data-act]"); if (!a) return;
+  if (a.dataset.act === "clear") { F.state = ""; F.districts.clear(); F.dist.clear(); F.when = ""; F.open = false; F.unknownDist = false; query = ""; document.getElementById("q").value = ""; resetPages(); render(); }
+  if (a.dataset.act === "unknown") { F.unknownDist = true; render(); }
+});
+document.getElementById("content").addEventListener("change", ev => {
+  const c = ev.target;
+  if (c.dataset.act === "selall") { const shown = UPCOMING.filter(e => passes(e)); shown.forEach(e => c.checked ? ticked.add(e.key) : ticked.delete(e.key)); render(); return; }
+  if (c.dataset.k) { c.checked ? ticked.add(c.dataset.k) : ticked.delete(c.dataset.k); render(); }
+});
+document.addEventListener("click", ev => { if (ev.target.closest('[data-act="unpick"]')) { ticked.clear(); render(); } });
 
 const doy = Math.floor((new Date(todayStr + "T00:00:00Z") - Date.UTC(+todayStr.slice(0, 4), 0, 0)) / 86400000);
 const [qt, qa] = QUOTES[doy % QUOTES.length];
