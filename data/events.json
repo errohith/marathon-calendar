@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17",
-  "updatedAt": "2026-12-17T05:52:59+05:30",
+  "updated": "2026-12-18",
+  "updatedAt": "2026-12-18T05:54:07+05:30",
   "regions": [
     {
       "name": "Tamil Nadu",
@@ -518,7 +518,7 @@
           "city": "Kochi",
           "date": "2026-12-19",
           "link": "https://reg.myraceindia.com/form/MND26",
-          "status": "",
+          "status": "closed",
           "dateNote": "",
           "note": "Night run at Wellington Island, 6:30 PM start",
           "distances": [
@@ -546,7 +546,7 @@
             "Half",
             "10K"
           ],
-          "regCloses": "2026-12-25"
+          "regCloses": "2026-12-20"
         },
         {
           "name": "Good Morning Kasargod Marathon 2026",
