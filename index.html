@@ -233,6 +233,64 @@
     .race { padding:14px 18px; }
     .rname { font-size:1.06rem; }
   }
+  /* stars, facts, view switch, closed group, calendar, race link flash */
+  .rh .right { margin-left:auto; text-align:right; }
+  .rh .count { white-space:nowrap; }
+  html[lang="ta"] h1 { font-size:clamp(1.05rem,3vw,1.6rem); }
+  html[lang="ta"] .tab, html[lang="ta"] .chip, html[lang="ta"] .fbtn, html[lang="ta"] .reg { font-size:.82rem; }
+  @media (max-width:600px) {
+    .hero-btns { flex-direction:column; align-items:stretch; gap:6px; }
+    .hero-btns .share { padding:6px 12px; font-size:.8rem; }
+  }
+  .star { width:36px; height:36px; border-radius:50%; border:1px solid var(--line); background:var(--card); color:var(--muted); font-size:1.15rem; line-height:1; cursor:pointer; flex:none; }
+  .star:hover { border-color:var(--orange); color:var(--orange-text); }
+  .star.on { color:var(--orange); border-color:var(--orange); background:color-mix(in srgb,var(--orange) 10%,var(--card)); }
+  .mstar { width:20px; text-align:center; color:var(--orange); font-size:1.15rem; }
+  .tab.mine[aria-pressed="false"] { color:var(--orange-text); }
+  .facts { display:flex; flex-wrap:wrap; gap:4px 6px; margin-top:5px; }
+  .facts span { font-size:.74rem; font-weight:600; color:var(--text); background:var(--soft); border-radius:6px; padding:2px 8px; }
+  .viewbar { display:flex; align-items:center; gap:8px 14px; flex-wrap:wrap; margin:14px 0 0; }
+  .viewbar .resbar { margin:0; }
+  .seg { display:inline-flex; background:var(--card); border:1px solid var(--line); border-radius:999px; padding:3px; }
+  .seg button { border:0; background:none; padding:6px 14px; border-radius:999px; font-weight:700; font-size:.85rem; color:var(--muted); cursor:pointer; }
+  .seg button[aria-pressed="true"] { background:var(--brand-2); color:var(--on-brand); }
+  .closedtoggle { display:block; width:100%; margin:14px 0 0; padding:11px 14px; border:1px solid var(--line); border-radius:var(--radius); background:var(--soft); color:var(--muted); font-weight:700; text-align:left; cursor:pointer; }
+  .closedtoggle:hover { color:var(--text); }
+  .closedlist .race { opacity:.85; }
+  .race.flash { animation:flash 2.4s ease; }
+  @keyframes flash { 0%,40% { background:color-mix(in srgb,var(--orange) 22%,var(--card)); } 100% { background:var(--card); } }
+  .calwrap { background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); padding:12px; margin-top:10px; }
+  .calhead { display:flex; align-items:center; justify-content:space-between; margin-bottom:8px; }
+  .calhead h3 { margin:0; font-size:1.05rem; }
+  .calnav { width:36px; height:36px; border-radius:50%; border:1px solid var(--line); background:var(--card); font-size:1.3rem; line-height:1; cursor:pointer; color:var(--brand-2); }
+  .calnav:disabled { opacity:.3; cursor:default; }
+  .calgrid { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:4px; }
+  .cw { text-align:center; font-size:.72rem; font-weight:700; color:var(--muted); padding:2px 0 4px; text-transform:uppercase; letter-spacing:.04em; }
+  .cw.we { color:var(--orange-text); }
+  .cd { min-height:84px; border:1px solid var(--line); border-radius:10px; padding:5px 6px; background:var(--card); text-align:left; display:flex; flex-direction:column; gap:3px; font:inherit; color:var(--text); overflow:hidden; }
+  .cd.blank { border:0; background:none; }
+  .cd.we { background:color-mix(in srgb,var(--soft) 55%,var(--card)); }
+  .cd.past { opacity:.45; }
+  .cd.today .dn { background:var(--orange); color:#fff; border-radius:999px; padding:0 6px; }
+  .cd.has { cursor:pointer; border-color:color-mix(in srgb,var(--brand-2) 40%,var(--line)); }
+  .cd.has:hover, .cd.on { border-color:var(--orange); box-shadow:0 0 0 1px var(--orange); }
+  .dn { font-size:.8rem; font-weight:700; align-self:flex-start; }
+  .cn { display:none; }
+  .cr { display:flex; flex-direction:column; gap:2px; min-width:0; }
+  .ce { font-size:.68rem; line-height:1.25; font-weight:600; background:var(--brand-2); color:var(--on-brand); border-radius:4px; padding:1px 4px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .ce.x { background:var(--line); color:var(--muted); }
+  .ce.q { background:var(--warn); color:#fff; }
+  .cm { font-size:.68rem; font-weight:700; color:var(--muted); }
+  .calhint { color:var(--muted); font-size:.88rem; margin:10px 2px 0; }
+  @media (max-width:680px) {
+    .star { width:34px; height:34px; }
+    .calwrap { padding:8px; }
+    .calgrid { gap:3px; }
+    .cd { min-height:48px; padding:4px; align-items:center; }
+    .dn { align-self:center; }
+    .cr { display:none; }
+    .cn { display:block; font-size:.7rem; font-weight:800; background:var(--brand-2); color:var(--on-brand); border-radius:999px; min-width:18px; text-align:center; padding:0 5px; }
+  }
 </style>
 </head>
 <body>
@@ -241,14 +299,15 @@
     <div class="hero-top">
       <img class="club-logo" src="img/koduvai-runners-logo.jpg" alt="Koduvai Runners" width="60" height="60">
       <div>
-        <div class="eyebrow">Koduvai Runners · Race calendar</div>
-        <h1>Find your next start line</h1>
+        <div class="eyebrow" data-i18n="eyebrow">Koduvai Runners · Race calendar</div>
+        <h1 data-i18n="h1">Find your next start line</h1>
         <div class="sub" id="sub">Marathons, half marathons, 10K and ultras with official register links</div>
       </div>
       <a class="nextrace" id="nextrace" hidden></a>
       <div class="hero-btns">
-        <button class="share ghost" id="install" type="button" hidden>Add to home screen</button>
-        <button class="share" id="share" type="button">Share</button>
+        <button class="share ghost" id="install" type="button" hidden data-i18n="install">Add to home screen</button>
+        <button class="share ghost" id="langbtn" type="button" lang="ta">தமிழ்</button>
+        <button class="share" id="share" type="button" data-i18n="share">Share</button>
       </div>
     </div>
     <p class="quote" id="quote"></p>
@@ -258,11 +317,11 @@
 <div class="layout">
 <div class="bar">
   <div class="bar-in">
-    <span class="slbl">State</span>
+    <span class="slbl" data-i18n="lState">State</span>
     <div class="tabs" id="tabs" role="group" aria-label="State"></div>
     <div class="row">
-      <input class="search" id="q" type="search" placeholder="Search" aria-label="Search a race or city">
-      <span class="slbl">District</span>
+      <input class="search" id="q" type="search" placeholder="Search" data-i18n-ph="search" aria-label="Search a race or city">
+      <span class="slbl" data-i18n="lDistrict">District</span>
       <select class="fsel" id="f-district" aria-label="District"></select>
       <button class="fbtn" id="fbtn" type="button" aria-controls="fpanel">Filters</button>
       <div class="fpanel" id="fpanel" role="group" aria-label="Filters"></div>
@@ -274,22 +333,21 @@
 <main>
   <div id="content"><p class="none">Loading…</p></div>
   <details class="openitems open-wrap" id="open-items" hidden>
-    <summary>Open items: races still to confirm or without a link</summary>
+    <summary data-i18n="openItems">Open items: races still to confirm or without a link</summary>
     <ul id="open-list"></ul>
   </details>
   <details class="past" id="past" hidden>
-    <summary>Past races and club results</summary>
+    <summary data-i18n="past">Past races and club results</summary>
     <div id="past-body"></div>
   </details>
   <div class="club-foot">
     <img src="img/koduvai-runners-logo.jpg" alt="" width="40" height="40">
     <b>Koduvai Runners</b>
     <span id="club-links"></span>
-    <a id="suggest" href="#" target="_blank" rel="noopener">Suggest a missing race</a>
+    <a id="suggest" href="#" target="_blank" rel="noopener" data-i18n="suggest">Suggest a missing race</a>
   </div>
   <footer>
-    Facts come only from each event's official website or official registration page. Check the official page before you register.
-    TO CONFIRM means no official page confirms the date or city yet. "No link found" means there is no official registration page yet.
+    <span data-i18n="foot"></span>
     <span id="updated"></span>
   </footer>
 </main>
@@ -299,20 +357,80 @@
 <div class="menu" id="menu" role="dialog" aria-modal="true" aria-labelledby="menu-title" hidden></div>
 <button class="totop" id="totop" type="button" aria-label="Back to top" hidden>↑</button>
 <script>
+// Language: English or Tamil. Race names, cities and districts always stay as the official sites write them.
+let LANG = (() => { try { return localStorage.getItem("lang") === "ta" ? "ta" : "en"; } catch (e) { return "en"; } })();
+const LOC = () => LANG === "ta" ? "ta-IN" : "en-IN";
+const I18N = {
+  en: {
+    eyebrow: "Koduvai Runners · Race calendar", h1: "Find your next start line", share: "Share", copied: "Link copied", install: "Add to home screen", langBtn: "தமிழ்",
+    sub: "{n} races in the next 12 months · updated {d}", nextLbl: "Next race open for registration", search: "Search",
+    lState: "State", lDistrict: "District", lDistance: "Distance", lWhen: "When", lReg: "Registration",
+    "Tamil Nadu": "Tamil Nadu", Karnataka: "Karnataka", Kerala: "Kerala", "Other states": "Other states", all: "All India", mine: "My races",
+    allDistricts: "All districts", allStates: "All states", pickState: "Pick a state for districts", nPicked: "{n} picked",
+    filters: "Filters", next30: "Next 30 days", anyMonth: "Any month", openReg: "Open for registration", showN: "Show {n} races", showN1: "Show 1 race",
+    clearAll: "Clear all", clearFilters: "Clear all filters", "10K": "10K", Half: "Half", Full: "Full", Ultra: "Ultra",
+    races: "{n} races", race1: "1 race", match: "{n} races match", match1: "1 race matches", noDist: "{n} more don't list distances.", showThem: "Show them",
+    pickAll: "Pick all to share", unpickAll: "Unpick all", register: "Register", view: "View", noLink: "no link found",
+    stOpen: "Open · race {w}", stClosed: "Registration closed", stSold: "Sold out", stCloses: "Registration closes {c} · race {w}", stTbc: "TO CONFIRM · expected around {d}", stTbcNoDate: "TO CONFIRM",
+    stNoLink: "No register link yet", stNoLinkW: "No register link yet · race {w}", tomorrow: "tomorrow", today: "today", inDays: "in {n} days", about: "about {w}",
+    closesOn: "Closes {d}", fee: "Fee {f}", saved: "Saved",
+    showMore: "Show {n} more · {m} left", seeAll: "See all {n} {s} races ›", closedGrp: "Registration closed · {n}", closedHide: "Hide closed races",
+    noRaces: "No upcoming events found", noMatch: "No races match these filters.", noMatchQ: "No races match “{q}” with these filters.", dateTbc: "Date not announced",
+    mineEmpty: "Tap ☆ on any race to save it here. Saved races stay on this device.", list: "List", cal: "Calendar",
+    gcal: "Add to Google Calendar", pcal: "Add to phone calendar", wa: "Share on WhatsApp", pick: "Pick for a group share", unpick: "Remove from group share",
+    official: "Open official page", save: "Save to My races", unsave: "Remove from My races", copyLink: "Copy link to this race", linkCopied: "Link to this race copied",
+    clear: "Clear", more: "More for {s}", close: "Close", openItems: "Open items: races still to confirm or without a link", past: "Past races and club results",
+    suggest: "Suggest a missing race", lastUpd: "Last updated {d}.", calPick: "Tap a day to see its races.", calDay: "Races on {d}", calNone: "No races on this day.",
+    foot: "Facts come only from each event's official website or official registration page. Check the official page before you register. TO CONFIRM means no official page confirms the date or city yet. \"No link found\" means there is no official registration page yet.",
+    prevMonth: "Previous month", nextMonth: "Next month", wk: ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+  },
+  ta: {
+    eyebrow: "கொடுவாய் ரன்னர்ஸ் · போட்டி நாட்காட்டி", h1: "உங்கள் அடுத்த ஓட்டத்தைக் கண்டறியுங்கள்", share: "பகிர்", copied: "இணைப்பு நகலெடுக்கப்பட்டது", install: "முகப்புத் திரையில் சேர்", langBtn: "English",
+    sub: "அடுத்த 12 மாதங்களில் {n} போட்டிகள் · புதுப்பிப்பு {d}", nextLbl: "பதிவு திறந்துள்ள அடுத்த போட்டி", search: "தேடு",
+    lState: "மாநிலம்", lDistrict: "மாவட்டம்", lDistance: "தூரம்", lWhen: "எப்போது", lReg: "பதிவு",
+    "Tamil Nadu": "தமிழ்நாடு", Karnataka: "கர்நாடகா", Kerala: "கேரளா", "Other states": "பிற மாநிலங்கள்", all: "அனைத்து இந்தியா", mine: "என் போட்டிகள்",
+    allDistricts: "அனைத்து மாவட்டங்கள்", allStates: "அனைத்து மாநிலங்கள்", pickState: "மாவட்டத்துக்கு முதலில் மாநிலம்", nPicked: "{n} தேர்வு",
+    filters: "வடிகட்டி", next30: "அடுத்த 30 நாட்கள்", anyMonth: "எந்த மாதமும்", openReg: "பதிவு திறந்தவை", showN: "{n} போட்டிகளைக் காட்டு", showN1: "1 போட்டியைக் காட்டு",
+    clearAll: "அனைத்தும் நீக்கு", clearFilters: "வடிகட்டிகளை நீக்கு", "10K": "10K", Half: "அரை மாரத்தான்", Full: "முழு மாரத்தான்", Ultra: "அல்ட்ரா",
+    races: "{n} போட்டிகள்", race1: "1 போட்டி", match: "{n} போட்டிகள் பொருந்துகின்றன", match1: "1 போட்டி பொருந்துகிறது", noDist: "மேலும் {n} போட்டிகளில் தூரம் குறிப்பிடப்படவில்லை.", showThem: "அவற்றைக் காட்டு",
+    pickAll: "அனைத்தையும் பகிர", unpickAll: "தேர்வை நீக்கு", register: "பதிவு செய்", view: "பார்", noLink: "இணைப்பு இல்லை",
+    stOpen: "பதிவு திறந்துள்ளது · போட்டி {w}", stClosed: "பதிவு முடிந்தது", stSold: "இடங்கள் நிரம்பின", stCloses: "பதிவு {c} முடிகிறது · போட்டி {w}", stTbc: "உறுதிசெய்யப்படவில்லை · சுமார் {d}", stTbcNoDate: "உறுதிசெய்யப்படவில்லை",
+    stNoLink: "பதிவு இணைப்பு இன்னும் இல்லை", stNoLinkW: "பதிவு இணைப்பு இன்னும் இல்லை · போட்டி {w}", tomorrow: "நாளை", today: "இன்று", inDays: "{n} நாட்களில்", about: "சுமார் {w}",
+    closesOn: "பதிவு முடிவு {d}", fee: "கட்டணம் {f}", saved: "சேமிக்கப்பட்டது",
+    showMore: "மேலும் {n} காட்டு · {m} மீதம்", seeAll: "{s}: அனைத்து {n} போட்டிகளையும் பார் ›", closedGrp: "பதிவு முடிந்தவை · {n}", closedHide: "பதிவு முடிந்தவற்றை மறை",
+    noRaces: "வரவிருக்கும் போட்டிகள் இல்லை", noMatch: "இந்த வடிகட்டிகளுக்குப் போட்டிகள் இல்லை.", noMatchQ: "“{q}” தேடலுக்குப் போட்டிகள் இல்லை.", dateTbc: "தேதி அறிவிக்கப்படவில்லை",
+    mineEmpty: "எந்தப் போட்டியிலும் ☆ தொட்டு இங்கே சேமிக்கலாம். சேமித்தவை இந்தச் சாதனத்திலேயே இருக்கும்.", list: "பட்டியல்", cal: "நாட்காட்டி",
+    gcal: "கூகுள் நாட்காட்டியில் சேர்", pcal: "ஃபோன் நாட்காட்டியில் சேர்", wa: "வாட்ஸ்அப்பில் பகிர்", pick: "குழுவுக்குப் பகிர தேர்வு செய்", unpick: "குழுப் பகிர்விலிருந்து நீக்கு",
+    official: "அதிகாரப்பூர்வ பக்கத்தைத் திற", save: "என் போட்டிகளில் சேமி", unsave: "என் போட்டிகளிலிருந்து நீக்கு", copyLink: "இந்தப் போட்டியின் இணைப்பை நகலெடு", linkCopied: "போட்டியின் இணைப்பு நகலெடுக்கப்பட்டது",
+    clear: "நீக்கு", more: "{s}: மேலும்", close: "மூடு", openItems: "நிலுவை: உறுதிசெய்யப்படாத அல்லது இணைப்பு இல்லாத போட்டிகள்", past: "முடிந்த போட்டிகள் மற்றும் கிளப் முடிவுகள்",
+    suggest: "விடுபட்ட போட்டியைப் பரிந்துரை", lastUpd: "கடைசிப் புதுப்பிப்பு {d}.", calPick: "போட்டிகளைப் பார்க்க ஒரு நாளைத் தொடுங்கள்.", calDay: "{d} அன்று போட்டிகள்", calNone: "இந்த நாளில் போட்டிகள் இல்லை.",
+    foot: "ஒவ்வொரு போட்டியின் அதிகாரப்பூர்வ இணையதளம் அல்லது பதிவுப் பக்கத்தில் உள்ள தகவல்கள் மட்டுமே இங்கே உள்ளன. பதிவு செய்யும் முன் அதிகாரப்பூர்வ பக்கத்தைச் சரிபார்க்கவும். \"உறுதிசெய்யப்படவில்லை\" என்றால் தேதி அல்லது நகரம் இன்னும் அதிகாரப்பூர்வமாக உறுதிசெய்யப்படவில்லை.",
+    prevMonth: "முந்தைய மாதம்", nextMonth: "அடுத்த மாதம்", wk: ["திங்","செவ்","புத","வியா","வெள்","சனி","ஞாயி"],
+  },
+};
+const t = (k, v = {}) => String(I18N[LANG][k] ?? I18N.en[k] ?? k).replace(/\{(\w+)\}/g, (_, x) => v[x] ?? "");
+const tn = (n, k1, kn, v = {}) => n === 1 ? t(k1, v) : t(kn, { n, ...v });
+function applyStatic() {
+  document.documentElement.lang = LANG === "ta" ? "ta" : "en";
+  document.querySelectorAll("[data-i18n]").forEach(el => { el.textContent = t(el.dataset.i18n); });
+  document.querySelectorAll("[data-i18n-ph]").forEach(el => { el.placeholder = t(el.dataset.i18nPh); });
+}
 const ICONS = {
   pin: '<svg class="ico" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',
   cal: '<svg class="ico" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
   phone: '<svg class="ico" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg>',
   chat: '<svg class="ico" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.8 7L4 20l1.1-4.6A8 8 0 1 1 21 12z"/></svg>',
   check: '<svg class="ico" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 12l3 3 5-6"/></svg>',
-  link: '<svg class="ico" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>',
+  ext: '<svg class="ico" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>',
+  link: '<svg class="ico" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>',
   run: '<svg class="ico" viewBox="0 0 24 24"><circle cx="14" cy="4" r="2"/><path d="M6 21l3-6 3 2 1 4M9 15l1-5 4 1 3 3M10 10l-3 2"/></svg>',
 };
 const WEEKDAYS = ["SUN","MON","TUE","WED","THU","FRI","SAT"];
 const MONTHS = ["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"];
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
 const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, "-");
-const longDate = d => new Date(d + "T00:00:00").toLocaleDateString("en-IN", { weekday:"short", day:"numeric", month:"short", year:"numeric" });
+const enDate = d => new Date(d + "T00:00:00").toLocaleDateString("en-IN", { weekday:"short", day:"numeric", month:"short", year:"numeric" });
+const longDate = d => new Date(d + "T00:00:00").toLocaleDateString(LOC(), { weekday:"short", day:"numeric", month:"short", year:"numeric" });
 const todayStr = new Date().toLocaleDateString("en-CA", { timeZone:"Asia/Kolkata" });
 const daysTo = d => Math.round((new Date(d + "T00:00:00") - new Date(todayStr + "T00:00:00")) / 86400000);
 const horizon = (() => { const [y, m, d] = todayStr.split("-"); return `${+y + 1}-${m}-${d}`; })();
@@ -436,21 +554,36 @@ let CLUB = { links: [], suggestUrl: "", results: [] }, PAST = [];
 const PAGE_SIZE = 10;      // races shown per state before "Show more"
 const ALL_PREVIEW = 3;     // races per state in the All India view
 const DEFAULT_STATE = "Tamil Nadu";
-const shown = {};          // how many races are shown per state (grows with "Show more")
-const MONTH_LONG = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+const MINE = "__mine";     // the "My races" tab
+const shown = {};          // how many open races are shown per state (grows with "Show more")
+const showClosed = {};     // states whose closed races are unfolded
+let VIEW = "list", calMonth = "", calDay = "";
+const SAVED = new Set((() => { try { return JSON.parse(localStorage.getItem("savedRaces") || "[]"); } catch (e) { return []; } })());
+const storeSaved = () => { try { localStorage.setItem("savedRaces", JSON.stringify([...SAVED])); } catch (e) {} };
+const raceUrl = e => `${SITE_URL}#race-${e.key}`;
+const ymName = ym => { const [y, m] = ym.split("-"); return new Date(+y, +m - 1, 1).toLocaleDateString(LOC(), { month: "long", year: "numeric" }); };
+const ymShort = ym => { const [y, m] = ym.split("-"); return new Date(+y, +m - 1, 1).toLocaleDateString(LOC(), { month: "short", year: "numeric" }); };
+const dayMonth = d => new Date(d + "T00:00:00").toLocaleDateString(LOC(), { day: "numeric", month: "short" });
+const stateName = s => s === MINE ? t("mine") : s ? t(s) : t("all");
+const isClosed = e => e.status === "closed";
 
+function whenText(e) {
+  if (!e.date) return "";
+  const left = daysTo(e.date);
+  const w = left === 0 ? t("today") : left === 1 ? t("tomorrow") : t("inDays", { n: left });
+  return e.dateNote ? t("about", { w }) : w;
+}
 function statusOf(e) {
-  const closed = e.status === "closed";
+  const closed = isClosed(e);
   const soldOut = closed && /sold\s*out/i.test(`${e.note || ""} ${e.status}`);
   const cl = closesOn(e);
   const clDays = cl ? daysTo(cl) : null;
-  const left = e.date ? daysTo(e.date) : null;
-  const when = left == null ? "" : `${e.dateNote ? "about " : ""}${left === 1 ? "tomorrow" : `in ${left} days`}`;
-  if (closed) return { cls: "closed", text: soldOut ? "Sold out" : "Registration closed", closed };
-  if (e.dateNote) return { cls: "tbc", text: `TO CONFIRM${e.date ? " · expected around " + longDate(e.date) : ""}`, closed };
-  if (!e.link) return { cls: "nolink", text: `No register link yet${when ? " · race " + when : ""}`, closed };
-  if (cl && clDays >= 0 && clDays <= 7) return { cls: "urgent", text: `Registration closes ${clDays === 0 ? "today" : clDays === 1 ? "tomorrow" : `in ${clDays} days`} · race ${when}`, closed, urgent: true };
-  return { cls: "open", text: `Open · race ${when}`, closed };
+  const w = whenText(e);
+  if (closed) return { cls: "closed", text: soldOut ? t("stSold") : t("stClosed"), closed };
+  if (e.dateNote) return { cls: "tbc", text: e.date ? t("stTbc", { d: longDate(e.date) }) : t("stTbcNoDate"), closed };
+  if (!e.link) return { cls: "nolink", text: w ? t("stNoLinkW", { w }) : t("stNoLink"), closed };
+  if (cl && clDays >= 0 && clDays <= 7) return { cls: "urgent", text: t("stCloses", { c: clDays === 0 ? t("today") : clDays === 1 ? t("tomorrow") : t("inDays", { n: clDays }), w }), closed };
+  return { cls: "open", text: t("stOpen", { w }), closed };
 }
 
 function rowHtml(e) {
@@ -461,16 +594,22 @@ function rowHtml(e) {
     : `<div class="dblock tbc"><span class="dw">DATE</span><span class="dd">?</span><span class="dm">TBC</span></div>`;
   const st = statusOf(e);
   const dists = distances(e);
-  const picked = ticked.has(e.key);
-  const note = e.note && !/^registrations? closed/i.test(e.note) ? `<div class="rnote">${esc(e.note)}</div>` : "";
+  const picked = ticked.has(e.key), saved = SAVED.has(e.key);
+  const cl = closesOn(e);
+  const facts = [
+    !st.closed && cl && daysTo(cl) >= 0 && st.cls !== "urgent" ? t("closesOn", { d: dayMonth(cl) }) : "",
+    e.fee ? t("fee", { f: e.fee }) : "",
+  ].filter(Boolean);
+  const note = e.note && !/^registrations? close/i.test(e.note) ? `<div class="rnote">${esc(e.note)}</div>` : "";
   const cta = e.link
-    ? `<a class="reg ${st.closed ? "closed" : ""}" href="${esc(e.link)}" target="_blank" rel="noopener">${st.closed ? "View" : "Register"}</a>`
-    : `<span class="none">no link found</span>`;
-  return `<article class="race ${st.closed ? "is-closed" : ""} ${picked ? "sel" : ""}">${dblock}
+    ? `<a class="reg ${st.closed ? "closed" : ""}" href="${esc(e.link)}" target="_blank" rel="noopener">${st.closed ? t("view") : t("register")}</a>`
+    : `<span class="none">${t("noLink")}</span>`;
+  return `<article class="race ${st.closed ? "is-closed" : ""} ${picked ? "sel" : ""}" id="race-${esc(e.key)}">${dblock}
     <div class="rbody"><h3 class="rname">${esc(e.name)}</h3>
-      <div class="rmeta">${esc(e.city)}${dists.length ? " · " + esc(dists.join(" · ")) : ""}</div>
-      <div class="st ${st.cls}"${tbc ? ` title="${esc(e.dateNote)}"` : ""}>${st.cls === "open" || st.cls === "urgent" ? "● " : ""}${esc(st.text)}${picked ? `<span class="picked">✓ Picked</span>` : ""}</div>${note}</div>
-    <div class="ract">${cta}<button class="more" type="button" data-menu="${esc(e.key)}" aria-label="More for ${esc(e.name)}" aria-haspopup="dialog">⋯</button></div></article>`;
+      <div class="rmeta">${esc(e.city)}${dists.length ? " · " + dists.map(d => esc(t(d))).join(" · ") : ""}</div>
+      <div class="st ${st.cls}"${tbc ? ` title="${esc(e.dateNote)}"` : ""}>${st.cls === "open" || st.cls === "urgent" ? "● " : ""}${esc(st.text)}${picked ? `<span class="picked">✓ ${esc(t("nPicked", { n: "" }).trim())}</span>` : ""}</div>
+      ${facts.length ? `<div class="facts">${facts.map(f => `<span>${esc(f)}</span>`).join("")}</div>` : ""}${note}</div>
+    <div class="ract">${cta}<button class="star ${saved ? "on" : ""}" type="button" data-star="${esc(e.key)}" aria-pressed="${saved}" aria-label="${esc(saved ? t("unsave") : t("save"))}" title="${esc(saved ? t("unsave") : t("save"))}">${saved ? "★" : "☆"}</button><button class="more" type="button" data-menu="${esc(e.key)}" aria-label="${esc(t("more", { s: e.name }))}" aria-haspopup="dialog">⋯</button></div></article>`;
 }
 
 const inWindow = e => !e.date || (e.date > todayStr && e.date <= horizon);
@@ -481,8 +620,9 @@ function filterCount() { return F.districts.size + F.dist.size + (F.when ? 1 : 0
 function anyFilter() { return !!(filterCount() || query.trim()); }
 function passes(e) {
   const q = query.trim().toLowerCase();
-  if (F.state && e.stateGroup !== F.state) return false;
-  if (F.state && F.districts.size && !F.districts.has(e.district)) return false;
+  if (F.state === MINE) { if (!SAVED.has(e.key)) return false; }
+  else if (F.state && e.stateGroup !== F.state) return false;
+  if (F.state && F.state !== MINE && F.districts.size && !F.districts.has(e.district)) return false;
   if (q && !`${e.name} ${e.city} ${e.district} ${e.stateGroup} ${e.region}`.toLowerCase().includes(q)) return false;
   if (F.dist.size) {
     const ds = distances(e);
@@ -491,31 +631,31 @@ function passes(e) {
   }
   if (F.when === "30" && !(e.date && daysTo(e.date) <= 30)) return false;
   if (/^\d{4}-\d{2}$/.test(F.when) && !(e.date || "").startsWith(F.when)) return false;
-  if (F.open && (e.status === "closed" || !e.link)) return false;
+  if (F.open && (isClosed(e) || !e.link)) return false;
   return true;
 }
-const monthName = ym => { const [y, m] = ym.split("-"); return `${MONTH_LONG[+m - 1]} ${y}`; };
-const monthShort = ym => { const [y, m] = ym.split("-"); return `${MONTH_LONG[+m - 1].slice(0, 3)} ${y}`; };
 
 function renderTabs() {
   const count = s => UPCOMING.filter(e => e.stateGroup === s).length;
+  const mine = UPCOMING.filter(e => SAVED.has(e.key)).length;
   document.getElementById("tabs").innerHTML =
-    STATES.map(s => `<button class="tab" type="button" data-state="${esc(s)}" aria-pressed="${F.state === s}">${esc(s)}<span class="n">${count(s)}</span></button>`).join("") +
-    `<button class="tab" type="button" data-state="" aria-pressed="${!F.state}">All India<span class="n">${UPCOMING.length}</span></button>`;
+    STATES.map(s => `<button class="tab" type="button" data-state="${esc(s)}" aria-pressed="${F.state === s}">${esc(t(s))}<span class="n">${count(s)}</span></button>`).join("") +
+    `<button class="tab" type="button" data-state="" aria-pressed="${!F.state}">${esc(t("all"))}<span class="n">${UPCOMING.length}</span></button>` +
+    `<button class="tab mine" type="button" data-state="${MINE}" aria-pressed="${F.state === MINE}">★ ${esc(t("mine"))}<span class="n">${mine}</span></button>`;
 }
 
 function renderDistrict() {
   const dsel = document.getElementById("f-district");
-  const word = F.state === "Other states" ? "state" : "district";
-  if (!F.state) { dsel.innerHTML = `<option value="">Pick a state for districts</option>`; dsel.disabled = true; dsel.classList.remove("on"); return; }
+  const other = F.state === "Other states";
+  if (!F.state || F.state === MINE) { dsel.innerHTML = `<option value="">${esc(t("pickState"))}</option>`; dsel.disabled = true; dsel.classList.remove("on"); return; }
   const by = {};
   for (const e of UPCOMING) if (e.stateGroup === F.state) by[e.district] = (by[e.district] || 0) + 1;
   const names = Object.keys(by).sort((a, b) => a.localeCompare(b));
   const one = F.districts.size === 1 ? [...F.districts][0] : "";
   dsel.disabled = false;
   dsel.classList.toggle("on", F.districts.size > 0);
-  dsel.innerHTML = `<option value="">All ${word}s</option>` +
-    (F.districts.size > 1 ? `<option value="__multi" selected>${F.districts.size} ${word}s picked</option>` : "") +
+  dsel.innerHTML = `<option value="">${esc(t(other ? "allStates" : "allDistricts"))}</option>` +
+    (F.districts.size > 1 ? `<option value="__multi" selected>${esc(t("nPicked", { n: F.districts.size }))}</option>` : "") +
     names.map(d => `<option value="${esc(d)}" ${one === d ? "selected" : ""}>${esc(d)} (${by[d]})</option>`).join("");
 }
 
@@ -523,28 +663,28 @@ function renderFilters(nShown) {
   const months = [...new Set(UPCOMING.filter(e => e.date).map(e => e.date.slice(0, 7)))].sort();
   const isMonth = /^\d{4}-\d{2}$/.test(F.when);
   document.getElementById("fpanel").innerHTML =
-    `<div class="sheet-only"><div class="grab"></div><div class="sheet-h"><h3>Filters</h3><button class="close" type="button" data-act="fclose" aria-label="Close filters">×</button></div></div>` +
-    `<span class="lbl">Distance</span><div class="grp">` +
-    ["10K", "Half", "Full", "Ultra"].map(d => `<button class="chip" type="button" data-f="dist" data-v="${d}" aria-pressed="${F.dist.has(d)}">${d}</button>`).join("") + `</div>` +
-    `<span class="lbl">When</span><div class="grp"><button class="chip" type="button" data-f="when" data-v="30" aria-pressed="${F.when === "30"}">Next 30 days</button>` +
-    `<select class="fsel ${isMonth ? "on" : ""}" id="month" aria-label="Month"><option value="">Any month</option>${months.map(m => `<option value="${m}" ${F.when === m ? "selected" : ""}>${monthShort(m)}</option>`).join("")}</select></div>` +
-    `<span class="lbl">Registration</span><div class="grp"><button class="chip" type="button" data-f="open" aria-pressed="${F.open}">Open for registration</button></div>` +
-    `<div class="sheet-only"><button class="go" type="button" data-act="fclose">Show ${nShown} race${nShown === 1 ? "" : "s"}</button>` +
-    `<button class="linkbtn clear-all" type="button" data-act="clear">Clear all filters</button></div>`;
+    `<div class="sheet-only"><div class="grab"></div><div class="sheet-h"><h3>${esc(t("filters"))}</h3><button class="close" type="button" data-act="fclose" aria-label="${esc(t("close"))}">×</button></div></div>` +
+    `<span class="lbl">${esc(t("lDistance"))}</span><div class="grp">` +
+    ["10K", "Half", "Full", "Ultra"].map(d => `<button class="chip" type="button" data-f="dist" data-v="${d}" aria-pressed="${F.dist.has(d)}">${esc(t(d))}</button>`).join("") + `</div>` +
+    `<span class="lbl">${esc(t("lWhen"))}</span><div class="grp"><button class="chip" type="button" data-f="when" data-v="30" aria-pressed="${F.when === "30"}">${esc(t("next30"))}</button>` +
+    `<select class="fsel ${isMonth ? "on" : ""}" id="month" aria-label="${esc(t("lWhen"))}"><option value="">${esc(t("anyMonth"))}</option>${months.map(m => `<option value="${m}" ${F.when === m ? "selected" : ""}>${esc(ymShort(m))}</option>`).join("")}</select></div>` +
+    `<span class="lbl">${esc(t("lReg"))}</span><div class="grp"><button class="chip" type="button" data-f="open" aria-pressed="${F.open}">${esc(t("openReg"))}</button></div>` +
+    `<div class="sheet-only"><button class="go" type="button" data-act="fclose">${esc(tn(nShown, "showN1", "showN"))}</button>` +
+    `<button class="linkbtn clear-all" type="button" data-act="clear">${esc(t("clearFilters"))}</button></div>`;
   const n = filterCount();
-  document.getElementById("fbtn").innerHTML = `Filters${n ? `<b>${n}</b>` : ""}`;
+  document.getElementById("fbtn").innerHTML = `${esc(t("filters"))}${n ? `<b>${n}</b>` : ""}`;
 }
 
 function renderActive() {
   const chips = [];
   for (const d of F.districts) chips.push([`district:${d}`, d]);
-  for (const d of F.dist) chips.push([`dist:${d}`, d]);
-  if (F.when === "30") chips.push(["when", "Next 30 days"]);
-  else if (F.when) chips.push(["when", monthShort(F.when)]);
-  if (F.open) chips.push(["open", "Open for registration"]);
+  for (const d of F.dist) chips.push([`dist:${d}`, t(d)]);
+  if (F.when === "30") chips.push(["when", t("next30")]);
+  else if (F.when) chips.push(["when", ymShort(F.when)]);
+  if (F.open) chips.push(["open", t("openReg")]);
   if (query.trim()) chips.push(["q", `“${query.trim()}”`]);
   document.getElementById("active").innerHTML = chips.length
-    ? chips.map(([k, t]) => `<button class="x" type="button" data-rm="${esc(k)}" aria-label="Remove ${esc(t)}">${esc(t)} ✕</button>`).join("") + `<button class="linkbtn" type="button" data-act="clear">Clear all</button>`
+    ? chips.map(([k, x]) => `<button class="x" type="button" data-rm="${esc(k)}" aria-label="${esc(t("clear"))} ${esc(x)}">${esc(x)} ✕</button>`).join("") + `<button class="linkbtn" type="button" data-act="clear">${esc(t("clearAll"))}</button>`
     : "";
 }
 
@@ -555,7 +695,67 @@ function listByMonth(evs) {
     if (!groups.length || groups[groups.length - 1].k !== k) groups.push({ k, evs: [] });
     groups[groups.length - 1].evs.push(e);
   }
-  return groups.map(g => `<div class="mh"><h3>${g.k ? monthName(g.k) : "Date not announced"}</h3><span class="count">${g.evs.length} race${g.evs.length === 1 ? "" : "s"}</span></div><div class="list">${g.evs.map(rowHtml).join("")}</div>`).join("");
+  return groups.map(g => `<div class="mh"><h3>${esc(g.k ? ymName(g.k) : t("dateTbc"))}</h3><span class="count">${esc(tn(g.evs.length, "race1", "races"))}</span></div><div class="list">${g.evs.map(rowHtml).join("")}</div>`).join("");
+}
+
+function calendarHtml(evs) {
+  const dated = evs.filter(e => e.date);
+  const months = [...new Set(dated.map(e => e.date.slice(0, 7)))].sort();
+  const first = todayStr.slice(0, 7), last = horizon.slice(0, 7);
+  if (!calMonth || calMonth < first || calMonth > last) calMonth = months[0] || first;
+  const [y, m] = calMonth.split("-").map(Number);
+  const startDow = (new Date(y, m - 1, 1).getDay() + 6) % 7;   // Monday first
+  const nDays = new Date(y, m, 0).getDate();
+  const byDay = {};
+  for (const e of dated) if (e.date.startsWith(calMonth)) (byDay[e.date] ||= []).push(e);
+  const step = d => { const x = new Date(y, m - 1 + d, 1); return `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, "0")}`; };
+  const prev = step(-1), next = step(1);
+  let cells = "";
+  for (let i = 0; i < startDow; i++) cells += `<div class="cd blank"></div>`;
+  for (let d = 1; d <= nDays; d++) {
+    const ds = `${calMonth}-${String(d).padStart(2, "0")}`;
+    const list = byDay[ds] || [];
+    const dow = (startDow + d - 1) % 7;
+    const cls = ["cd", dow >= 5 ? "we" : "", ds === todayStr ? "today" : "", ds < todayStr ? "past" : "", list.length ? "has" : "", calDay === ds ? "on" : ""].join(" ");
+    const inner = list.length
+      ? `<span class="cn">${list.length}</span><span class="cr">${list.slice(0, 2).map(e => `<span class="ce ${isClosed(e) ? "x" : ""} ${e.dateNote ? "q" : ""}">${esc(e.name)}</span>`).join("")}${list.length > 2 ? `<span class="cm">+${list.length - 2}</span>` : ""}</span>`
+      : "";
+    cells += list.length
+      ? `<button class="${cls}" type="button" data-day="${ds}" aria-label="${esc(longDate(ds))}: ${esc(tn(list.length, "race1", "races"))}"><span class="dn">${d}</span>${inner}</button>`
+      : `<div class="${cls}"><span class="dn">${d}</span></div>`;
+  }
+  const dayList = calDay && calDay.startsWith(calMonth) ? (byDay[calDay] || []) : null;
+  return `<div class="calwrap"><div class="calhead">
+      <button class="calnav" type="button" data-cal="${prev}" ${prev < first ? "disabled" : ""} aria-label="${esc(t("prevMonth"))}">‹</button>
+      <h3>${esc(ymName(calMonth))}</h3>
+      <button class="calnav" type="button" data-cal="${next}" ${next > last ? "disabled" : ""} aria-label="${esc(t("nextMonth"))}">›</button></div>
+    <div class="calgrid">${I18N[LANG].wk.map((w, i) => `<div class="cw ${i >= 5 ? "we" : ""}">${esc(w)}</div>`).join("")}${cells}</div></div>` +
+    (dayList ? `<div class="mh"><h3>${esc(t("calDay", { d: longDate(calDay) }))}</h3></div>${dayList.length ? `<div class="list">${dayList.map(rowHtml).join("")}</div>` : `<p class="none">${esc(t("calNone"))}</p>`}`
+      : `<p class="calhint">${esc(t("calPick"))}</p>`);
+}
+
+function stateSection(s, evs, allTicked) {
+  const id = slug(s === MINE ? "my-races" : s);
+  const title = F.districts.size && F.state === s ? `${t(s)} · ${[...F.districts].join(", ")}` : stateName(s);
+  let h = `<section class="region"><div class="rh" id="${id}"><h2>${esc(title)}</h2><span class="count">${esc(tn(evs.length, "race1", "races"))}</span>` +
+    (F.state && evs.length ? `<span class="right"><button class="linkbtn" type="button" data-act="selall">${esc(allTicked ? t("unpickAll") : t("pickAll"))}</button></span>` : "") + `</div>`;
+  if (!evs.length) return h + `<div class="list"><p class="none empty">${esc(s === MINE ? t("mineEmpty") : t("noRaces"))}</p></div></section>`;
+  // Open races first, by date; closed races folded at the end, also by date.
+  const open = evs.filter(e => !isClosed(e)), closed = evs.filter(isClosed);
+  if (F.state) {
+    const n = Math.min(shown[id] || PAGE_SIZE, open.length);
+    h += listByMonth(open.slice(0, n));
+    if (open.length > n) h += `<button class="showmore" type="button" data-more="${id}">${esc(t("showMore", { n: Math.min(PAGE_SIZE, open.length - n), m: open.length - n }))}</button>`;
+    if (closed.length) {
+      h += `<button class="closedtoggle" type="button" data-closed="${id}" aria-expanded="${!!showClosed[id]}">${esc(showClosed[id] ? t("closedHide") : t("closedGrp", { n: closed.length }))} <span aria-hidden="true">${showClosed[id] ? "▴" : "▾"}</span></button>`;
+      if (showClosed[id]) h += `<div class="closedlist">${listByMonth(closed)}</div>`;
+    }
+  } else {
+    const pick = [...open, ...closed].slice(0, ALL_PREVIEW);
+    h += `<div class="list">${pick.map(rowHtml).join("")}</div>`;
+    if (evs.length > ALL_PREVIEW) h += `<button class="showmore" type="button" data-state="${esc(s)}">${esc(t("seeAll", { n: evs.length, s: t(s) }))}</button>`;
+  }
+  return h + `</section>`;
 }
 
 function render() {
@@ -566,31 +766,24 @@ function render() {
   renderActive();
   const noDist = F.dist.size && !F.unknownDist ? UPCOMING.filter(e => { if (distances(e).length) return false; const d = F.dist; F.dist = new Set(); const ok = passes(e); F.dist = d; return ok; }).length : 0;
   const allTicked = shownAll.length && shownAll.every(e => ticked.has(e.key));
-  let html = "";
+  let html = `<div class="viewbar"><div class="seg" role="group"><button type="button" data-view="list" aria-pressed="${VIEW === "list"}">☰ ${esc(t("list"))}</button><button type="button" data-view="cal" aria-pressed="${VIEW === "cal"}">▦ ${esc(t("cal"))}</button></div>`;
   if (anyFilter() || noDist) {
-    html += `<div class="resbar"><span>${shownAll.length} race${shownAll.length === 1 ? "" : "s"} match</span>` +
-      (noDist ? `<span>${noDist} more don't list distances. <button class="linkbtn" type="button" data-act="unknown">Show them</button></span>` : "") + `</div>`;
+    html += `<div class="resbar"><span>${esc(tn(shownAll.length, "match1", "match"))}</span>` +
+      (noDist ? `<span>${esc(t("noDist", { n: noDist }))} <button class="linkbtn" type="button" data-act="unknown">${esc(t("showThem"))}</button></span>` : "") + `</div>`;
   }
-  const states = F.state ? [F.state] : STATES;
-  for (const s of states) {
-    const evs = shownAll.filter(e => e.stateGroup === s);
-    if (!F.state && !evs.length && anyFilter()) continue;
-    const id = slug(s);
-    const title = F.districts.size && F.state === s ? `${s} · ${[...F.districts].join(", ")}` : s;
-    html += `<section class="region"><div class="rh" id="${id}"><h2>${esc(title)}</h2><span class="count">${evs.length} race${evs.length === 1 ? "" : "s"}</span>` +
-      (F.state && evs.length ? `<span class="right" style="margin-left:auto"><button class="linkbtn" type="button" data-act="selall">${allTicked ? "Unpick all" : "Pick all to share"}</button></span>` : "") + `</div>`;
-    if (!evs.length) { html += `<div class="list"><p class="none empty">No upcoming events found</p></div></section>`; continue; }
-    if (F.state) {
-      const n = Math.min(shown[id] || PAGE_SIZE, evs.length);
-      html += listByMonth(evs.slice(0, n));
-      if (evs.length > n) html += `<button class="showmore" type="button" data-more="${id}">Show ${Math.min(PAGE_SIZE, evs.length - n)} more · ${evs.length - n} left</button>`;
-    } else {
-      html += `<div class="list">${evs.slice(0, ALL_PREVIEW).map(rowHtml).join("")}</div>`;
-      if (evs.length > ALL_PREVIEW) html += `<button class="showmore" type="button" data-state="${esc(s)}">See all ${evs.length} ${esc(s)} races ›</button>`;
+  html += `</div>`;
+  if (VIEW === "cal") {
+    html += `<section class="region"><div class="rh"><h2>${esc(stateName(F.state))}</h2><span class="count">${esc(tn(shownAll.length, "race1", "races"))}</span></div>${calendarHtml(shownAll)}</section>`;
+  } else if (F.state) {
+    html += stateSection(F.state, shownAll, allTicked);
+  } else {
+    for (const s of STATES) {
+      const evs = shownAll.filter(e => e.stateGroup === s);
+      if (!evs.length && anyFilter()) continue;
+      html += stateSection(s, evs, allTicked);
     }
-    html += `</section>`;
   }
-  if (!shownAll.length && anyFilter()) html += `<p class="none">${query.trim() ? `No races match “${esc(query)}” with these filters.` : "No races match these filters."} <button class="linkbtn" type="button" data-act="clear">Clear filters</button></p>`;
+  if (!shownAll.length && anyFilter()) html += `<p class="none">${esc(query.trim() ? t("noMatchQ", { q: query.trim() }) : t("noMatch"))} <button class="linkbtn" type="button" data-act="clear">${esc(t("clearFilters"))}</button></p>`;
   document.getElementById("content").innerHTML = html;
   const open = UPCOMING.filter(e => e.dateNote || !e.link).sort(byDate).map(e => `${esc(e.name)} (${esc(e.region)}): ${[e.dateNote ? "[TO CONFIRM]" : "", !e.link ? "no link found" : ""].filter(Boolean).join("; ")}`);
   document.getElementById("open-list").innerHTML = open.map(o => `<li>${o}</li>`).join("");
@@ -605,32 +798,35 @@ function renderShare() {
   document.body.classList.toggle("has-sel", picked.length > 0);
   if (!picked.length) { bar?.remove(); return; }
   if (!bar) { bar = document.createElement("div"); bar.id = "sharebar"; bar.className = "sharebar"; document.body.appendChild(bar); }
-  const lines = picked.map((e, i) => `${i + 1}. ${e.name}\n   ${e.date ? (e.dateNote ? "Expected around " : "") + longDate(e.date) : "Date not announced"} · ${e.city}\n   ${e.link ? (e.status === "closed" ? "Registration closed: " : "Register: ") + e.link : "No register link yet"}`);
-  const text = `Races picked from the Koduvai Runners race calendar\n\n${lines.join("\n\n")}\n\nMore races: ${location.href}`;
-  bar.innerHTML = `<div class="sharebar-in"><b>${picked.length} picked</b><button class="clr" type="button" data-act="unpick">Clear</button><a class="wa" href="https://wa.me/?text=${encodeURIComponent(text)}" target="_blank" rel="noopener">Share on WhatsApp</a></div>`;
+  const lines = picked.map((e, i) => `${i + 1}. ${e.name}\n   ${e.date ? (e.dateNote ? "Expected around " : "") + enDate(e.date) : "Date not announced"} · ${e.city}\n   ${e.link ? (isClosed(e) ? "Registration closed: " : "Register: ") + e.link : "No register link yet"}`);
+  const text = `Races picked from the Koduvai Runners race calendar\n\n${lines.join("\n\n")}\n\nMore races: ${location.href.split("#")[0]}`;
+  bar.innerHTML = `<div class="sharebar-in"><b>${esc(t("nPicked", { n: picked.length }))}</b><button class="clr" type="button" data-act="unpick">${esc(t("clear"))}</button><a class="wa" href="https://wa.me/?text=${encodeURIComponent(text)}" target="_blank" rel="noopener">${esc(t("wa"))}</a></div>`;
 }
 
-// The race menu (⋯): calendar, WhatsApp, pick for a group share, official page.
+// The race menu (⋯): calendar, WhatsApp, save, pick for a group share, link, official page.
 let menuFor = null, menuOpener = null;
 function openMenu(key, opener) {
   const e = UPCOMING.find(x => x.key === key); if (!e) return;
   menuFor = key; menuOpener = opener;
   const tbc = !!e.dateNote;
-  const when = !e.date ? "Date not announced" : tbc ? `Expected around ${longDate(e.date)}` : longDate(e.date);
-  const shareText = `${e.name}\n${when} · ${e.city}\n${e.link ? "Register: " + e.link + "\n" : ""}More races: ${SITE_URL}`;
+  const when = !e.date ? t("dateTbc") : tbc ? t("stTbc", { d: longDate(e.date) }) : longDate(e.date);
+  const enWhen = !e.date ? "Date not announced" : tbc ? `Expected around ${enDate(e.date)}` : enDate(e.date);
+  const shareText = `${e.name}\n${enWhen} · ${e.city}\n${e.link ? "Register: " + e.link + "\n" : ""}Details: ${raceUrl(e)}`;
   let items = "";
   if (e.date) {
     const title = e.name + (tbc ? " (date to confirm)" : "");
-    const details = `${e.link ? "Register: " + e.link + "\n" : ""}From the Koduvai Runners race calendar: ${SITE_URL}`;
+    const details = `${e.link ? "Register: " + e.link + "\n" : ""}From the Koduvai Runners race calendar: ${raceUrl(e)}`;
     const g = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(title)}&dates=${ymd(e.date)}/${ymd(nextDay(e.date))}&location=${encodeURIComponent(e.city)}&details=${encodeURIComponent(details)}`;
-    items += `<a class="mi" href="${esc(g)}" target="_blank" rel="noopener">${ICONS.cal}Add to Google Calendar</a>`;
-    items += `<button class="mi ics" type="button" data-ics="${esc(JSON.stringify({ title, date: e.date, city: e.city, details }))}">${ICONS.phone}Add to phone calendar</button>`;
+    items += `<a class="mi" href="${esc(g)}" target="_blank" rel="noopener">${ICONS.cal}${esc(t("gcal"))}</a>`;
+    items += `<button class="mi ics" type="button" data-ics="${esc(JSON.stringify({ title, date: e.date, city: e.city, details }))}">${ICONS.phone}${esc(t("pcal"))}</button>`;
   }
-  items += `<a class="mi" href="https://wa.me/?text=${encodeURIComponent(shareText)}" target="_blank" rel="noopener">${ICONS.chat}Share on WhatsApp</a>`;
-  items += `<button class="mi" type="button" data-act="pick">${ICONS.check}${ticked.has(key) ? "Remove from group share" : "Pick for a group share"}</button>`;
-  if (e.link) items += `<a class="mi" href="${esc(e.link)}" target="_blank" rel="noopener">${ICONS.link}Open official page</a>`;
+  items += `<a class="mi" href="https://wa.me/?text=${encodeURIComponent(shareText)}" target="_blank" rel="noopener">${ICONS.chat}${esc(t("wa"))}</a>`;
+  items += `<button class="mi" type="button" data-act="save"><span class="mstar">${SAVED.has(key) ? "★" : "☆"}</span>${esc(SAVED.has(key) ? t("unsave") : t("save"))}</button>`;
+  items += `<button class="mi" type="button" data-act="pick">${ICONS.check}${esc(ticked.has(key) ? t("unpick") : t("pick"))}</button>`;
+  items += `<button class="mi" type="button" data-act="copylink">${ICONS.link}${esc(t("copyLink"))}</button>`;
+  if (e.link) items += `<a class="mi" href="${esc(e.link)}" target="_blank" rel="noopener">${ICONS.ext}${esc(t("official"))}</a>`;
   const menu = document.getElementById("menu");
-  menu.innerHTML = `<div class="grab"></div><div class="sheet-h"><h3 id="menu-title">${esc(e.name)}</h3><button class="close" type="button" data-act="mclose" aria-label="Close">×</button></div>
+  menu.innerHTML = `<div class="grab"></div><div class="sheet-h"><h3 id="menu-title">${esc(e.name)}</h3><button class="close" type="button" data-act="mclose" aria-label="${esc(t("close"))}">×</button></div>
     <div class="rmeta">${esc(e.city)} · ${esc(when)}${e.note ? `<br>${esc(e.note)}` : ""}</div>${items}`;
   menu.hidden = false;
   document.getElementById("ovl").hidden = false;
@@ -647,32 +843,35 @@ function closeFilters() {
   document.body.classList.remove("filters-open");
   if (document.getElementById("menu").hidden) { document.getElementById("ovl").hidden = true; document.body.classList.remove("no-scroll"); }
 }
+function toggleSave(key) { SAVED.has(key) ? SAVED.delete(key) : SAVED.add(key); storeSaved(); render(); }
 
 function saveUrl() {
   const p = new URLSearchParams();
-  if (F.state !== DEFAULT_STATE) p.set("state", F.state ? slug(F.state) : "all");
+  if (F.state !== DEFAULT_STATE) p.set("state", F.state === MINE ? "mine" : F.state ? slug(F.state) : "all");
   if (F.districts.size) p.set("d", [...F.districts].map(slug).join(","));
   if (F.dist.size) p.set("dist", [...F.dist].join(",").toLowerCase());
   if (F.when) p.set("when", F.when);
   if (F.open) p.set("open", "1");
   if (query.trim()) p.set("q", query.trim());
+  if (VIEW === "cal") p.set("view", "cal");
   const qs = p.toString().replace(/%2C/g, ",");
   history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
 }
 function loadUrl() {
   const p = new URLSearchParams(location.search);
   const st = p.get("state");
-  F.state = st === "all" ? "" : (STATES.find(s => slug(s) === st) || DEFAULT_STATE);
+  F.state = st === "all" ? "" : st === "mine" ? MINE : (STATES.find(s => slug(s) === st) || DEFAULT_STATE);
   const ds = (p.get("d") || "").split(",").filter(Boolean);
   const names = [...new Set(UPCOMING.filter(e => !F.state || e.stateGroup === F.state).map(e => e.district))];
-  F.districts = new Set(F.state ? names.filter(n => ds.includes(slug(n))) : []);
+  F.districts = new Set(F.state && F.state !== MINE ? names.filter(n => ds.includes(slug(n))) : []);
   F.dist = new Set((p.get("dist") || "").split(",").map(x => ({ "10k": "10K", half: "Half", full: "Full", ultra: "Ultra" }[x])).filter(Boolean));
   F.when = /^(30|\d{4}-\d{2})$/.test(p.get("when") || "") ? p.get("when") : "";
   F.open = p.get("open") === "1";
+  VIEW = p.get("view") === "cal" ? "cal" : "list";
   query = p.get("q") || "";
   document.getElementById("q").value = query;
 }
-function resetPages() { for (const k in shown) delete shown[k]; }
+function resetPages() { for (const k in shown) delete shown[k]; calDay = ""; }
 function setState(s) {
   F.state = s; F.districts.clear(); resetPages(); render();
   // Bring the top of the list into view when the bar is stuck to the top.
@@ -680,6 +879,44 @@ function setState(s) {
   if (c.getBoundingClientRect().top < 0) c.scrollIntoView({ block: "start" });
 }
 function clearFilters() { F.districts.clear(); F.dist.clear(); F.when = ""; F.open = false; F.unknownDist = false; query = ""; document.getElementById("q").value = ""; resetPages(); render(); }
+
+// A link to one race (#race-<key>): open its state, unfold it if needed, scroll to it and flash it.
+function goToRaceFromHash() {
+  const m = /^#race-(.+)$/.exec(decodeURIComponent(location.hash)); if (!m) return;
+  const e = UPCOMING.find(x => x.key === m[1]); if (!e) return;
+  VIEW = "list";
+  if (!passes(e)) { F.state = e.stateGroup; F.districts.clear(); F.dist.clear(); F.when = ""; F.open = false; query = ""; document.getElementById("q").value = ""; }
+  if (F.state !== MINE && F.state !== e.stateGroup) F.state = e.stateGroup;
+  const id = slug(F.state === MINE ? "my-races" : F.state);
+  if (isClosed(e)) showClosed[id] = true;
+  else {
+    const open = UPCOMING.filter(x => passes(x) && !isClosed(x)).sort(byDate);
+    const i = open.findIndex(x => x.key === e.key);
+    if (i >= PAGE_SIZE) shown[id] = Math.ceil((i + 1) / PAGE_SIZE) * PAGE_SIZE;
+  }
+  render();
+  const el = document.getElementById(`race-${e.key}`);
+  if (el) { el.scrollIntoView({ block: "center" }); el.classList.add("flash"); setTimeout(() => el.classList.remove("flash"), 2600); }
+}
+
+let DATA_UPDATED = null;
+function renderHeader() {
+  applyStatic();
+  document.getElementById("langbtn").textContent = t("langBtn");
+  if (!DATA_UPDATED) return;
+  const { data, upcoming } = DATA_UPDATED;
+  const upd = new Date(data.updated + "T00:00:00").toLocaleDateString(LOC(), { day: "numeric", month: "short" });
+  const updTime = data.updatedAt ? ", " + new Date(data.updatedAt).toLocaleTimeString("en-IN", { hour: "numeric", minute: "2-digit", timeZone: "Asia/Kolkata" }) + " IST" : "";
+  document.getElementById("sub").textContent = t("sub", { n: upcoming.length, d: upd + updTime });
+  const nx = upcoming.filter(e => e.date && !e.dateNote && !isClosed(e) && e.link).sort(byDate)[0];
+  const nl = document.getElementById("nextrace");
+  if (nx) {
+    nl.href = nx.link; nl.target = "_blank"; nl.rel = "noopener";
+    nl.innerHTML = `<small>${esc(t("nextLbl"))}</small><b>${esc(nx.name)}</b><span>${esc(longDate(nx.date))} · ${esc(nx.city)} · ${esc(whenText(nx))}</span>`;
+    nl.hidden = false;
+  }
+  document.getElementById("updated").textContent = " " + t("lastUpd", { d: longDate(data.updated) });
+}
 
 fetch("data/events.json", { cache: "no-store" }).then(r => r.json()).then(data => {
   // Fixed region order on the page, whatever order events.json uses.
@@ -694,23 +931,21 @@ fetch("data/events.json", { cache: "no-store" }).then(r => r.json()).then(data =
     let k = keyOf(e); while (seenKeys.has(k)) k += "-x"; seenKeys.add(k); e.key = k;
   }
   UPCOMING = upcoming;
-  const upd = new Date(data.updated + "T00:00:00").toLocaleDateString("en-IN", { day:"numeric", month:"short" });
-  const updTime = data.updatedAt ? ", " + new Date(data.updatedAt).toLocaleTimeString("en-IN", { hour:"numeric", minute:"2-digit", timeZone:"Asia/Kolkata" }) + " IST" : "";
-  const nx = upcoming.filter(e => e.date && !e.dateNote && e.status !== "closed" && e.link).sort(byDate)[0];
-  if (nx) {
-    const nl = document.getElementById("nextrace"); const d = daysTo(nx.date);
-    nl.href = nx.link; nl.target = "_blank"; nl.rel = "noopener";
-    nl.innerHTML = `<small>Next race open for registration</small><b>${esc(nx.name)}</b><span>${esc(longDate(nx.date))} · ${esc(nx.city)} · ${d === 1 ? "tomorrow" : `in ${d} days`}</span>`;
-    nl.hidden = false;
-  }
-  document.getElementById("sub").textContent = `${upcoming.length} races in the next 12 months · updated ${upd}${updTime}`;
+  DATA_UPDATED = { data, upcoming };
+  renderHeader();
   window.__past = data.regions.flatMap(r => r.events.filter(e => e.date && e.date <= todayStr && !e.dateNote).map(e => ({ ...e, region: r.name })));
   renderPast();
-  document.getElementById("updated").textContent = ` Last updated ${longDate(data.updated)}.`;
   loadUrl();
   render();
+  goToRaceFromHash();
 }).catch(() => { document.getElementById("content").innerHTML = '<p class="none">Could not load the race list.</p>'; });
+addEventListener("hashchange", goToRaceFromHash);
 
+document.getElementById("langbtn").addEventListener("click", () => {
+  LANG = LANG === "ta" ? "en" : "ta";
+  try { localStorage.setItem("lang", LANG); } catch (e) {}
+  renderHeader(); renderPast(); renderClub(); if (UPCOMING.length) render();
+});
 document.getElementById("tabs").addEventListener("click", ev => {
   const b = ev.target.closest(".tab"); if (b) setState(b.dataset.state);
 });
@@ -730,7 +965,7 @@ document.getElementById("fpanel").addEventListener("click", ev => {
 });
 document.getElementById("fpanel").addEventListener("change", ev => {
   if (ev.target.id !== "month") return;
-  F.when = ev.target.value; resetPages(); render();
+  F.when = ev.target.value; if (F.when) calMonth = F.when; resetPages(); render();
 });
 document.getElementById("active").addEventListener("click", ev => {
   const b = ev.target.closest("[data-rm]"); if (!b) return;
@@ -745,14 +980,26 @@ document.getElementById("active").addEventListener("click", ev => {
 document.getElementById("q").addEventListener("input", ev => { query = ev.target.value; resetPages(); render(); });
 document.getElementById("content").addEventListener("click", ev => {
   const m = ev.target.closest("[data-menu]"); if (m) { openMenu(m.dataset.menu, m); return; }
+  const s = ev.target.closest("[data-star]"); if (s) { toggleSave(s.dataset.star); document.querySelector(`[data-star="${CSS.escape(s.dataset.star)}"]`)?.focus(); return; }
+  const v = ev.target.closest("[data-view]"); if (v) { VIEW = v.dataset.view; calDay = ""; render(); return; }
+  const c = ev.target.closest("[data-cal]"); if (c && !c.disabled) { calMonth = c.dataset.cal; calDay = ""; render(); return; }
+  const d = ev.target.closest("[data-day]"); if (d) { calDay = calDay === d.dataset.day ? "" : d.dataset.day; render(); return; }
   const more = ev.target.closest("[data-more]");
   if (more) { const id = more.dataset.more; shown[id] = (shown[id] || PAGE_SIZE) + PAGE_SIZE; render(); return; }
+  const cl = ev.target.closest("[data-closed]");
+  if (cl) { const id = cl.dataset.closed; showClosed[id] = !showClosed[id]; render(); return; }
   const st = ev.target.closest(".showmore[data-state]");
   if (st) { setState(st.dataset.state); document.getElementById("content").scrollIntoView({ block: "start" }); return; }
 });
 document.getElementById("menu").addEventListener("click", ev => {
   if (ev.target.closest('[data-act="mclose"]')) { closeMenu(); return; }
   if (ev.target.closest('[data-act="pick"]')) { const k = menuFor; ticked.has(k) ? ticked.delete(k) : ticked.add(k); closeMenu(); render(); return; }
+  if (ev.target.closest('[data-act="save"]')) { const k = menuFor; closeMenu(); toggleSave(k); return; }
+  if (ev.target.closest('[data-act="copylink"]')) {
+    const e = UPCOMING.find(x => x.key === menuFor); closeMenu();
+    if (e) navigator.clipboard?.writeText(raceUrl(e)).then(() => toast(t("linkCopied")), () => toast(raceUrl(e)));
+    return;
+  }
   if (ev.target.closest("a.mi")) closeMenu();
 });
 document.addEventListener("click", ev => {
@@ -832,8 +1079,8 @@ document.getElementById("share").addEventListener("click", async () => {
   try {
     if (navigator.share) { await navigator.share({ title: document.title, text: "Upcoming marathons in India with official register links", url: location.href }); return; }
     await navigator.clipboard.writeText(location.href);
-    btn.textContent = "Link copied";
-    setTimeout(() => btn.textContent = "Share", 2000);
+    btn.textContent = t("copied");
+    setTimeout(() => btn.textContent = t("share"), 2000);
   } catch (e) {}
 });
 </script>

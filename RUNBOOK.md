@@ -55,6 +55,12 @@ Optional fields, fill them only from the official page:
 - `state` (new, 2026-12-17): only for races in "Other states", the state name (for example "Maharashtra",
   "Telangana"). Same fallback as `district`. A Karnataka race outside Bengaluru (for example Mysuru, Mangaluru)
   can stay in "Other states" or "Bengaluru"; the page moves it under Karnataka by itself.
+- `fee` (new, 2026-12-19): the entry fee as the official page shows it, short, for example "₹1,200 onwards" or
+  "₹800 to ₹2,500". The page shows it on the race card. Leave it out if the page does not show a fee.
+- Backfill every run (new, 2026-12-19): after the usual update, pick at least 15 upcoming races that are missing
+  `distances`, `regCloses` or `fee`, open their official page, and fill whatever that page states. Start with the
+  soonest races and with Tamil Nadu, then Bengaluru, Kerala, Other states. Never guess: if the page does not say,
+  leave the field out and move on.
 - `distances` matters more now: the page has distance filters, and races without it are hidden when a
   distance is picked (with a "show them" link). Fill it whenever the official page lists categories.
 
