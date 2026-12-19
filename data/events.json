@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18",
-  "updatedAt": "2026-12-18T05:54:07+05:30",
+  "updated": "2026-12-19",
+  "updatedAt": "2026-12-19T05:53:43+05:30",
   "regions": [
     {
       "name": "Tamil Nadu",
@@ -149,7 +149,11 @@
           "link": "https://reg.myraceindia.com/form/MWC27",
           "status": "",
           "dateNote": "[TO CONFIRM] official site says only 'annual, February'; RacesIndia lists 7 Feb 2027",
-          "note": ""
+          "note": "",
+          "distances": [
+            "Half",
+            "10K"
+          ]
         },
         {
           "name": "Udumalai Marathon 2027",
@@ -184,6 +188,16 @@
           "status": "",
           "dateNote": "",
           "note": ""
+        },
+        {
+          "name": "Patriotic Run 2027 - 4th Edition",
+          "city": "Chennai (Olcott Memorial HSS)",
+          "date": "2027-02-14",
+          "link": "https://www.district.in/events/patriotic-run-2027-4th-edition-feb13-2027-buy-tickets",
+          "status": "",
+          "distances": [
+            "10K"
+          ]
         },
         {
           "name": "Azuraps TN Marathon 2027 - 6th Edition - Run for a Healthier Tomorrow",
@@ -285,15 +299,6 @@
           "note": "Official page shows sold out"
         },
         {
-          "name": "Bengaluru Corporate Wellness Run",
-          "city": "Bengaluru",
-          "date": "2027-01-10",
-          "link": "https://registrations.indiarunning.com/bengaluru_corporate_wellness_run_2026_27940",
-          "status": "",
-          "dateNote": "",
-          "note": ""
-        },
-        {
           "name": "BENGALURU RUN FOR EMPOWERMENT by KAR IES",
           "city": "Bengaluru",
           "date": "2027-01-10",
@@ -303,6 +308,15 @@
           "distances": [
             "10K"
           ]
+        },
+        {
+          "name": "Bengaluru Corporate Wellness Run",
+          "city": "Bengaluru",
+          "date": "2027-01-10",
+          "link": "https://registrations.indiarunning.com/bengaluru_corporate_wellness_run_2026_27940",
+          "status": "",
+          "dateNote": "",
+          "note": ""
         },
         {
           "name": "Empire Heritage Walk | Run 2027",
@@ -513,18 +527,6 @@
     {
       "name": "Kerala",
       "events": [
-        {
-          "name": "Midnight Neon Dash 2026",
-          "city": "Kochi",
-          "date": "2026-12-19",
-          "link": "https://reg.myraceindia.com/form/MND26",
-          "status": "closed",
-          "dateNote": "",
-          "note": "Night run at Wellington Island, 6:30 PM start",
-          "distances": [
-            "10K"
-          ]
-        },
         {
           "name": "Walkaroo Peravoor Marathon 2026",
           "city": "Peravoor, Kannur",
@@ -774,15 +776,6 @@
           "note": ""
         },
         {
-          "name": "Tata Steel World 25K Kolkata",
-          "city": "Kolkata",
-          "date": "2026-12-20",
-          "link": "https://tatasteelworld25k.procam.in/",
-          "status": "",
-          "dateNote": "",
-          "note": ""
-        },
-        {
           "name": "TELANGANA ULTRA MARATHON 0.2",
           "city": "Hyderabad (Gandipet)",
           "date": "2026-12-20",
@@ -795,6 +788,15 @@
             "Half",
             "10K"
           ]
+        },
+        {
+          "name": "Tata Steel World 25K Kolkata",
+          "city": "Kolkata",
+          "date": "2026-12-20",
+          "link": "https://tatasteelworld25k.procam.in/",
+          "status": "",
+          "dateNote": "",
+          "note": ""
         },
         {
           "name": "Yashada Pimpri Chinchwad Half Marathon 2026",
@@ -934,6 +936,17 @@
           ]
         },
         {
+          "name": "BRC Tata Structura Half Marathon 2027",
+          "city": "Kolkata (Rabindra Sarobar)",
+          "date": "2027-01-17",
+          "link": "https://athlenic.com/brcmarathon2027",
+          "status": "",
+          "distances": [
+            "Half",
+            "10K"
+          ]
+        },
+        {
           "name": "INDIA REPUBLIC HALF MARATHON",
           "city": "New Delhi (JLN Stadium)",
           "date": "2027-01-17",
@@ -953,6 +966,16 @@
           "status": "closed",
           "dateNote": "",
           "note": ""
+        },
+        {
+          "name": "XAVATHON ’27",
+          "city": "Kolkata (St. Xavier's College, Park Street)",
+          "date": "2027-01-17",
+          "link": "https://athlenic.com/xavathon27",
+          "status": "",
+          "distances": [
+            "10K"
+          ]
         },
         {
           "name": "Putzmeister Goa Marathon 2027",
@@ -1078,6 +1101,16 @@
           "note": ""
         },
         {
+          "name": "Backyard Ultra Hyderabad 2027",
+          "city": "Hyderabad (Nandigama)",
+          "date": "2027-02-13",
+          "link": "https://bigfootadventuresindia.com/chapters/hyderabad/enter/",
+          "status": "",
+          "distances": [
+            "Ultra"
+          ]
+        },
+        {
           "name": "AU Jaipur Marathon 2027",
           "city": "Jaipur",
           "date": "2027-02-14",
@@ -1194,6 +1227,17 @@
             "Ultra"
           ],
           "regCloses": "2027-02-19"
+        },
+        {
+          "name": "Bhatti Mines Ultra 2027",
+          "city": "New Delhi (Asola Bhatti)",
+          "date": "2027-03-07",
+          "link": "https://evantik.runizen.com/e/bhatti-mines-ultra-2027",
+          "status": "",
+          "distances": [
+            "10K",
+            "Ultra"
+          ]
         },
         {
           "name": "International Women's Day Run - Mana Hyderabad Half Marathon 2027",
