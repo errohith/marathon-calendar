@@ -50,7 +50,7 @@ Optional fields, fill them only from the official page:
   "Registration closing" badge in the last 7 days. Leave it out if the page does not say.
 - `district` (new, 2026-12-17): for races in Tamil Nadu, Kerala and Karnataka, the official district name
   (for example "Tiruppur" for Udumalpet, "Ernakulam" for Kochi, "Dindigul" for Kodaikanal). The page's
-  "Races by state" dashboard and district filter use it. If you leave it out, the page works it out from the city
+  state tabs and District dropdown use it. If you leave it out, the page works it out from the city
   with its own table, so fill it mainly for small towns the page may not know.
 - `state` (new, 2026-12-17): only for races in "Other states", the state name (for example "Maharashtra",
   "Telangana"). Same fallback as `district`. A Karnataka race outside Bengaluru (for example Mysuru, Mangaluru)
