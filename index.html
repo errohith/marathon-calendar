@@ -200,6 +200,9 @@
   .dhint { color:var(--muted); font-size:.8rem; margin:10px 0 0; }
   .fsel { font:inherit; font-size:.88rem; padding:7px 10px; border-radius:999px; border:1px solid var(--line); background:var(--card); color:var(--text); flex:none; }
   .fsel.on { background:var(--brand-2); border-color:var(--brand-2); color:var(--on-brand); }
+  .selects { display:flex; gap:8px; flex:0 1 auto; }
+  .fsel.big { font-size:.95rem; font-weight:600; padding:9px 12px; max-width:240px; }
+  .fsel:disabled { opacity:.55; }
   .chips .sep { flex:none; width:1px; background:var(--line); margin:4px 2px; }
   .resbar { display:flex; align-items:center; gap:8px 14px; flex-wrap:wrap; margin:0 0 14px; }
   .resbar b { font-size:1.02rem; }
@@ -221,10 +224,13 @@
     .tile b { font-size:1.7rem; }
     .dtiles { grid-template-columns:1fr 1fr; }
     .sharebar-in { padding:10px 14px; }
+    .bar { position:static; }
+    .selects { width:100%; }
+    .selects .fsel.big { flex:1 1 0; min-width:0; max-width:none; }
     .sharebar .wa { padding:10px 14px; }
   }
   #content { scroll-margin-top:76px; }
-  @media (max-width:680px) { #content { scroll-margin-top:120px; } }
+  @media (max-width:680px) { #content { scroll-margin-top:12px; } }
 </style>
 </head>
 <body>
@@ -257,6 +263,10 @@
 
 <div class="bar">
   <div class="bar-in">
+    <div class="selects">
+      <select class="fsel big" id="f-state" aria-label="State"></select>
+      <select class="fsel big" id="f-district" aria-label="District"></select>
+    </div>
     <input class="search" id="q" type="search" placeholder="Search a race or city" aria-label="Search a race or city">
     <div class="chips" id="chips"></div>
   </div>
@@ -511,6 +521,25 @@ function renderDash() {
     <p class="dhint">Tap a ${word} to see its races. Tap more than one to combine them.</p>`;
 }
 
+function renderSelects() {
+  const count = s => UPCOMING.filter(e => e.stateGroup === s).length;
+  document.getElementById("f-state").innerHTML = `<option value="">All states (${UPCOMING.length})</option>` +
+    STATES.map(s => `<option value="${esc(s)}" ${F.state === s ? "selected" : ""}>${esc(s)} (${count(s)})</option>`).join("");
+  document.getElementById("f-state").classList.toggle("on", !!F.state);
+  const dsel = document.getElementById("f-district");
+  const word = F.state === "Other states" ? "state" : "district";
+  if (!F.state) { dsel.innerHTML = `<option value="">Pick a state first</option>`; dsel.disabled = true; dsel.classList.remove("on"); return; }
+  const by = {};
+  for (const e of UPCOMING) if (e.stateGroup === F.state) by[e.district] = (by[e.district] || 0) + 1;
+  const names = Object.keys(by).sort((a, b) => a.localeCompare(b));
+  const one = F.districts.size === 1 ? [...F.districts][0] : "";
+  dsel.disabled = false;
+  dsel.classList.toggle("on", F.districts.size > 0);
+  dsel.innerHTML = `<option value="">All ${word}s (${names.length})</option>` +
+    (F.districts.size > 1 ? `<option value="__multi" selected>${F.districts.size} ${word}s picked</option>` : "") +
+    names.map(d => `<option value="${esc(d)}" ${one === d ? "selected" : ""}>${esc(d)} (${by[d]})</option>`).join("");
+}
+
 function renderChips() {
   const months = [...new Set(UPCOMING.filter(e => e.date).map(e => e.date.slice(0, 7)))].sort();
   const mName = ym => { const [y, m] = ym.split("-"); return `${MONTHS[+m - 1].charAt(0)}${MONTHS[+m - 1].slice(1).toLowerCase()} ${y}`; };
@@ -524,6 +553,7 @@ function renderChips() {
 
 function render() {
   renderDash();
+  renderSelects();
   renderChips();
   const shownAll = UPCOMING.filter(e => passes(e));
   const noDist = F.dist.size && !F.unknownDist ? UPCOMING.filter(e => { if (distances(e).length) return false; const d = F.dist; F.dist = new Set(); const ok = passes(e); F.dist = d; return ok; }).length : 0;
@@ -636,6 +666,13 @@ document.getElementById("dpanel").addEventListener("click", ev => {
   F.districts.has(d) ? F.districts.delete(d) : F.districts.add(d);
   resetPages(); render();
   if (F.districts.size) goToList();
+});
+document.getElementById("f-state").addEventListener("change", ev => {
+  F.state = ev.target.value; F.districts.clear(); resetPages(); render();
+});
+document.getElementById("f-district").addEventListener("change", ev => {
+  const v = ev.target.value; if (v === "__multi") return;
+  F.districts = v ? new Set([v]) : new Set(); resetPages(); render();
 });
 document.getElementById("show-all").addEventListener("click", () => { F.state = ""; F.districts.clear(); resetPages(); render(); });
 document.getElementById("chips").addEventListener("click", ev => {
