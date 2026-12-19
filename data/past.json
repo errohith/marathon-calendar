@@ -2,6 +2,13 @@
   "_help": "Filled automatically by .github/workflows/archive-past-races.yml when the daily update drops a race whose date has passed.",
   "events": [
     {
+      "name": "Midnight Neon Dash 2026",
+      "city": "Kochi",
+      "region": "Kerala",
+      "date": "2026-12-19",
+      "link": "https://reg.myraceindia.com/form/MND26"
+    },
+    {
       "name": "RUN FOR OUR NATIONAL HEROES 2026",
       "city": "Chennai (Besant Nagar)",
       "region": "Tamil Nadu",
