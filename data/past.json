@@ -2,6 +2,83 @@
   "_help": "Filled automatically by .github/workflows/archive-past-races.yml when the daily update drops a race whose date has passed.",
   "events": [
     {
+      "name": "Victory Marathon 2026",
+      "city": "Chennai",
+      "region": "Tamil Nadu",
+      "date": "2026-12-20",
+      "link": "https://racesregistrations.com/event/576"
+    },
+    {
+      "name": "Walkaroo Coimbatore Marathon 2026",
+      "city": "Coimbatore",
+      "region": "Tamil Nadu",
+      "date": "2026-12-20",
+      "link": "https://register.coimbatoremarathon.com/"
+    },
+    {
+      "name": "Thump Celebration Bengaluru | Half Marathon and 10K Run 2026",
+      "city": "Bengaluru",
+      "region": "Bengaluru",
+      "date": "2026-12-20",
+      "link": "https://www.district.in/events/thump-celebration-bengaluru-12-marathon-and-10k-run-2026-dec19-2026-buy-tickets"
+    },
+    {
+      "name": "Times Internet Half Marathon | Bengaluru",
+      "city": "Bengaluru",
+      "region": "Bengaluru",
+      "date": "2026-12-20",
+      "link": "https://www.district.in/events/times-internet-half-marathon--bangalore-buy-tickets"
+    },
+    {
+      "name": "NAMMA RUN MANGALORE",
+      "city": "Mangaluru",
+      "region": "Other states",
+      "date": "2026-12-20",
+      "link": "https://www.indiarunning.com/events/namma_run_mangalore_27808"
+    },
+    {
+      "name": "Rotary Queen City Half Marathon 2026",
+      "city": "Mumbai (BKC)",
+      "region": "Other states",
+      "date": "2026-12-20",
+      "link": "https://registrations.indiarunning.com/rotaryqueencityhalfmarathon2026-38601"
+    },
+    {
+      "name": "SBI Green Marathon S7 | Hyderabad",
+      "city": "Hyderabad",
+      "region": "Other states",
+      "date": "2026-12-20",
+      "link": "https://racesregistrations.com/event/551"
+    },
+    {
+      "name": "TELANGANA ULTRA MARATHON 0.2",
+      "city": "Hyderabad (Gandipet)",
+      "region": "Other states",
+      "date": "2026-12-20",
+      "link": "https://registrations.indiarunning.com/telangana_ultra_marathon_02_23708"
+    },
+    {
+      "name": "Tata Steel World 25K Kolkata",
+      "city": "Kolkata",
+      "region": "Other states",
+      "date": "2026-12-20",
+      "link": "https://tatasteelworld25k.procam.in/"
+    },
+    {
+      "name": "Yashada Pimpri Chinchwad Half Marathon 2026",
+      "city": "Pune (Pimple Saudagar, Pimpri-Chinchwad)",
+      "region": "Other states",
+      "date": "2026-12-20",
+      "link": "https://www.indiarunning.com/events/yashadapimprichinchwadhalfmarathon2026-37225"
+    },
+    {
+      "name": "Zydus Pinkathon Presented By Mutual Funds Sahi Hai – Mumbai",
+      "city": "Mumbai",
+      "region": "Other states",
+      "date": "2026-12-20",
+      "link": "https://pinkathon.eventsignuphub.com/mumbai-2026"
+    },
+    {
       "name": "Midnight Neon Dash 2026",
       "city": "Kochi",
       "region": "Kerala",
