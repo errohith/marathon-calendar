@@ -16,7 +16,8 @@
           "distances": [
             "Half",
             "10K"
-          ]
+          ],
+          "fee": "₹350 to ₹800"
         },
         {
           "name": "Ranipet Marathon 2026",
@@ -69,7 +70,11 @@
           "link": "https://www.novarace.in/events/erode-global-tamizhan-marathon-2027/",
           "status": "",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹299 to ₹599"
         },
         {
           "name": "Coimbatore Backyard Ultra 2027",
@@ -90,7 +95,8 @@
           "note": "",
           "distances": [
             "10K"
-          ]
+          ],
+          "fee": "₹700 to ₹900"
         },
         {
           "name": "Karam Yokathon",
@@ -104,7 +110,8 @@
             "Half",
             "10K"
           ],
-          "regCloses": "2027-01-15"
+          "regCloses": "2027-01-15",
+          "fee": "Free"
         },
         {
           "name": "Mutthu Marathon",
@@ -113,7 +120,12 @@
           "link": "https://www.novarace.in/events/mutthu-marathon-2027",
           "status": "",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "Full",
+            "Half"
+          ],
+          "fee": "₹300 to ₹800"
         },
         {
           "name": "Madurai Ultra",
@@ -135,7 +147,8 @@
           "distances": [
             "Half",
             "10K"
-          ]
+          ],
+          "fee": "₹750 to ₹1,499"
         },
         {
           "name": "Udumalai Marathon 2027",
@@ -148,7 +161,8 @@
           "distances": [
             "Half",
             "10K"
-          ]
+          ],
+          "fee": "₹449 to ₹949"
         },
         {
           "name": "Erode Stadium Run 2027",
@@ -289,7 +303,8 @@
           "distances": [
             "Half",
             "10K"
-          ]
+          ],
+          "fee": "₹399 to ₹1,899"
         },
         {
           "name": "JOSEPHITE RUN 2027",
@@ -321,7 +336,8 @@
             "10K",
             "Ultra"
           ],
-          "regCloses": "2027-01-15"
+          "regCloses": "2027-01-15",
+          "fee": "₹800 to ₹4,500"
         },
         {
           "name": "AGI 10K RUN",
@@ -375,7 +391,11 @@
           "link": "https://www.district.in/events/the-unity-ultra-run-jan31-2027-buy-tickets",
           "status": "",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹299 onwards"
         },
         {
           "name": "Tuffman Bengaluru Half Marathon (3rd Edition)",
@@ -422,7 +442,8 @@
           "date": "2027-03-14",
           "link": "",
           "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the official site still shows the 2026 edition",
-          "status": ""
+          "status": "",
+          "district": "Bengaluru Urban"
         },
         {
           "name": "Namma Power Run",
@@ -529,7 +550,8 @@
           "distances": [
             "Half",
             "10K"
-          ]
+          ],
+          "fee": "₹399 to ₹799"
         },
         {
           "name": "The Vagamon ULtrail",
@@ -574,7 +596,13 @@
           "link": "https://pinkathon.eventsignuphub.com/kochi-2027",
           "status": "",
           "dateNote": "",
-          "note": "Entries close 3 Jan 2027"
+          "note": "Entries close 3 Jan 2027",
+          "distances": [
+            "10K",
+            "Ultra"
+          ],
+          "regCloses": "2027-01-03",
+          "fee": "₹800 to ₹4,500"
         },
         {
           "name": "Climate Awareness Run India 2027 | Kochi",
@@ -583,7 +611,11 @@
           "link": "https://www.district.in/events/climate-awareness-run-india-2027-kochi-jan16-2027-buy-tickets",
           "status": "",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹649 onwards"
         },
         {
           "name": "Harrier's Nallaram Marathon 2027",
@@ -592,7 +624,12 @@
           "link": "https://www.novarace.in/events/harriers-nallaram-marathon-2027",
           "status": "",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹299 to ₹1,099"
         },
         {
           "name": "Republic Day Run Puttumanoor 2027",
@@ -605,7 +642,8 @@
           "distances": [
             "Half",
             "10K"
-          ]
+          ],
+          "fee": "₹500 to ₹1,000"
         },
         {
           "name": "GTech Marathon 2027",
@@ -721,7 +759,8 @@
           "date": "2026-12-27",
           "link": "https://stridersevents.in/events/info?NaviMumbaiMayor'sMarathon2026",
           "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the registration page did not load",
-          "status": ""
+          "status": "",
+          "state": "Maharashtra"
         },
         {
           "name": "Saquib Rizvi Memorial Cancer Awareness Marathon",
@@ -1043,7 +1082,9 @@
             "10K"
           ],
           "status": "",
-          "dateNote": ""
+          "dateNote": "",
+          "fee": "₹550 onwards",
+          "state": "Telangana"
         },
         {
           "name": "SBI Green Marathon S7 | Delhi",
@@ -1106,7 +1147,8 @@
             "Half"
           ],
           "status": "",
-          "dateNote": ""
+          "dateNote": "",
+          "state": "Delhi"
         },
         {
           "name": "SBI Green Marathon S7 | Mumbai",
@@ -1175,7 +1217,8 @@
           "date": "2027-03-07",
           "link": "https://ifinish.in/Running/YRR27",
           "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the registration page did not load",
-          "status": ""
+          "status": "",
+          "state": "Telangana"
         },
         {
           "name": "Chase Delhi Half marathon 2027",
@@ -1204,7 +1247,8 @@
             "10K"
           ],
           "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the official site does not show the day",
-          "status": ""
+          "status": "",
+          "state": "Telangana"
         },
         {
           "name": "Times Internet Half Marathon | Delhi",
@@ -1234,7 +1278,8 @@
           "date": "2027-04-11",
           "link": "",
           "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the official site did not load",
-          "status": ""
+          "status": "",
+          "state": "Delhi"
         },
         {
           "name": "Dwarka International Half Marathon 2027",
@@ -1242,7 +1287,8 @@
           "date": "2027-05-02",
           "link": "https://registrations.indiarunning.com/dwarka_international_half_marathon_49016",
           "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the registration page did not load",
-          "status": ""
+          "status": "",
+          "state": "Delhi"
         },
         {
           "name": "Miles Kolkata Half Marathon 2027",
@@ -1250,7 +1296,8 @@
           "date": "2027-05-30",
           "link": "https://ifinish.in/Running/MKHM",
           "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the registration page did not load",
-          "status": ""
+          "status": "",
+          "state": "West Bengal"
         },
         {
           "name": "Vrukshathon Half Marathon 2027",
@@ -1258,7 +1305,8 @@
           "date": "2027-06-06",
           "link": "https://alpharacingsolution.com/e/vrukshathon-half-marathon-2027",
           "status": "",
-          "dateNote": ""
+          "dateNote": "",
+          "state": "Maharashtra"
         },
         {
           "name": "Kargil Vijay Diwas Half Marathon 2027",
@@ -1266,7 +1314,8 @@
           "date": "2027-07-25",
           "link": "https://registrations.indiarunning.com/kargil_vijay_diwas_international_half_marathon_6th_edition_81624",
           "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the registration page did not load",
-          "status": ""
+          "status": "",
+          "state": "Delhi"
         },
         {
           "name": "NMDC Hyderabad Marathon",
