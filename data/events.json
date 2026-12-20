@@ -1,28 +1,10 @@
 {
-  "updated": "2026-12-19",
-  "updatedAt": "2026-12-19T05:53:43+05:30",
+  "updated": "2026-12-20",
+  "updatedAt": "2026-12-20T06:30:00+05:30",
   "regions": [
     {
       "name": "Tamil Nadu",
       "events": [
-        {
-          "name": "Victory Marathon 2026",
-          "city": "Chennai",
-          "date": "2026-12-20",
-          "link": "https://racesregistrations.com/event/576",
-          "status": "closed",
-          "dateNote": "",
-          "note": "Registration closed 11 Dec 2026"
-        },
-        {
-          "name": "Walkaroo Coimbatore Marathon 2026",
-          "city": "Coimbatore",
-          "date": "2026-12-20",
-          "link": "https://register.coimbatoremarathon.com/",
-          "status": "",
-          "dateNote": "",
-          "note": ""
-        },
         {
           "name": "Karimangalam Marathon 1st Edition",
           "city": "Karimangalam, Dharmapuri",
@@ -277,28 +259,6 @@
       "name": "Bengaluru",
       "events": [
         {
-          "name": "Thump Celebration Bengaluru | Half Marathon and 10K Run 2026",
-          "city": "Bengaluru",
-          "date": "2026-12-20",
-          "link": "https://www.district.in/events/thump-celebration-bengaluru-12-marathon-and-10k-run-2026-dec19-2026-buy-tickets",
-          "status": "closed",
-          "dateNote": "",
-          "note": "",
-          "distances": [
-            "Half",
-            "10K"
-          ]
-        },
-        {
-          "name": "Times Internet Half Marathon | Bengaluru",
-          "city": "Bengaluru",
-          "date": "2026-12-20",
-          "link": "https://www.district.in/events/times-internet-half-marathon--bangalore-buy-tickets",
-          "status": "closed",
-          "dateNote": "",
-          "note": "Official page shows sold out"
-        },
-        {
           "name": "BENGALURU RUN FOR EMPOWERMENT by KAR IES",
           "city": "Bengaluru",
           "date": "2027-01-10",
@@ -455,6 +415,14 @@
           "status": "",
           "dateNote": "",
           "note": ""
+        },
+        {
+          "name": "Karnataka State Police Run 2027",
+          "city": "Bengaluru",
+          "date": "2027-03-14",
+          "link": "",
+          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the official site still shows the 2026 edition",
+          "status": ""
         },
         {
           "name": "Namma Power Run",
@@ -735,93 +703,6 @@
       "name": "Other states",
       "events": [
         {
-          "name": "Indore Marathon",
-          "city": "Indore",
-          "date": "2026-12-20",
-          "link": "",
-          "status": "",
-          "dateNote": "[TO CONFIRM] date from the AIMS race calendar; the official site does not show it yet",
-          "note": ""
-        },
-        {
-          "name": "NAMMA RUN MANGALORE",
-          "city": "Mangaluru",
-          "date": "2026-12-20",
-          "link": "https://www.indiarunning.com/events/namma_run_mangalore_27808",
-          "status": "",
-          "dateNote": "",
-          "note": "Canara High School Association grounds; 5K and 10K timed",
-          "distances": [
-            "10K"
-          ]
-        },
-        {
-          "name": "Rotary Queen City Half Marathon 2026",
-          "city": "Mumbai (BKC)",
-          "date": "2026-12-20",
-          "link": "https://registrations.indiarunning.com/rotaryqueencityhalfmarathon2026-38601",
-          "status": "",
-          "distances": [
-            "Half",
-            "10K"
-          ]
-        },
-        {
-          "name": "SBI Green Marathon S7 | Hyderabad",
-          "city": "Hyderabad",
-          "date": "2026-12-20",
-          "link": "https://racesregistrations.com/event/551",
-          "status": "",
-          "dateNote": "",
-          "note": ""
-        },
-        {
-          "name": "TELANGANA ULTRA MARATHON 0.2",
-          "city": "Hyderabad (Gandipet)",
-          "date": "2026-12-20",
-          "link": "https://registrations.indiarunning.com/telangana_ultra_marathon_02_23708",
-          "status": "",
-          "note": "50K, 42.2K, 21.1K, 10K and 5K",
-          "distances": [
-            "Ultra",
-            "Full",
-            "Half",
-            "10K"
-          ]
-        },
-        {
-          "name": "Tata Steel World 25K Kolkata",
-          "city": "Kolkata",
-          "date": "2026-12-20",
-          "link": "https://tatasteelworld25k.procam.in/",
-          "status": "",
-          "dateNote": "",
-          "note": ""
-        },
-        {
-          "name": "Yashada Pimpri Chinchwad Half Marathon 2026",
-          "city": "Pune (Pimple Saudagar, Pimpri-Chinchwad)",
-          "date": "2026-12-20",
-          "link": "https://www.indiarunning.com/events/yashadapimprichinchwadhalfmarathon2026-37225",
-          "status": "",
-          "dateNote": "",
-          "note": "6th edition",
-          "distances": [
-            "Half",
-            "10K"
-          ]
-        },
-        {
-          "name": "Zydus Pinkathon Presented By Mutual Funds Sahi Hai – Mumbai",
-          "city": "Mumbai",
-          "date": "2026-12-20",
-          "link": "https://pinkathon.eventsignuphub.com/mumbai-2026",
-          "status": "closed",
-          "dateNote": "",
-          "note": "11th edition; entries closed 15 Dec 2026",
-          "regCloses": "2026-12-15"
-        },
-        {
           "name": "Kolkata Half Marathon 2026",
           "city": "Kolkata (Jadavpur)",
           "date": "2026-12-27",
@@ -833,6 +714,14 @@
             "Half",
             "10K"
           ]
+        },
+        {
+          "name": "Navi Mumbai Mayor's Marathon 2026",
+          "city": "Navi Mumbai (Palm Beach Road)",
+          "date": "2026-12-27",
+          "link": "https://stridersevents.in/events/info?NaviMumbaiMayor'sMarathon2026",
+          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the registration page did not load",
+          "status": ""
         },
         {
           "name": "Saquib Rizvi Memorial Cancer Awareness Marathon",
@@ -1145,6 +1034,18 @@
           ]
         },
         {
+          "name": "Run for A Girl Child - 2027, 11th Edition at Gachibowli Stadium",
+          "city": "Hyderabad (Gachibowli Stadium)",
+          "date": "2027-02-14",
+          "link": "https://www.meraevents.com/event/run-for-a-girl-child-2027-11th-edition-at-gachibowli-stadium",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "status": "",
+          "dateNote": ""
+        },
+        {
           "name": "SBI Green Marathon S7 | Delhi",
           "city": "Delhi",
           "date": "2027-02-14",
@@ -1195,6 +1096,17 @@
           "status": "",
           "dateNote": "[TO CONFIRM] date from the AIMS race calendar; the official site does not show it yet",
           "note": ""
+        },
+        {
+          "name": "KivoIndia Half Marathon 2027",
+          "city": "New Delhi (Dwarka)",
+          "date": "2027-02-21",
+          "link": "https://www.kivoindiaevents.com/registration.php",
+          "distances": [
+            "Half"
+          ],
+          "status": "",
+          "dateNote": ""
         },
         {
           "name": "SBI Green Marathon S7 | Mumbai",
@@ -1258,6 +1170,14 @@
           "note": "Registrations opening soon on the official Pinkathon registration site"
         },
         {
+          "name": "Yellow Ribbon Run 2027",
+          "city": "Hyderabad (T-Works)",
+          "date": "2027-03-07",
+          "link": "https://ifinish.in/Running/YRR27",
+          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the registration page did not load",
+          "status": ""
+        },
+        {
           "name": "Chase Delhi Half marathon 2027",
           "city": "Delhi (Dwarka)",
           "date": "2027-03-14",
@@ -1274,6 +1194,17 @@
           "status": "",
           "dateNote": "",
           "note": "Registrations opening soon on the official Pinkathon registration site"
+        },
+        {
+          "name": "Freshathon Shine India, Hyderabad Edition 2027",
+          "city": "Hyderabad",
+          "date": "2027-03-28",
+          "link": "https://www.citywoofer.com/e/freshathon-shine-india-hyderabad-edition-2027",
+          "distances": [
+            "10K"
+          ],
+          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the official site does not show the day",
+          "status": ""
         },
         {
           "name": "Times Internet Half Marathon | Delhi",
@@ -1296,6 +1227,46 @@
           "status": "",
           "dateNote": "",
           "note": "Registrations opening soon on the official Pinkathon registration site"
+        },
+        {
+          "name": "Bhujalvayu Half Marathon 2027",
+          "city": "New Delhi (Dwarka)",
+          "date": "2027-04-11",
+          "link": "",
+          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the official site did not load",
+          "status": ""
+        },
+        {
+          "name": "Dwarka International Half Marathon 2027",
+          "city": "New Delhi (Dwarka)",
+          "date": "2027-05-02",
+          "link": "https://registrations.indiarunning.com/dwarka_international_half_marathon_49016",
+          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the registration page did not load",
+          "status": ""
+        },
+        {
+          "name": "Miles Kolkata Half Marathon 2027",
+          "city": "Kolkata",
+          "date": "2027-05-30",
+          "link": "https://ifinish.in/Running/MKHM",
+          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the registration page did not load",
+          "status": ""
+        },
+        {
+          "name": "Vrukshathon Half Marathon 2027",
+          "city": "Pune (Savitribai Phule Pune University)",
+          "date": "2027-06-06",
+          "link": "https://alpharacingsolution.com/e/vrukshathon-half-marathon-2027",
+          "status": "",
+          "dateNote": ""
+        },
+        {
+          "name": "Kargil Vijay Diwas Half Marathon 2027",
+          "city": "New Delhi (Dwarka)",
+          "date": "2027-07-25",
+          "link": "https://registrations.indiarunning.com/kargil_vijay_diwas_international_half_marathon_6th_edition_81624",
+          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the registration page did not load",
+          "status": ""
         },
         {
           "name": "NMDC Hyderabad Marathon",
