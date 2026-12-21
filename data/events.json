@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20",
-  "updatedAt": "2026-12-20T06:30:00+05:30",
+  "updated": "2026-12-21",
+  "updatedAt": "2026-12-21T07:30:00+05:30",
   "regions": [
     {
       "name": "Tamil Nadu",
@@ -52,6 +52,18 @@
           "note": ""
         },
         {
+          "name": "Anti Drug Run",
+          "city": "Elampillai, Salem",
+          "district": "Salem",
+          "date": "2027-01-10",
+          "link": "https://www.novarace.in/events/anti-drug-run/",
+          "status": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹500"
+        },
+        {
           "name": "Kanyakumari Coastal Run",
           "city": "Kanyakumari",
           "date": "2027-01-17",
@@ -83,7 +95,11 @@
           "link": "https://battlegroundindia.com/coimbatorebackyardultra",
           "status": "",
           "dateNote": "",
-          "note": "Registration closes 10 Jan 2027"
+          "note": "Registration closes 10 Jan 2027",
+          "distances": [
+            "Ultra"
+          ],
+          "regCloses": "2027-01-10"
         },
         {
           "name": "K10K Cancer Awareness Run 2027",
@@ -193,7 +209,8 @@
           "status": "",
           "distances": [
             "10K"
-          ]
+          ],
+          "fee": "₹699 onwards"
         },
         {
           "name": "Azuraps TN Marathon 2027 - 6th Edition - Run for a Healthier Tomorrow",
@@ -211,7 +228,8 @@
           "link": "https://www.district.in/events/sbi-green-marathon-s7--chennai-buy-tickets",
           "status": "",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "fee": "₹1,062 onwards"
         },
         {
           "name": "Kodai Marathon 2027",
@@ -238,7 +256,10 @@
           "link": "https://ootyultra.com/",
           "status": "",
           "dateNote": "",
-          "note": "15K to 90K trail ultra"
+          "note": "15K to 90K trail ultra",
+          "distances": [
+            "Ultra"
+          ]
         },
         {
           "name": "World Women's Day Run – Namma Chennai 2027",
@@ -247,7 +268,11 @@
           "link": "https://www.district.in/events/world-womens-day-run-namma-chennai-2027-mar20-2027-buy-tickets",
           "status": "",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹599 onwards"
         },
         {
           "name": "Bison Ultra",
@@ -293,6 +318,18 @@
           "note": ""
         },
         {
+          "name": "E-city Run 2027",
+          "city": "Bengaluru (Electronic City)",
+          "district": "Bengaluru Urban",
+          "date": "2027-01-10",
+          "link": "https://www.novarace.in/events/e-city-run-2027/",
+          "status": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹500 to ₹1,000"
+        },
+        {
           "name": "Empire Heritage Walk | Run 2027",
           "city": "Bengaluru",
           "date": "2027-01-17",
@@ -313,7 +350,23 @@
           "link": "https://members.sjbhsoba.net/public/events/the-josephite-run-2027",
           "status": "",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "10K"
+          ]
+        },
+        {
+          "name": "Stick to Safety Quality Marathon 2026",
+          "city": "Bengaluru (Ulsoor)",
+          "district": "Bengaluru Urban",
+          "date": "2027-01-17",
+          "link": "https://www.novarace.in/events/stick-to-safety-marathon/",
+          "status": "closed",
+          "dateNote": "[TO CONFIRM] registration page header says 17 Jan 2027 but its description says 10 May",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹299 to ₹1,299"
         },
         {
           "name": "MAHETHON 2027",
@@ -364,7 +417,11 @@
           "link": "https://bibevents.com/events/revolutionrun",
           "status": "",
           "dateNote": "",
-          "note": "Registration closes 15 Jan 2027"
+          "note": "Registration closes 15 Jan 2027",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹799 to ₹1,399"
         },
         {
           "name": "SBI Green Marathon S7 | Bengaluru",
@@ -432,9 +489,14 @@
           "city": "Bengaluru",
           "date": "2027-02-21",
           "link": "https://bibevents.com/events/nammahejje2027",
-          "status": "",
+          "status": "closed",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹800 to ₹2,200"
         },
         {
           "name": "Karnataka State Police Run 2027",
@@ -452,7 +514,11 @@
           "link": "https://nammapowerrun.com/registration/",
           "status": "",
           "dateNote": "",
-          "note": "5th edition"
+          "note": "5th edition",
+          "distances": [
+            "Half",
+            "10K"
+          ]
         },
         {
           "name": "Cubbon Classic 10K",
@@ -461,7 +527,10 @@
           "link": "https://cubbonclassic10k.com/register",
           "status": "",
           "dateNote": "",
-          "note": "Edition 2"
+          "note": "Edition 2",
+          "distances": [
+            "10K"
+          ]
         },
         {
           "name": "THE FEED INDIA RUN 2027",
@@ -476,10 +545,13 @@
           "name": "TCS World 10K Bengaluru",
           "city": "Bengaluru",
           "date": "2027-04-25",
-          "link": "",
+          "link": "https://tcsworld10k.procam.in/",
           "status": "",
-          "note": "Official site lists the date; 2027 registration link not yet published",
-          "dateNote": ""
+          "note": "Official site shows 25 April 2027; registration details coming soon",
+          "dateNote": "",
+          "distances": [
+            "10K"
+          ]
         },
         {
           "name": "The Glampies Intentionality Run",
@@ -544,7 +616,7 @@
           "city": "Kasaragod",
           "date": "2026-12-27",
           "link": "https://reg.myraceindia.com/form/Kasargod26",
-          "status": "",
+          "status": "closed",
           "dateNote": "[TO CONFIRM] date from the RacesIndia race listing; not yet seen on the official page",
           "note": "",
           "distances": [
@@ -558,7 +630,7 @@
           "city": "Vagamon",
           "date": "2027-01-09",
           "link": "https://www.vagamonultrail.in/register-now",
-          "status": "",
+          "status": "closed",
           "dateNote": "",
           "note": ""
         },
@@ -652,16 +724,25 @@
           "link": "https://www.gtechmarathon.com/",
           "status": "",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "Half",
+            "10K"
+          ]
         },
         {
           "name": "Kannur Beach Run 2027",
           "city": "Kannur",
           "date": "2027-01-31",
           "link": "https://www.indiarunning.com/events/kannur_beach_run_2026_54111",
-          "status": "closed",
-          "dateNote": "[TO CONFIRM] listings show 31 Jan and 7 Feb 2027",
-          "note": ""
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹500"
         },
         {
           "name": "Thrissur Cultural Capital Marathon 2027",
@@ -670,7 +751,13 @@
           "link": "https://reg.myraceindia.com/form/TCCM27",
           "status": "",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "Full",
+            "Half",
+            "10K"
+          ],
+          "fee": "₹700 to ₹1,700"
         },
         {
           "name": "DentCare Muvattupuzha Marathon 2027",
@@ -679,7 +766,13 @@
           "link": "https://www.district.in/events/dentcare-muvattupuzha-marathon-2027-feb6-2027-buy-tickets",
           "status": "",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "Full",
+            "Half",
+            "10K"
+          ],
+          "fee": "₹400 onwards"
         },
         {
           "name": "Ultra5K Munroe Edition",
@@ -697,7 +790,8 @@
           "link": "https://www.district.in/events/federal-bank-kochi-marathon-2027-buy-tickets",
           "status": "",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "fee": "₹630 onwards"
         },
         {
           "name": "Athirappilly Run Marathon 4.0",
@@ -706,7 +800,12 @@
           "link": "https://reg.myraceindia.com/form/AM27",
           "status": "",
           "dateNote": "",
-          "note": "Organised by Chalakudy Central Rotary; 21K, 10K, 5K and 3K from Silver Storm, Athirappilly"
+          "note": "Organised by Chalakudy Central Rotary; 21K, 10K, 5K and 3K from Silver Storm, Athirappilly",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹599 to ₹1,199"
         },
         {
           "name": "Munnar Marathon",
@@ -724,7 +823,11 @@
           "link": "https://www.tesports.in/event-details/nammude-run-kochi-2027.php",
           "status": "",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹99 to ₹699"
         },
         {
           "name": "UST Trivandrum Marathon",
@@ -833,6 +936,19 @@
           ]
         },
         {
+          "name": "Last One Standing: the Women's Backyard Ultra, Pune",
+          "city": "Pune",
+          "state": "Maharashtra",
+          "date": "2027-01-09",
+          "link": "https://bigfootadventuresindia.com/chapters/womens-backyard-ultra/enter/",
+          "status": "",
+          "distances": [
+            "Ultra"
+          ],
+          "regCloses": "2027-01-02",
+          "note": "Women aged 21 and over; 125 places"
+        },
+        {
           "name": "EKAL RUN",
           "city": "Kolkata",
           "date": "2027-01-10",
@@ -862,6 +978,18 @@
             "Half",
             "10K"
           ]
+        },
+        {
+          "name": "POWAI RUN 2027",
+          "city": "Mumbai (Powai)",
+          "state": "Maharashtra",
+          "date": "2027-01-10",
+          "link": "https://registrations.indiarunning.com/bgre_powai_run_2027_44682",
+          "status": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹699 to ₹1,499 + taxes"
         },
         {
           "name": "BRC Tata Structura Half Marathon 2027",
@@ -904,6 +1032,18 @@
           "distances": [
             "10K"
           ]
+        },
+        {
+          "name": "MIT-WPU Aarohan's Run for Peace Marathon 2027",
+          "city": "Pune (MIT-WPU, Kothrud)",
+          "state": "Maharashtra",
+          "date": "2027-01-24",
+          "link": "https://www.district.in/events/mitwpu-aarohans-run-for-peace-marathon-jan23-2027-buy-tickets",
+          "status": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹650 onwards"
         },
         {
           "name": "Putzmeister Goa Marathon 2027",
@@ -963,6 +1103,17 @@
           ]
         },
         {
+          "name": "Pink 10K Challenge Hyderabad",
+          "city": "Hyderabad (Necklace Road)",
+          "state": "Telangana",
+          "date": "2027-01-31",
+          "link": "https://www.assisthelp.org/event-details/pink-10k-challenge-hyderabad-1",
+          "status": "",
+          "distances": [
+            "10K"
+          ]
+        },
+        {
           "name": "SBI Green Marathon S7 | Pune",
           "city": "Pune",
           "date": "2027-01-31",
@@ -1016,6 +1167,17 @@
           "distances": [
             "Full",
             "Half",
+            "10K"
+          ]
+        },
+        {
+          "name": "The FinRun Hyderabad 2027",
+          "city": "Hyderabad (Gachibowli Stadium)",
+          "state": "Telangana",
+          "date": "2027-02-07",
+          "link": "https://thefinrun.com/",
+          "status": "",
+          "distances": [
             "10K"
           ]
         },
@@ -1306,7 +1468,12 @@
           "link": "https://alpharacingsolution.com/e/vrukshathon-half-marathon-2027",
           "status": "",
           "dateNote": "",
-          "state": "Maharashtra"
+          "state": "Maharashtra",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹599 onwards"
         },
         {
           "name": "Kargil Vijay Diwas Half Marathon 2027",
