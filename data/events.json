@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21",
-  "updatedAt": "2026-12-21T07:30:00+05:30",
+  "updated": "2026-12-22",
+  "updatedAt": "2026-12-22T05:55:00+05:30",
   "regions": [
     {
       "name": "Tamil Nadu",
@@ -10,7 +10,7 @@
           "city": "Karimangalam, Dharmapuri",
           "date": "2026-12-27",
           "link": "https://www.novarace.in/events/karimangalam-marathon-1st-edition",
-          "status": "",
+          "status": "closed",
           "dateNote": "",
           "note": "",
           "distances": [
@@ -40,7 +40,12 @@
           "link": "https://www.thechennaimarathon.com/",
           "status": "closed",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "Full",
+            "Half",
+            "10K"
+          ]
         },
         {
           "name": "National Youth Day Marathon 2027",
@@ -49,7 +54,11 @@
           "link": "https://registrations.indiarunning.com/national_youth_day_marathon_2027_50756",
           "status": "",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹1,000"
         },
         {
           "name": "Anti Drug Run",
@@ -139,7 +148,8 @@
           "note": "",
           "distances": [
             "Full",
-            "Half"
+            "Half",
+            "10K"
           ],
           "fee": "₹300 to ₹800"
         },
@@ -190,7 +200,8 @@
           "note": "12-hour and 6-hour overnight runs at VOC Stadium, 13 to 14 Feb; online registration opens soon on soulsoferode.com/esr",
           "distances": [
             "Ultra"
-          ]
+          ],
+          "fee": "₹2,500 to ₹3,000 (solo)"
         },
         {
           "name": "Auroville Marathon 2027",
@@ -199,7 +210,13 @@
           "link": "https://racesregistrations.com/event/610",
           "status": "",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "Full",
+            "Half",
+            "10K"
+          ],
+          "regCloses": "2026-12-31"
         },
         {
           "name": "Patriotic Run 2027 - 4th Edition",
@@ -219,7 +236,11 @@
           "link": "https://registrations.indiarunning.com/azurapstnmarathon20276theditionrunforahealthiertomorrow-46068",
           "status": "",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹599 to ₹799"
         },
         {
           "name": "SBI Green Marathon S7 | Chennai",
@@ -247,7 +268,11 @@
           "link": "https://registrations.indiarunning.com/velachery_womens_day_run_17364",
           "status": "",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹599 onwards"
         },
         {
           "name": "OOTYULTRA",
@@ -281,7 +306,10 @@
           "link": "https://bisonultra.com/",
           "status": "",
           "dateNote": "",
-          "note": "9th edition, 18K to 60K trail"
+          "note": "9th edition, 18K to 60K trail",
+          "distances": [
+            "Ultra"
+          ]
         },
         {
           "name": "Pinkathon Chennai 2027",
@@ -306,7 +334,8 @@
           "note": "5K and 10K",
           "distances": [
             "10K"
-          ]
+          ],
+          "fee": "₹900 to ₹1,116"
         },
         {
           "name": "Bengaluru Corporate Wellness Run",
@@ -328,6 +357,19 @@
             "10K"
           ],
           "fee": "₹500 to ₹1,000"
+        },
+        {
+          "name": "Run For A Healthier Bengaluru",
+          "city": "Bengaluru (MES Ground)",
+          "date": "2027-01-10",
+          "link": "https://www.thestage1.com/register",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹799 to ₹999"
         },
         {
           "name": "Empire Heritage Walk | Run 2027",
@@ -399,7 +441,11 @@
           "link": "https://registrations.indiarunning.com/asdnasd_40311",
           "status": "",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹299 to ₹499"
         },
         {
           "name": "Bengaluru Mountain Festival 2027",
@@ -470,7 +516,11 @@
           "link": "https://registrations.indiarunning.com/bagmane_run_20_22923",
           "status": "",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹719 onwards + GST"
         },
         {
           "status": "",
@@ -497,6 +547,19 @@
             "10K"
           ],
           "fee": "₹800 to ₹2,200"
+        },
+        {
+          "name": "Racefor7 2027 Bengaluru 12th Edition",
+          "city": "Bengaluru (St. Joseph's Indian High School Grounds)",
+          "date": "2027-02-28",
+          "link": "https://registrations.indiarunning.com/racefor7_2027_bengaluru_12th_edition_43497",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹999 to ₹1,499 + GST"
         },
         {
           "name": "Karnataka State Police Run 2027",
@@ -895,7 +958,8 @@
           "distances": [
             "Half",
             "10K"
-          ]
+          ],
+          "fee": "₹790 to ₹1,250"
         },
         {
           "name": "EKAL RUN PUNE MARATHON EDITION 4",
@@ -957,7 +1021,8 @@
           "distances": [
             "Half",
             "10K"
-          ]
+          ],
+          "fee": "₹800"
         },
         {
           "name": "I-Run Goa Marathon 2027",
@@ -977,7 +1042,8 @@
           "distances": [
             "Half",
             "10K"
-          ]
+          ],
+          "fee": "₹499 to ₹699"
         },
         {
           "name": "POWAI RUN 2027",
@@ -1012,7 +1078,8 @@
           "distances": [
             "Half",
             "10K"
-          ]
+          ],
+          "fee": "₹699 onwards"
         },
         {
           "name": "Tata Mumbai Marathon",
@@ -1078,7 +1145,8 @@
           "distances": [
             "Half",
             "10K"
-          ]
+          ],
+          "fee": "₹800 to ₹1,600"
         },
         {
           "name": "HINDUSTAN MARATHON 12th Edition",
@@ -1154,7 +1222,8 @@
           "distances": [
             "Half",
             "10K"
-          ]
+          ],
+          "fee": "₹900 to ₹2,200"
         },
         {
           "status": "",
@@ -1219,7 +1288,8 @@
           "distances": [
             "Full",
             "Half"
-          ]
+          ],
+          "fee": "₹2,500 to ₹3,500"
         },
         {
           "name": "DDR Dwarka Half Marathon 2027",
@@ -1428,7 +1498,7 @@
         {
           "name": "Pinkathon Kolkata 2027",
           "city": "Kolkata",
-          "date": "2027-04-04",
+          "date": "2027-04-11",
           "link": "",
           "status": "",
           "dateNote": "",
@@ -1448,9 +1518,14 @@
           "city": "New Delhi (Dwarka)",
           "date": "2027-05-02",
           "link": "https://registrations.indiarunning.com/dwarka_international_half_marathon_49016",
-          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the registration page did not load",
+          "dateNote": "",
           "status": "",
-          "state": "Delhi"
+          "state": "Delhi",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹1,300 to ₹1,900"
         },
         {
           "name": "Miles Kolkata Half Marathon 2027",
@@ -1476,13 +1551,18 @@
           "fee": "₹599 onwards"
         },
         {
-          "name": "Kargil Vijay Diwas Half Marathon 2027",
+          "name": "Kargil Vijay Diwas International Half Marathon (6th Edition)",
           "city": "New Delhi (Dwarka)",
           "date": "2027-07-25",
           "link": "https://registrations.indiarunning.com/kargil_vijay_diwas_international_half_marathon_6th_edition_81624",
-          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the registration page did not load",
+          "dateNote": "",
           "status": "",
-          "state": "Delhi"
+          "state": "Delhi",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹1,300 to ₹1,900"
         },
         {
           "name": "NMDC Hyderabad Marathon",
@@ -1570,7 +1650,8 @@
             "Full",
             "Half",
             "10K"
-          ]
+          ],
+          "fee": "₹475 to ₹3,000"
         }
       ]
     }
