@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22",
-  "updatedAt": "2026-12-22T06:52:00+05:30",
+  "updated": "2026-12-23",
+  "updatedAt": "2026-12-23T05:55:29+05:30",
   "regions": [
     {
       "name": "Tamil Nadu",
@@ -24,7 +24,7 @@
           "city": "Ranipet",
           "date": "2026-12-27",
           "link": "https://www.jollyboysrunnersclub.in/marathon_register",
-          "status": "",
+          "status": "closed",
           "dateNote": "",
           "note": "",
           "distances": [
@@ -116,7 +116,7 @@
           "date": "2027-01-31",
           "link": "https://reg.myraceindia.com/form/k10k-2027",
           "status": "",
-          "dateNote": "",
+          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the registration page does not show the day",
           "note": "",
           "distances": [
             "10K"
@@ -191,6 +191,21 @@
           "fee": "₹449 to ₹949"
         },
         {
+          "name": "Avadi Marathon 2027",
+          "city": "Avadi, Chennai",
+          "date": "2027-02-07",
+          "link": "https://www.district.in/events/avadi-marathon-2027-feb6-2027-buy-tickets",
+          "status": "",
+          "dateNote": "",
+          "distances": [
+            "Full",
+            "Half",
+            "10K"
+          ],
+          "fee": "₹499 onwards",
+          "district": "Tiruvallur"
+        },
+        {
           "name": "Erode Stadium Run 2027",
           "city": "Erode",
           "date": "2027-02-13",
@@ -250,7 +265,11 @@
           "status": "",
           "dateNote": "",
           "note": "",
-          "fee": "₹1,062 onwards"
+          "fee": "₹1,062 onwards",
+          "distances": [
+            "Half",
+            "10K"
+          ]
         },
         {
           "name": "Kodai Marathon 2027",
@@ -480,7 +499,12 @@
           "link": "https://racesregistrations.com/event/554",
           "status": "",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹1,062 onwards"
         },
         {
           "name": "Skinathon 2027",
@@ -727,7 +751,11 @@
           "link": "https://racesregistrations.com/event/553",
           "status": "",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "Half",
+            "10K"
+          ]
         },
         {
           "status": "",
@@ -998,7 +1026,7 @@
             "Half",
             "10K"
           ],
-          "regCloses": "2026-12-27",
+          "regCloses": "2027-01-03",
           "fee": "₹700 onwards"
         },
         {
@@ -1099,6 +1127,21 @@
           ],
           "fee": "₹350 to ₹800 + GST",
           "state": "Karnataka"
+        },
+        {
+          "name": "PCMC Grand Marathon",
+          "city": "Pimpri-Chinchwad",
+          "date": "2027-01-10",
+          "link": "https://www.indiarunning.com/events/pcmc_grand_marathon_43021",
+          "status": "",
+          "dateNote": "",
+          "distances": [
+            "Full",
+            "Half",
+            "10K"
+          ],
+          "fee": "₹350 to ₹500",
+          "state": "Maharashtra"
         },
         {
           "name": "BRC Tata Structura Half Marathon 2027",
@@ -1235,6 +1278,34 @@
           "state": "Karnataka"
         },
         {
+          "name": "SBI Green Marathon S7 | Pune",
+          "city": "Pune",
+          "date": "2027-01-24",
+          "link": "https://racesregistrations.com/event/555",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹1,062 onwards"
+        },
+        {
+          "name": "SBI Green Marathon S7 | Delhi",
+          "city": "Delhi",
+          "date": "2027-01-24",
+          "link": "https://racesregistrations.com/event/557",
+          "status": "",
+          "dateNote": "[TO CONFIRM] official series site says 24 Jan 2027; the District page read earlier showed 14 Feb",
+          "note": "",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹1,062 onwards"
+        },
+        {
           "name": "Green Noida Half Marathon 2.0",
           "city": "Noida (Sector 153)",
           "date": "2027-01-31",
@@ -1281,15 +1352,6 @@
           ]
         },
         {
-          "name": "SBI Green Marathon S7 | Pune",
-          "city": "Pune",
-          "date": "2027-01-31",
-          "link": "https://racesregistrations.com/event/555",
-          "status": "",
-          "dateNote": "",
-          "note": ""
-        },
-        {
           "status": "",
           "dateNote": "",
           "note": "7th edition; entries close 22 Jan 2027",
@@ -1301,7 +1363,8 @@
             "10K",
             "Ultra"
           ],
-          "regCloses": "2027-01-22"
+          "regCloses": "2027-01-22",
+          "fee": "₹800 to ₹4,500"
         },
         {
           "name": "Tumakuru Half Marathon 3rd Edition",
@@ -1318,6 +1381,48 @@
           ],
           "fee": "₹699 to ₹999",
           "state": "Karnataka"
+        },
+        {
+          "name": "Run2Cure Marathon 2027",
+          "city": "Mumbai (Ghatkopar East)",
+          "date": "2027-01-31",
+          "link": "https://www.district.in/events/run2cure-marathon-2027-jan31-2027-buy-tickets",
+          "status": "",
+          "dateNote": "",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹240 onwards",
+          "note": "6th edition",
+          "state": "Maharashtra"
+        },
+        {
+          "name": "Run For a Cause Kharghar Marathon 2027 (2nd Edition)",
+          "city": "Navi Mumbai (Kharghar)",
+          "date": "2027-01-31",
+          "link": "https://registrations.indiarunning.com/run_for_a_cause_kharghar_marathon_2027_50977",
+          "status": "",
+          "dateNote": "",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹500 to ₹1,500",
+          "state": "Maharashtra"
+        },
+        {
+          "name": "SBI Green Marathon S7 | Visakhapatnam",
+          "city": "Visakhapatnam",
+          "date": "2027-01-31",
+          "link": "https://racesregistrations.com/event/547",
+          "status": "",
+          "dateNote": "[TO CONFIRM] official series site says 31 Jan 2027; the District page shows 22 Nov 2026 as ended",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "state": "Andhra Pradesh"
         },
         {
           "name": "Hare Krishna Run 2027 - 2nd Edition",
@@ -1394,6 +1499,29 @@
           "fee": "₹850 to ₹1,500"
         },
         {
+          "name": "SBI Green Marathon S7 | Ahmedabad",
+          "city": "Ahmedabad",
+          "date": "2027-02-07",
+          "link": "https://racesregistrations.com/event/556",
+          "status": "",
+          "dateNote": "",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹1,062 onwards",
+          "state": "Gujarat"
+        },
+        {
+          "name": "Thane Half Marathon",
+          "city": "Thane",
+          "date": "2027-02-07",
+          "link": "",
+          "status": "",
+          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the official site did not load",
+          "state": "Maharashtra"
+        },
+        {
           "name": "Backyard Ultra Hyderabad 2027",
           "city": "Hyderabad (Nandigama)",
           "date": "2027-02-13",
@@ -1452,15 +1580,6 @@
           "dateNote": "",
           "fee": "₹550 onwards",
           "state": "Telangana"
-        },
-        {
-          "name": "SBI Green Marathon S7 | Delhi",
-          "city": "Delhi",
-          "date": "2027-02-14",
-          "link": "https://racesregistrations.com/event/557",
-          "status": "",
-          "dateNote": "",
-          "note": ""
         },
         {
           "name": "Times Internet Half Marathon | Mumbai",
@@ -1528,6 +1647,29 @@
           ]
         },
         {
+          "name": "Bandra Half Marathon - 14th February 2027",
+          "city": "Mumbai (Bandra)",
+          "date": "2027-02-14",
+          "link": "https://www.indiarunning.com/events/bandra_half_marathon__14th_february_2026_65506",
+          "status": "",
+          "dateNote": "",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹790 to ₹950",
+          "state": "Maharashtra"
+        },
+        {
+          "name": "Manipal Marathon",
+          "city": "Manipal",
+          "date": "2027-02-14",
+          "link": "https://www.eventzalley.com/event-details/manipal-marathon-non-mahe-2027",
+          "status": "",
+          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the registration page could not be read",
+          "district": "Udupi"
+        },
+        {
           "name": "CLUB RUN 2027",
           "city": "Hyderabad (University of Hyderabad, Gachibowli)",
           "date": "2027-02-21",
@@ -1578,7 +1720,12 @@
           "link": "https://racesregistrations.com/event/559",
           "status": "",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹1,062 onwards"
         },
         {
           "name": "TATA ULTRA MARATHON",
@@ -1592,6 +1739,21 @@
           "distances": [
             "Ultra"
           ]
+        },
+        {
+          "name": "Pangong Frozen Lake Marathon 2027",
+          "city": "Pangong Lake, Ladakh",
+          "date": "2027-02-22",
+          "link": "https://pangongfrozenlakemarathon.com/",
+          "status": "",
+          "dateNote": "",
+          "distances": [
+            "Full",
+            "Half",
+            "10K"
+          ],
+          "note": "Full marathon and 10K on 22 Feb, half marathon on 25 Feb",
+          "state": "Ladakh"
         },
         {
           "name": "New Delhi Marathon",
@@ -1614,7 +1776,8 @@
             "10K",
             "Ultra"
           ],
-          "regCloses": "2027-02-19"
+          "regCloses": "2027-02-19",
+          "fee": "₹800 onwards"
         },
         {
           "name": "Bhatti Mines Ultra 2027",
@@ -1660,6 +1823,20 @@
           "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the registration page did not load",
           "status": "",
           "state": "Telangana"
+        },
+        {
+          "name": "SBI Green Marathon S7 | Jaipur",
+          "city": "Jaipur",
+          "date": "2027-03-07",
+          "link": "https://racesregistrations.com/event/552",
+          "status": "",
+          "dateNote": "",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹826 onwards",
+          "state": "Rajasthan"
         },
         {
           "name": "Chase Delhi Half marathon 2027",
