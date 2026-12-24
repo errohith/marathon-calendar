@@ -2,6 +2,13 @@
   "_help": "Filled automatically by .github/workflows/archive-past-races.yml when the daily update drops a race whose date has passed.",
   "events": [
     {
+      "name": "Walkaroo Peravoor Marathon 2026",
+      "city": "Peravoor, Kannur",
+      "region": "Kerala",
+      "date": "2026-12-24",
+      "link": "https://ifinish.in/running/peravoor_26"
+    },
+    {
       "name": "Victory Marathon 2026",
       "city": "Chennai",
       "region": "Tamil Nadu",
