@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23",
-  "updatedAt": "2026-12-23T05:55:29+05:30",
+  "updated": "2026-12-24",
+  "updatedAt": "2026-12-24T05:56:05+05:30",
   "regions": [
     {
       "name": "Tamil Nadu",
@@ -46,6 +46,17 @@
             "Half",
             "10K"
           ]
+        },
+        {
+          "name": "Elumathur Hill Run 2027",
+          "city": "Elumathur, Erode",
+          "date": "2027-01-03",
+          "link": "https://www.novarace.in/events/elumathur-hill-run-2026/",
+          "status": "",
+          "dateNote": "",
+          "note": "12 km timed hill run",
+          "fee": "₹300",
+          "district": "Erode"
         },
         {
           "name": "National Youth Day Marathon 2027",
@@ -300,7 +311,7 @@
           "link": "https://ootyultra.com/",
           "status": "",
           "dateNote": "",
-          "note": "15K to 90K trail ultra",
+          "note": "10th edition; 15K to 90K trail ultra",
           "distances": [
             "Ultra"
           ]
@@ -535,7 +546,10 @@
           "link": "https://konfhub.com/tuffman-bengaluru-half-marathon-3rd-edition",
           "status": "",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "Half"
+          ]
         },
         {
           "name": "Bagmane Run 2.0",
@@ -544,11 +558,11 @@
           "link": "https://registrations.indiarunning.com/bagmane_run_20_22923",
           "status": "",
           "dateNote": "",
-          "note": "",
+          "note": "Early bird fees until 16 Jan 2027",
           "distances": [
             "10K"
           ],
-          "fee": "₹719 onwards + GST"
+          "fee": "₹809 to ₹1,259 + GST"
         },
         {
           "status": "",
@@ -690,15 +704,6 @@
     {
       "name": "Kerala",
       "events": [
-        {
-          "name": "Walkaroo Peravoor Marathon 2026",
-          "city": "Peravoor, Kannur",
-          "date": "2026-12-24",
-          "link": "https://ifinish.in/running/peravoor_26",
-          "status": "closed",
-          "dateNote": "",
-          "note": "Online registration closed 7 Dec; spot registration 22-23 Dec subject to availability"
-        },
         {
           "status": "closed",
           "dateNote": "",
@@ -1101,7 +1106,7 @@
           "fee": "₹499 to ₹699"
         },
         {
-          "name": "POWAI RUN 2027",
+          "name": "BGRE Powai Run 2027",
           "city": "Mumbai (Powai)",
           "state": "Maharashtra",
           "date": "2027-01-10",
@@ -1306,6 +1311,23 @@
           "fee": "₹1,062 onwards"
         },
         {
+          "name": "Daily World Marathon 2027 (6th Edition)",
+          "city": "Chandigarh (Capitol Complex)",
+          "date": "2027-01-24",
+          "link": "https://sportifiindia.com/events/daily-world-marathon",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "Full",
+            "Half",
+            "10K"
+          ],
+          "regCloses": "2027-01-10",
+          "fee": "₹1,000 to ₹2,000 + GST",
+          "state": "Chandigarh"
+        },
+        {
           "name": "Green Noida Half Marathon 2.0",
           "city": "Noida (Sector 153)",
           "date": "2027-01-31",
@@ -1338,7 +1360,8 @@
           "distances": [
             "Half",
             "10K"
-          ]
+          ],
+          "fee": "₹990"
         },
         {
           "name": "Pink 10K Challenge Hyderabad",
@@ -1539,7 +1562,11 @@
           "status": "",
           "dateNote": "",
           "note": "18th edition",
-          "fee": "₹1,180 onwards"
+          "fee": "₹1,180 onwards",
+          "distances": [
+            "Full",
+            "Half"
+          ]
         },
         {
           "name": "Chandigarh Fast Marathon",
@@ -1860,6 +1887,21 @@
           "status": "",
           "dateNote": "",
           "note": "Registrations opening soon on the official Pinkathon registration site"
+        },
+        {
+          "name": "Runs & Miles Half Marathon 2nd Edition",
+          "city": "Pune (Kharadi)",
+          "date": "2027-03-21",
+          "link": "https://registrations.indiarunning.com/runsmileshalfmarathon2ndedition-53420",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹750 to ₹1,699",
+          "state": "Maharashtra"
         },
         {
           "name": "Freshathon Shine India, Hyderabad Edition 2027",
