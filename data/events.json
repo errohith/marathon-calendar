@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24",
-  "updatedAt": "2026-12-24T07:00:06+05:30",
+  "updated": "2026-12-25",
+  "updatedAt": "2026-12-25T07:33:45+05:30",
   "regions": [
     {
       "name": "Tamil Nadu",
@@ -109,6 +109,20 @@
           "fee": "₹299 to ₹599"
         },
         {
+          "name": "REPUBLIC DAY RUN 2027",
+          "city": "Kattankulathur (SRM Institute of Science and Technology)",
+          "date": "2027-01-24",
+          "link": "https://www.citywoofer.com/e/republic-day-run-2027",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹399 to ₹599",
+          "district": "Chengalpattu"
+        },
+        {
           "name": "Coimbatore Backyard Ultra 2027",
           "city": "Coimbatore",
           "date": "2027-01-30",
@@ -172,6 +186,20 @@
           "status": "",
           "dateNote": "[TO CONFIRM] seen only on a race calendar; official site did not load",
           "note": ""
+        },
+        {
+          "name": "Chennai Night Run 2026",
+          "city": "Chennai",
+          "date": "2027-02-06",
+          "link": "https://reg.myraceindia.com/form/chennainightrun2026",
+          "status": "",
+          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the registration page does not show the day",
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹750 to ₹1,100",
+          "district": "Chennai"
         },
         {
           "name": "MWC Marathon",
@@ -254,6 +282,21 @@
             "10K"
           ],
           "fee": "₹699 onwards"
+        },
+        {
+          "name": "Annur Marathon 2027",
+          "city": "Annur, Coimbatore",
+          "date": "2027-02-21",
+          "link": "https://reg.myraceindia.com/form/ANNURMARATHON2027",
+          "status": "",
+          "dateNote": "[TO CONFIRM] official site shows 2027 but no day; RacesIndia lists 21 Feb 2027",
+          "note": "13th edition",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹750 to ₹900",
+          "district": "Coimbatore"
         },
         {
           "name": "Azuraps TN Marathon 2027 - 6th Edition - Run for a Healthier Tomorrow",
@@ -355,6 +398,16 @@
     {
       "name": "Bengaluru",
       "events": [
+        {
+          "name": "Run Durga Run",
+          "city": "Chitradurga",
+          "date": "2026-12-27",
+          "link": "https://www.eventzalley.com/event-details/run-durga-run-2026",
+          "status": "",
+          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the registration page could not be read",
+          "note": "",
+          "district": "Chitradurga"
+        },
         {
           "name": "BENGALURU RUN FOR EMPOWERMENT by KAR IES",
           "city": "Bengaluru",
@@ -524,7 +577,11 @@
           "link": "https://raceiq.in/skinathon/register",
           "status": "",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹750 to ₹1,000 + GST"
         },
         {
           "name": "The Unity Ultra Run",
@@ -538,6 +595,15 @@
             "10K"
           ],
           "fee": "₹299 onwards"
+        },
+        {
+          "name": "Francis Run",
+          "city": "Bengaluru (Koramangala)",
+          "date": "2027-01-31",
+          "link": "https://events.stfranciscollege.edu.in/francisrun2edn/",
+          "status": "",
+          "dateNote": "[TO CONFIRM] name and date from the RacesIndia listing; the official page could not be read",
+          "note": ""
         },
         {
           "name": "Tuffman Bengaluru Half Marathon (3rd Edition)",
@@ -679,6 +745,21 @@
           "fee": "₹999 to ₹4,999"
         },
         {
+          "name": "Belagavi Monsoon Ultra",
+          "city": "Belagavi",
+          "date": "2027-07-11",
+          "link": "https://bes.run/events/belagavi-monsoon-ultra/register",
+          "status": "",
+          "dateNote": "",
+          "note": "50K, 25K, 12K and 6K",
+          "distances": [
+            "Ultra"
+          ],
+          "fee": "₹700 to ₹2,500",
+          "regCloses": "2027-05-31",
+          "district": "Belagavi"
+        },
+        {
           "name": "Bangalore Ultra",
           "city": "Bengaluru (outskirts)",
           "date": "2027-07-25",
@@ -738,7 +819,10 @@
           "link": "https://www.vagamonultrail.in/register-now",
           "status": "closed",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "10K"
+          ]
         },
         {
           "name": "Mathrubhumi India's VKC Kozhikode Marathon 2027",
@@ -875,6 +959,22 @@
           "fee": "₹700 to ₹1,700"
         },
         {
+          "name": "IIM Kozhikode Calicut Half Marathon",
+          "city": "Kozhikode",
+          "date": "2027-01-31",
+          "link": "https://alpharacingsolution.com/e/iim-kozhikode-calicut-hm-2027",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹399 onwards",
+          "regCloses": "2027-01-24",
+          "district": "Kozhikode"
+        },
+        {
           "name": "DentCare Muvattupuzha Marathon 2027",
           "city": "Muvattupuzha",
           "date": "2027-02-07",
@@ -910,7 +1010,12 @@
           "status": "",
           "dateNote": "",
           "note": "",
-          "fee": "₹630 onwards"
+          "fee": "₹630 onwards",
+          "distances": [
+            "Full",
+            "Half",
+            "10K"
+          ]
         },
         {
           "name": "Athirappilly Run Marathon 4.0",
@@ -967,6 +1072,20 @@
     {
       "name": "Other states",
       "events": [
+        {
+          "name": "X'MAS RUN",
+          "city": "Pune (Oxford Golf Resort)",
+          "date": "2026-12-26",
+          "link": "https://host.runbuddies.club/event/xmas-run",
+          "status": "closed",
+          "dateNote": "",
+          "note": "The registration page shows sold out",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "state": "Maharashtra"
+        },
         {
           "name": "Kolkata Half Marathon 2026",
           "city": "Kolkata (Jadavpur)",
@@ -1078,6 +1197,16 @@
           ]
         },
         {
+          "name": "ROTATHON 2027",
+          "city": "Bicholim, Goa",
+          "date": "2027-01-03",
+          "link": "https://konfhub.com/rotathon-2027",
+          "status": "",
+          "dateNote": "[TO CONFIRM] date and city from the RacesIndia listing; the registration page does not show them",
+          "note": "",
+          "state": "Goa"
+        },
+        {
           "name": "Last One Standing: the Women's Backyard Ultra, Pune",
           "city": "Pune",
           "state": "Maharashtra",
@@ -1109,8 +1238,12 @@
           "link": "https://www.district.in/events/irun-goa-marathon-2027-jan9-2027-buy-tickets",
           "status": "",
           "dateNote": "",
-          "note": "",
-          "fee": "₹799 onwards"
+          "note": "8th edition; also a 32K",
+          "fee": "₹799 onwards",
+          "distances": [
+            "Half",
+            "10K"
+          ]
         },
         {
           "name": "KISNA DIAMOND MARATHON 2027 - RUN FOR SWACHH BHARAT -MUMBAI",
@@ -1198,6 +1331,63 @@
           "state": "Haryana"
         },
         {
+          "name": "WORLI CLASSIC RUN - JAN 2027",
+          "city": "Mumbai (Worli)",
+          "date": "2027-01-10",
+          "link": "https://bookmyrun.com/event/worli-classic-run-jan-2027-224494",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹999 onwards",
+          "state": "Maharashtra"
+        },
+        {
+          "name": "KISNA DIAMOND MARATHON 2027 - RUN FOR SWACHH BHARAT -PUNE",
+          "city": "Pune",
+          "date": "2027-01-10",
+          "link": "https://registrations.indiarunning.com/kisnadiamondmarathon2027runforswachhbharatpune-34739",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹399 to ₹499",
+          "state": "Maharashtra"
+        },
+        {
+          "name": "KISNA DIAMOND MARATHON 2027 - RUN FOR SWACHH BHARAT -INDORE",
+          "city": "Indore",
+          "date": "2027-01-10",
+          "link": "https://registrations.indiarunning.com/kisnadiamondmarathon2027runforswachhbharatindore-34938",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹399 to ₹499",
+          "state": "Madhya Pradesh"
+        },
+        {
+          "name": "KISNA DIAMOND MARATHON 2027 - RUN FOR SWACHH BHARAT -Bhopal",
+          "city": "Bhopal",
+          "date": "2027-01-10",
+          "link": "https://registrations.indiarunning.com/kisnadiamondmarathon2027runforswachhbharatmadhyapradesh-35027",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹399 to ₹499",
+          "state": "Madhya Pradesh"
+        },
+        {
           "name": "BRC Tata Structura Half Marathon 2027",
           "city": "Kolkata (Rabindra Sarobar)",
           "date": "2027-01-17",
@@ -1230,7 +1420,12 @@
           "link": "https://tatamumbaimarathon.procam.in/",
           "status": "closed",
           "dateNote": "",
-          "note": ""
+          "note": "",
+          "distances": [
+            "Full",
+            "Half",
+            "10K"
+          ]
         },
         {
           "name": "XAVATHON ’27",
@@ -1256,6 +1451,20 @@
             "Half",
             "10K"
           ]
+        },
+        {
+          "name": "BURJ 100 — The Sahyadri Ridge Ultra",
+          "city": "Pune (New Katraj Tunnel, Shindewadi)",
+          "date": "2027-01-22",
+          "link": "https://thejumpinggorilla.com/burj-mountain-trail-run/",
+          "status": "",
+          "dateNote": "",
+          "note": "22 to 24 Jan; 10K to 100 miles",
+          "distances": [
+            "Ultra",
+            "10K"
+          ],
+          "state": "Maharashtra"
         },
         {
           "name": "MIT-WPU Aarohan's Run for Peace Marathon 2027",
@@ -1426,18 +1635,6 @@
           "fee": "₹990"
         },
         {
-          "name": "Pink 10K Challenge Hyderabad",
-          "city": "Hyderabad (Necklace Road)",
-          "state": "Telangana",
-          "date": "2027-01-31",
-          "link": "https://www.assisthelp.org/event-details/pink-10k-challenge-hyderabad-1",
-          "status": "",
-          "distances": [
-            "10K"
-          ],
-          "fee": "₹699 to ₹899 (early bird)"
-        },
-        {
           "status": "",
           "dateNote": "",
           "note": "7th edition; entries close 22 Jan 2027",
@@ -1509,6 +1706,31 @@
             "10K"
           ],
           "state": "Andhra Pradesh"
+        },
+        {
+          "name": "14th Edition of TP Trail-A-Thon powered by Iffco Tokio General insurance",
+          "city": "Gurugram (Sector 59)",
+          "date": "2027-01-31",
+          "link": "https://registrations.indiarunning.com/trailathon__14th_edition_11704",
+          "status": "",
+          "dateNote": "",
+          "note": "56K, 28K, 14K and 7K trail",
+          "distances": [
+            "Ultra"
+          ],
+          "fee": "₹720 to ₹2,400",
+          "regCloses": "2027-01-15",
+          "state": "Haryana"
+        },
+        {
+          "name": "Wonder Cement Jaipur Soldierathon Second Edition",
+          "city": "Jaipur (Gandiv Stadium)",
+          "date": "2027-01-31",
+          "link": "https://www.fitistan.com/events/e/jaipur-soldierathon-second-edition-2027",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "state": "Rajasthan"
         },
         {
           "name": "Hare Krishna Run 2027 - 2nd Edition",
@@ -1611,6 +1833,31 @@
           "status": "",
           "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the official site did not load",
           "state": "Maharashtra"
+        },
+        {
+          "name": "Juhu Half Marathon 2027",
+          "city": "Mumbai (Juhu)",
+          "date": "2027-02-07",
+          "link": "https://register.juhuhalfmarathon.org/",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹1,174 to ₹1,899 (until 10 Jan)",
+          "state": "Maharashtra"
+        },
+        {
+          "name": "Run to Save Lives 2.0 on World Cancer Day",
+          "city": "Greater Noida",
+          "date": "2027-02-07",
+          "link": "https://konfhub.com/run-to-save-lives-20-on-world-cancer-day",
+          "status": "",
+          "dateNote": "[TO CONFIRM] city from the RacesIndia listing; the official page confirms the date but not the venue",
+          "note": "",
+          "state": "Uttar Pradesh"
         },
         {
           "name": "Backyard Ultra Hyderabad 2027",
@@ -1835,6 +2082,16 @@
           "state": "Maharashtra"
         },
         {
+          "name": "Run For Safe Food 2027",
+          "city": "Kolkata (Eco Park, New Town)",
+          "date": "2027-02-14",
+          "link": "https://runforsafefood.org/events/run-for-safe-food-2027",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "state": "West Bengal"
+        },
+        {
           "name": "CLUB RUN 2027",
           "city": "Hyderabad (University of Hyderabad, Gachibowli)",
           "date": "2027-02-21",
@@ -1855,7 +2112,12 @@
           "status": "",
           "dateNote": "",
           "note": "",
-          "fee": "₹700 onwards"
+          "fee": "₹700 to ₹1,500",
+          "distances": [
+            "Full",
+            "Half",
+            "10K"
+          ]
         },
         {
           "name": "KD Amdavad Marathon 2027",
@@ -1906,6 +2168,22 @@
           ]
         },
         {
+          "name": "Anant Raj Half Marathon 2027",
+          "city": "Gurugram (Sector 63A)",
+          "date": "2027-02-21",
+          "link": "https://racemate.in/event/anant-raj-half-marathon-2027/52",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹225 to ₹450 (early bird)",
+          "regCloses": "2027-02-15",
+          "state": "Haryana"
+        },
+        {
           "name": "Pangong Frozen Lake Marathon 2027",
           "city": "Pangong Lake, Ladakh",
           "date": "2027-02-22",
@@ -1919,6 +2197,18 @@
           ],
           "note": "Full marathon and 10K on 22 Feb, half marathon on 25 Feb",
           "state": "Ladakh"
+        },
+        {
+          "name": "Pink 10K Challenge Hyderabad",
+          "city": "Hyderabad (Necklace Road)",
+          "state": "Telangana",
+          "date": "2027-02-28",
+          "link": "https://www.assisthelp.org/event-details/pink-10k-challenge-hyderabad-1",
+          "status": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹299 to ₹899"
         },
         {
           "name": "New Delhi Marathon",
@@ -1987,13 +2277,18 @@
           "fee": "₹699 onwards"
         },
         {
-          "name": "Pinkathon Delhi 2027",
+          "name": "Zydus Pinkathon presented by Mutual Funds Sahi Hai - Delhi",
           "city": "Delhi",
           "date": "2027-03-07",
           "link": "https://pinkathon.eventsignuphub.com/delhi-2027",
           "status": "",
           "dateNote": "",
-          "note": "Registrations opening soon on the official Pinkathon registration site"
+          "note": "Registration opens 14 Jan 2027",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹800",
+          "regCloses": "2027-02-26"
         },
         {
           "name": "Yellow Ribbon Run 2027",
@@ -2019,6 +2314,16 @@
           "state": "Rajasthan"
         },
         {
+          "name": "The President's Bodyguard(PBG) Soldierathon Delhi Second Edition",
+          "city": "New Delhi (Cariappa Parade Ground)",
+          "date": "2027-03-07",
+          "link": "https://www.fitistan.com/events/e/pbg-soldierathon-delhi-second-edition-2027",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "state": "Delhi"
+        },
+        {
           "name": "Chase Delhi Half marathon 2027",
           "city": "Delhi (Dwarka)",
           "date": "2027-03-14",
@@ -2033,13 +2338,33 @@
           "fee": "₹560 onwards"
         },
         {
-          "name": "Pinkathon Indore 2027",
+          "name": "ICT Marathon 2027",
+          "city": "Mumbai (Matunga)",
+          "date": "2027-03-14",
+          "link": "https://registrations.indiarunning.com/ict_marathon_2027_42552",
+          "status": "",
+          "dateNote": "",
+          "note": "The official page says the date is subject to change",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹449 to ₹849",
+          "regCloses": "2027-03-09",
+          "state": "Maharashtra"
+        },
+        {
+          "name": "Zydus Pinkathon presented by Mutual Funds Sahi Hai - Indore",
           "city": "Indore",
           "date": "2027-03-21",
           "link": "https://pinkathon.eventsignuphub.com/indore-2027",
           "status": "",
           "dateNote": "",
-          "note": "Registrations opening soon on the official Pinkathon registration site"
+          "note": "Registration opens 14 Jan 2027",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹800",
+          "regCloses": "2027-03-05"
         },
         {
           "name": "Runs & Miles Half Marathon 2nd Edition",
@@ -2165,6 +2490,21 @@
           "fee": "₹1,300 to ₹1,900"
         },
         {
+          "name": "KivoIndia Half Marathon 4th Edition - Run for Cancer free India",
+          "city": "Noida",
+          "date": "2027-05-09",
+          "link": "https://registrations.indiarunning.com/kivoindia_half_marathon_4th_edition___run_for_cancer_free_india_25325",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹999 to ₹1,599",
+          "state": "Uttar Pradesh"
+        },
+        {
           "name": "Miles Kolkata Half Marathon 2027",
           "city": "Kolkata",
           "date": "2027-05-30",
@@ -2188,6 +2528,20 @@
           "fee": "₹599 onwards"
         },
         {
+          "name": "The Great Mawla Ghaati Ultra",
+          "city": "Velha, Pune",
+          "date": "2027-06-17",
+          "link": "https://thejumpinggorilla.com/the-great-mawla-ghaati-ultra/",
+          "status": "",
+          "dateNote": "[TO CONFIRM] city from the RacesIndia listing; the official page confirms the dates but not the town",
+          "note": "17 to 20 Jun; 10K to 200 miles",
+          "distances": [
+            "Ultra",
+            "10K"
+          ],
+          "state": "Maharashtra"
+        },
+        {
           "name": "Kargil Vijay Diwas International Half Marathon (6th Edition)",
           "city": "New Delhi (Dwarka)",
           "date": "2027-07-25",
@@ -2199,7 +2553,8 @@
             "Half",
             "10K"
           ],
-          "fee": "₹1,300 to ₹1,900"
+          "fee": "₹1,300 to ₹1,900",
+          "note": "Official page header says 25 July 2027"
         },
         {
           "name": "La Ultra – The High 2027",
@@ -2263,6 +2618,21 @@
           "link": "",
           "status": "",
           "dateNote": "[TO CONFIRM] date from the AIMS race calendar; the official site does not show it yet"
+        },
+        {
+          "name": "Chase Gurugram Half Marathon",
+          "city": "Gurugram (Sector 58)",
+          "date": "2027-10-03",
+          "link": "https://registrations.indiarunning.com/chasegurugramhalfmarathon2026-23209",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹800 to ₹1,600",
+          "state": "Haryana"
         },
         {
           "name": "Vedanta Delhi Half Marathon",
