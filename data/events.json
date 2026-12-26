@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-26",
-  "updatedAt": "2026-12-26T06:47:34+05:30",
+  "updatedAt": "2026-12-26T07:34:58+05:30",
   "regions": [
     {
       "name": "Tamil Nadu",
@@ -2051,7 +2051,7 @@
           ],
           "status": "",
           "dateNote": "",
-          "fee": "₹550 onwards",
+          "fee": "₹550 to ₹1,150",
           "state": "Telangana"
         },
         {
@@ -2151,7 +2151,7 @@
             "Half",
             "10K"
           ],
-          "fee": "Free to ₹1,499",
+          "fee": "Free (3K) to ₹1,499",
           "note": "9th edition"
         },
         {
@@ -2281,7 +2281,7 @@
             "Half",
             "10K"
           ],
-          "fee": "₹225 to ₹450 (early bird)",
+          "fee": "₹300 to ₹600 (discounted)",
           "regCloses": "2027-02-15",
           "state": "Haryana"
         },
@@ -2450,7 +2450,7 @@
           "distances": [
             "10K"
           ],
-          "fee": "₹449 to ₹849",
+          "fee": "₹314 to ₹594 (discounted)",
           "regCloses": "2027-03-09",
           "state": "Maharashtra"
         },
@@ -2734,7 +2734,7 @@
           "dateNote": "",
           "link": "https://ladakhmarathon.com/how-to-register/",
           "status": "",
-          "note": "Registrations opening soon",
+          "note": "Ultras 9 and 10 Sep, marathon and half 12 Sep; registrations opening soon",
           "distances": [
             "Full",
             "Half",
