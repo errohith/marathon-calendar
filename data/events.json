@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25",
-  "updatedAt": "2026-12-25T07:33:45+05:30",
+  "updated": "2026-12-26",
+  "updatedAt": "2026-12-26T06:47:34+05:30",
   "regions": [
     {
       "name": "Tamil Nadu",
@@ -45,7 +45,8 @@
             "Full",
             "Half",
             "10K"
-          ]
+          ],
+          "fee": "₹1,450 + GST (10K)"
         },
         {
           "name": "Elumathur Hill Run 2027",
@@ -554,7 +555,7 @@
           "distances": [
             "10K"
           ],
-          "fee": "₹799 to ₹1,399"
+          "fee": "₹799 to ₹1,699"
         },
         {
           "name": "SBI Green Marathon S7 | Bengaluru",
@@ -1073,20 +1074,6 @@
       "name": "Other states",
       "events": [
         {
-          "name": "X'MAS RUN",
-          "city": "Pune (Oxford Golf Resort)",
-          "date": "2026-12-26",
-          "link": "https://host.runbuddies.club/event/xmas-run",
-          "status": "closed",
-          "dateNote": "",
-          "note": "The registration page shows sold out",
-          "distances": [
-            "Half",
-            "10K"
-          ],
-          "state": "Maharashtra"
-        },
-        {
           "name": "Kolkata Half Marathon 2026",
           "city": "Kolkata (Jadavpur)",
           "date": "2026-12-27",
@@ -1131,6 +1118,36 @@
           ],
           "fee": "₹700 to ₹1,000 (non-members)",
           "state": "West Bengal"
+        },
+        {
+          "name": "PCC SHE RUN 2026 – Run for Her",
+          "city": "Navi Mumbai (Kharghar)",
+          "date": "2026-12-27",
+          "link": "https://registrations.indiarunning.com/she_run_2026_38410",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "Free to ₹1,499",
+          "state": "Maharashtra"
+        },
+        {
+          "name": "Mumbai Unity Marathon - Last Marathon of 2026",
+          "city": "Mumbai (Ghatkopar)",
+          "date": "2026-12-27",
+          "link": "https://registrations.indiarunning.com/mumbai_unity_marathon__last_marathon_of_2026_73262",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹750 to ₹1,250",
+          "state": "Maharashtra"
         },
         {
           "name": "Zero Hour – Run into the New Year",
@@ -1194,7 +1211,8 @@
           "distances": [
             "Half",
             "10K"
-          ]
+          ],
+          "fee": "₹300 to ₹800"
         },
         {
           "name": "ROTATHON 2027",
@@ -1205,6 +1223,48 @@
           "dateNote": "[TO CONFIRM] date and city from the RacesIndia listing; the registration page does not show them",
           "note": "",
           "state": "Goa"
+        },
+        {
+          "name": "Kranti Jyoti Women's Run 2027",
+          "city": "Pune",
+          "date": "2027-01-03",
+          "link": "https://registrations.indiarunning.com/kranti_jyoti_womens_run_2027_59904",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "Free",
+          "state": "Maharashtra"
+        },
+        {
+          "name": "Vrukshathon 10K Run 2027",
+          "city": "Pune",
+          "date": "2027-01-03",
+          "link": "https://registrations.indiarunning.com/vrukshathon_10k_run_2027_27271",
+          "status": "closed",
+          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the registration page only says the event is closed",
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "state": "Maharashtra"
+        },
+        {
+          "name": "SANAND HALF MARATHON",
+          "city": "Sanand, Ahmedabad",
+          "date": "2027-01-03",
+          "link": "https://sanandrunfest.in/",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹500 to ₹1,500 + GST",
+          "state": "Gujarat"
         },
         {
           "name": "Last One Standing: the Women's Backyard Ultra, Pune",
@@ -1453,6 +1513,20 @@
           ]
         },
         {
+          "name": "Trunk Road Marathon 2.0",
+          "city": "Kolkata (BT Road)",
+          "date": "2027-01-17",
+          "link": "https://www.district.in/events/trunk-road-marathon-20-jan16-2027-buy-tickets",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹199 onwards",
+          "state": "West Bengal"
+        },
+        {
           "name": "BURJ 100 — The Sahyadri Ridge Ultra",
           "city": "Pune (New Katraj Tunnel, Shindewadi)",
           "date": "2027-01-22",
@@ -1597,6 +1671,20 @@
             "Ultra"
           ],
           "state": "Haryana"
+        },
+        {
+          "name": "Mumbai Republic Day Run - Ghatkopar",
+          "city": "Mumbai (Ghatkopar)",
+          "date": "2027-01-24",
+          "link": "https://registrations.indiarunning.com/mumbairepublicdayrunghatkopar-71572",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹790 to ₹1,190",
+          "state": "Maharashtra"
         },
         {
           "name": "Green Noida Half Marathon 2.0",
@@ -1755,7 +1843,7 @@
             "Half",
             "10K"
           ],
-          "fee": "₹900 to ₹2,200"
+          "fee": "₹675 to ₹2,200"
         },
         {
           "status": "",
@@ -1860,6 +1948,20 @@
           "state": "Uttar Pradesh"
         },
         {
+          "name": "Malad 10 KM Run",
+          "city": "Mumbai (Malad East)",
+          "date": "2027-02-07",
+          "link": "https://registrations.indiarunning.com/malad_10_km_run_59439",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹790 to ₹990",
+          "state": "Maharashtra"
+        },
+        {
           "name": "Backyard Ultra Hyderabad 2027",
           "city": "Hyderabad (Nandigama)",
           "date": "2027-02-13",
@@ -1922,7 +2024,7 @@
             "Full",
             "Half"
           ],
-          "fee": "₹2,500 to ₹3,500"
+          "fee": "₹2,500 to ₹6,800"
         },
         {
           "name": "DDR Dwarka Half Marathon 2027",
@@ -2453,6 +2555,29 @@
           "state": "Haryana"
         },
         {
+          "name": "Autism Awareness Run 2027",
+          "city": "Hyderabad (T-Works)",
+          "date": "2027-04-04",
+          "link": "https://ifinish.in/Running/AAR_27",
+          "status": "",
+          "dateNote": "[TO CONFIRM] date from the NextLap listing; the registration page could not be read",
+          "note": "",
+          "state": "Telangana"
+        },
+        {
+          "name": "Hyderabad City Slam - Summer Run (2nd Edition)",
+          "city": "Hyderabad",
+          "date": "2027-04-04",
+          "link": "https://thehigh5tribe.com/hyderabad-city-slam/",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "state": "Telangana"
+        },
+        {
           "name": "Zydus Pinkathon presented by Mutual Funds Sahi Hai - Kolkata",
           "city": "Kolkata",
           "date": "2027-04-11",
@@ -2474,6 +2599,20 @@
           "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the official site did not load",
           "status": "",
           "state": "Delhi"
+        },
+        {
+          "name": "Babasaheb Ambedkar Tribute Run for Equality",
+          "city": "Mumbai (Ghatkopar)",
+          "date": "2027-04-11",
+          "link": "https://registrations.indiarunning.com/babasaheb_ambedkar_tribute_run_for_equality_79922",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹790 to ₹990",
+          "state": "Maharashtra"
         },
         {
           "name": "Dwarka International Half Marathon 2027",
@@ -2612,6 +2751,19 @@
           "note": "Registrations opening soon on the official Pinkathon registration site"
         },
         {
+          "name": "The Trance Loops Delhi NCR 2027",
+          "city": "Delhi NCR",
+          "date": "2027-10-01",
+          "link": "https://www.theec.co.in/upcoming-events",
+          "status": "",
+          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the organiser page could not be read",
+          "note": "1 to 3 Oct; 6 to 72 hour loop runs",
+          "distances": [
+            "Ultra"
+          ],
+          "state": "Delhi"
+        },
+        {
           "name": "Sekhon Indian Air Force Marathon",
           "city": "New Delhi",
           "date": "2027-10-03",
@@ -2644,6 +2796,19 @@
           "note": ""
         },
         {
+          "name": "Endless Ascent",
+          "city": "Velha, Pune",
+          "date": "2027-10-23",
+          "link": "https://thejumpinggorilla.com/endless-ascent/",
+          "status": "",
+          "dateNote": "",
+          "note": "23 to 24 Oct; 6, 12 and 24 hour elevation gain race",
+          "distances": [
+            "Ultra"
+          ],
+          "state": "Maharashtra"
+        },
+        {
           "name": "Pune International Marathon",
           "city": "Pune",
           "date": "2027-12-05",
@@ -2660,6 +2825,19 @@
           "status": "",
           "dateNote": "[TO CONFIRM] date from the AIMS race calendar; the official site does not show it yet",
           "note": ""
+        },
+        {
+          "name": "Hyderabad City Slam - Winter Run (2nd Edition)",
+          "city": "Hyderabad",
+          "date": "2027-12-05",
+          "link": "https://thehigh5tribe.com/hyderabad-city-slam/",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "Half"
+          ],
+          "state": "Telangana"
         },
         {
           "name": "Bajaj Pune Marathon 2027",
