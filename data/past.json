@@ -2,6 +2,13 @@
   "_help": "Filled automatically by .github/workflows/archive-past-races.yml when the daily update drops a race whose date has passed.",
   "events": [
     {
+      "name": "X'MAS RUN",
+      "city": "Pune (Oxford Golf Resort)",
+      "region": "Other states",
+      "date": "2026-12-26",
+      "link": "https://host.runbuddies.club/event/xmas-run"
+    },
+    {
       "name": "Walkaroo Peravoor Marathon 2026",
       "city": "Peravoor, Kannur",
       "region": "Kerala",
