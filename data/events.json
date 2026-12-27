@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-27",
-  "updatedAt": "2026-12-27T06:54:29+05:30",
+  "updatedAt": "2026-12-27T07:46:42+05:30",
   "regions": [
     {
       "name": "Tamil Nadu",
@@ -1424,7 +1424,7 @@
           "fee": "₹650 onwards"
         },
         {
-          "name": "Putzmeister Goa Marathon 2027",
+          "name": "Goa Marathon 2027",
           "city": "Panaji, Goa",
           "date": "2027-01-24",
           "link": "https://www.runindia.in/events/DsZ2gUEhFgjpGWOcifSqrg",
@@ -1437,7 +1437,7 @@
             "10K"
           ],
           "regCloses": "2027-01-15",
-          "fee": "₹655 to ₹2,510"
+          "fee": "₹600 to ₹2,350"
         },
         {
           "name": "Telangana Half Marathon 2K27",
