@@ -1,38 +1,10 @@
 {
-  "updated": "2026-12-26",
-  "updatedAt": "2026-12-26T07:34:58+05:30",
+  "updated": "2026-12-27",
+  "updatedAt": "2026-12-27T05:54:38+05:30",
   "regions": [
     {
       "name": "Tamil Nadu",
       "events": [
-        {
-          "name": "Karimangalam Marathon 1st Edition",
-          "city": "Karimangalam, Dharmapuri",
-          "date": "2026-12-27",
-          "link": "https://www.novarace.in/events/karimangalam-marathon-1st-edition",
-          "status": "closed",
-          "dateNote": "",
-          "note": "",
-          "distances": [
-            "Half",
-            "10K"
-          ],
-          "fee": "₹350 to ₹800"
-        },
-        {
-          "name": "Ranipet Marathon 2026",
-          "city": "Ranipet",
-          "date": "2026-12-27",
-          "link": "https://www.jollyboysrunnersclub.in/marathon_register",
-          "status": "closed",
-          "dateNote": "",
-          "note": "",
-          "distances": [
-            "Full",
-            "Half",
-            "10K"
-          ]
-        },
         {
           "name": "Freshworks Chennai Marathon 2027",
           "city": "Chennai",
@@ -53,7 +25,7 @@
           "city": "Elumathur, Erode",
           "date": "2027-01-03",
           "link": "https://www.novarace.in/events/elumathur-hill-run-2026/",
-          "status": "",
+          "status": "closed",
           "dateNote": "",
           "note": "12 km timed hill run",
           "fee": "₹300",
@@ -399,16 +371,6 @@
     {
       "name": "Bengaluru",
       "events": [
-        {
-          "name": "Run Durga Run",
-          "city": "Chitradurga",
-          "date": "2026-12-27",
-          "link": "https://www.eventzalley.com/event-details/run-durga-run-2026",
-          "status": "",
-          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the registration page could not be read",
-          "note": "",
-          "district": "Chitradurga"
-        },
         {
           "name": "BENGALURU RUN FOR EMPOWERMENT by KAR IES",
           "city": "Bengaluru",
@@ -787,33 +749,6 @@
       "name": "Kerala",
       "events": [
         {
-          "status": "closed",
-          "dateNote": "",
-          "note": "The official site says registration is closed",
-          "name": "20th Cochin Carnival Marathon",
-          "city": "Kochi (Fort Kochi)",
-          "date": "2026-12-27",
-          "link": "https://www.cochincarnivalmarathon.com/",
-          "distances": [
-            "Half",
-            "10K"
-          ]
-        },
-        {
-          "name": "Good Morning Kasargod Marathon 2026",
-          "city": "Kasaragod",
-          "date": "2026-12-27",
-          "link": "https://reg.myraceindia.com/form/Kasargod26",
-          "status": "closed",
-          "dateNote": "[TO CONFIRM] date from the RacesIndia race listing; not yet seen on the official page",
-          "note": "",
-          "distances": [
-            "Half",
-            "10K"
-          ],
-          "fee": "₹399 to ₹799"
-        },
-        {
           "name": "The Vagamon ULtrail",
           "city": "Vagamon",
           "date": "2027-01-09",
@@ -1074,82 +1009,6 @@
       "name": "Other states",
       "events": [
         {
-          "name": "Kolkata Half Marathon 2026",
-          "city": "Kolkata (Jadavpur)",
-          "date": "2026-12-27",
-          "link": "https://www.citywoofer.com/e/kolkata-half-marathon-2026",
-          "status": "",
-          "dateNote": "",
-          "note": "Start at Jyoti Sangha Club, Baghajatin",
-          "distances": [
-            "Half",
-            "10K"
-          ],
-          "fee": "₹300 to ₹700"
-        },
-        {
-          "name": "Navi Mumbai Mayor's Marathon 2026",
-          "city": "Navi Mumbai (Palm Beach Road)",
-          "date": "2026-12-27",
-          "link": "https://stridersevents.in/events/info?NaviMumbaiMayor'sMarathon2026",
-          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the registration page did not load",
-          "status": "",
-          "state": "Maharashtra"
-        },
-        {
-          "name": "Saquib Rizvi Memorial Cancer Awareness Marathon",
-          "city": "Mumbai (BKC)",
-          "date": "2026-12-27",
-          "link": "https://konfhub.com/saquib-rizvi-memorial-cancer-awareness-marathon",
-          "status": "",
-          "dateNote": "",
-          "note": ""
-        },
-        {
-          "name": "Raising the Dust, Season 4",
-          "city": "Kolkata (Hindusthan Club)",
-          "date": "2026-12-27",
-          "link": "https://athlenic.com/raisingthedust26",
-          "status": "closed",
-          "dateNote": "",
-          "note": "",
-          "distances": [
-            "10K"
-          ],
-          "fee": "₹700 to ₹1,000 (non-members)",
-          "state": "West Bengal"
-        },
-        {
-          "name": "PCC SHE RUN 2026 – Run for Her",
-          "city": "Navi Mumbai (Kharghar)",
-          "date": "2026-12-27",
-          "link": "https://registrations.indiarunning.com/she_run_2026_38410",
-          "status": "",
-          "dateNote": "",
-          "note": "",
-          "distances": [
-            "Half",
-            "10K"
-          ],
-          "fee": "Free to ₹1,499",
-          "state": "Maharashtra"
-        },
-        {
-          "name": "Mumbai Unity Marathon - Last Marathon of 2026",
-          "city": "Mumbai (Ghatkopar)",
-          "date": "2026-12-27",
-          "link": "https://registrations.indiarunning.com/mumbai_unity_marathon__last_marathon_of_2026_73262",
-          "status": "",
-          "dateNote": "",
-          "note": "",
-          "distances": [
-            "Half",
-            "10K"
-          ],
-          "fee": "₹750 to ₹1,250",
-          "state": "Maharashtra"
-        },
-        {
           "name": "Zero Hour – Run into the New Year",
           "city": "Hyderabad (Gachibowli Stadium)",
           "date": "2026-12-31",
@@ -1265,6 +1124,18 @@
           ],
           "fee": "₹500 to ₹1,500 + GST",
           "state": "Gujarat"
+        },
+        {
+          "name": "Run2Care -2027 Charity run 10K, 5K and 3K",
+          "city": "Dombivli, Thane",
+          "date": "2027-01-03",
+          "link": "https://konfhub.com/run2care-2027-charity-run-10k-5k-and-3k",
+          "status": "",
+          "dateNote": "",
+          "distances": [
+            "10K"
+          ],
+          "state": "Maharashtra"
         },
         {
           "name": "Last One Standing: the Women's Backyard Ultra, Pune",
@@ -2500,6 +2371,19 @@
           "state": "Maharashtra"
         },
         {
+          "name": "Swarajya Backyard Ultra",
+          "city": "Pune",
+          "date": "2027-03-27",
+          "link": "",
+          "status": "",
+          "dateNote": "",
+          "note": "Last-runner-standing race on a 6.7 km hourly loop; official page shows no registration link yet",
+          "distances": [
+            "Ultra"
+          ],
+          "state": "Maharashtra"
+        },
+        {
           "name": "Freshathon Shine India, Hyderabad Edition 2027",
           "city": "Hyderabad (Gachibowli Stadium)",
           "date": "2027-03-28",
@@ -2613,6 +2497,19 @@
           ],
           "fee": "₹790 to ₹990",
           "state": "Maharashtra"
+        },
+        {
+          "name": "Delhi Heroes Half Marathon",
+          "city": "New Delhi (Dwarka)",
+          "date": "2027-04-18",
+          "link": "https://registrations.indiarunning.com/delhi_heroes_half_marathon_80387",
+          "status": "",
+          "dateNote": "[TO CONFIRM] date and venue from the NextLap listing; the registration page could not be read",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "state": "Delhi"
         },
         {
           "name": "Dwarka International Half Marathon 2027",
@@ -2851,6 +2748,19 @@
             "10K"
           ],
           "fee": "₹475 to ₹3,000"
+        },
+        {
+          "name": "The JG Championship",
+          "city": "Velha, Pune",
+          "date": "2027-12-18",
+          "link": "https://thejumpinggorilla.com/championship/",
+          "status": "",
+          "dateNote": "[TO CONFIRM] town from the RacesIndia listing; the official page confirms the dates but not the town",
+          "note": "18 to 19 Dec; 50K and 100K",
+          "distances": [
+            "Ultra"
+          ],
+          "state": "Maharashtra"
         }
       ]
     }
