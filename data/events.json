@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-27",
-  "updatedAt": "2026-12-27T05:54:38+05:30",
+  "updatedAt": "2026-12-27T06:54:29+05:30",
   "regions": [
     {
       "name": "Tamil Nadu",
@@ -557,7 +557,7 @@
           "distances": [
             "10K"
           ],
-          "fee": "₹299 onwards"
+          "fee": "₹299 to ₹999"
         },
         {
           "name": "Francis Run",
@@ -1437,7 +1437,7 @@
             "10K"
           ],
           "regCloses": "2027-01-15",
-          "fee": "₹600 to ₹2,350"
+          "fee": "₹655 to ₹2,510"
         },
         {
           "name": "Telangana Half Marathon 2K27",
@@ -1863,8 +1863,8 @@
           "date": "2027-02-13",
           "link": "https://indiabackyardultra.wordpress.com/",
           "status": "",
-          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the official home page does not show the day",
-          "note": "7th edition",
+          "dateNote": "",
+          "note": "7th edition; registration opening soon",
           "distances": [
             "Ultra"
           ],
@@ -2573,6 +2573,18 @@
           "note": "17 to 20 Jun; 10K to 200 miles",
           "distances": [
             "Ultra",
+            "10K"
+          ],
+          "state": "Maharashtra"
+        },
+        {
+          "name": "Mumbai 10K Challenge",
+          "city": "Thane",
+          "date": "2027-07-04",
+          "link": "https://ikasportsandevents.com/register/",
+          "status": "",
+          "dateNote": "[TO CONFIRM] date and city from the RacesIndia listing; the organiser's page names the event without a date",
+          "distances": [
             "10K"
           ],
           "state": "Maharashtra"
