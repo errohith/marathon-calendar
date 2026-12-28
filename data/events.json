@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-28",
-  "updatedAt": "2026-12-28T06:56:37+05:30",
+  "updatedAt": "2026-12-28T07:49:58+05:30",
   "regions": [
     {
       "name": "Tamil Nadu",
@@ -811,10 +811,11 @@
           "link": "https://www.vagamonultrail.in/register-now",
           "status": "closed",
           "dateNote": "",
-          "note": "",
+          "note": "10K trail walk and 30K trail run",
           "distances": [
             "10K"
-          ]
+          ],
+          "fee": "₹1,000 to ₹2,750"
         },
         {
           "name": "Mathrubhumi India's VKC Kozhikode Marathon 2027",
@@ -1949,7 +1950,7 @@
           "link": "https://indiabackyardultra.wordpress.com/",
           "status": "",
           "dateNote": "",
-          "note": "7th edition; registration opening soon",
+          "note": "7th edition; registrations open",
           "distances": [
             "Ultra"
           ],
@@ -2647,8 +2648,8 @@
           "city": "New Delhi (Dwarka)",
           "date": "2027-04-18",
           "link": "https://registrations.indiarunning.com/delhi_heroes_half_marathon_80387",
-          "status": "",
-          "dateNote": "[TO CONFIRM] date and venue from the NextLap listing; the registration page could not be read",
+          "status": "closed",
+          "dateNote": "[TO CONFIRM] date and venue from the NextLap listing; the registration page only says the event is closed",
           "distances": [
             "Half",
             "10K"
