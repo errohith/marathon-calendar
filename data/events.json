@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27",
-  "updatedAt": "2026-12-27T07:46:42+05:30",
+  "updated": "2026-12-28",
+  "updatedAt": "2026-12-28T06:56:37+05:30",
   "regions": [
     {
       "name": "Tamil Nadu",
@@ -218,13 +218,27 @@
           "district": "Tiruvallur"
         },
         {
+          "name": "Neerottam 2027",
+          "city": "Tambaram, Chennai",
+          "district": "Chengalpattu",
+          "date": "2027-02-07",
+          "link": "https://www.novarace.in/events/neerottam-tambaram-thunderbolts-2027/",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹299 to ₹599",
+          "note": "Run for water, at Bharath University, Selaiyur",
+          "status": "",
+          "dateNote": ""
+        },
+        {
           "name": "Erode Stadium Run 2027",
           "city": "Erode",
           "date": "2027-02-13",
-          "link": "",
+          "link": "https://www.novarace.in/events/erode-stadium-run/",
           "status": "",
           "dateNote": "",
-          "note": "12-hour and 6-hour overnight runs at VOC Stadium, 13 to 14 Feb; online registration opens soon on soulsoferode.com/esr",
+          "note": "12-hour and 6-hour overnight solo runs and relays at VOC Stadium, 13 to 14 Feb",
           "distances": [
             "Ultra"
           ],
@@ -270,6 +284,34 @@
           ],
           "fee": "₹750 to ₹900",
           "district": "Coimbatore"
+        },
+        {
+          "name": "Nambi Odu 5.0",
+          "city": "Elampillai, Salem",
+          "district": "Salem",
+          "date": "2027-02-21",
+          "link": "https://www.novarace.in/events/elampillai-rotary-nambi-odu-2027/",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹400 to ₹750",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
+          "name": "Indian Ocean Challenge - India Chennai Marathon",
+          "city": "Chennai (Marina Beach)",
+          "district": "Chennai",
+          "date": "2027-02-24",
+          "link": "https://raceroster.com/events/2027/140757/india-chennai-marathon-2242027",
+          "status": "closed",
+          "distances": [
+            "Full"
+          ],
+          "note": "Small multi-lap marathon in a nine-race series; the page lists the exact venue as to be decided",
+          "dateNote": ""
         },
         {
           "name": "Azuraps TN Marathon 2027 - 6th Edition - Run for a Healthier Tomorrow",
@@ -356,6 +398,20 @@
           "distances": [
             "Ultra"
           ]
+        },
+        {
+          "name": "Moonlight Track Run 2027",
+          "city": "Salem (Government College of Engineering, Karuppur)",
+          "district": "Salem",
+          "date": "2027-06-19",
+          "link": "https://www.novarace.in/events/moonlight-track-run-2027/",
+          "distances": [
+            "Ultra"
+          ],
+          "fee": "₹3,000 to ₹3,300 (solo)",
+          "note": "Overnight track run; 6, 9 and 12 hour solo and relay categories",
+          "status": "",
+          "dateNote": ""
         },
         {
           "name": "Pinkathon Chennai 2027",
@@ -952,6 +1008,22 @@
             "Half",
             "10K"
           ]
+        },
+        {
+          "name": "Grafathon 2ND Edition 2027",
+          "city": "Attappadi, Palakkad",
+          "district": "Palakkad",
+          "date": "2027-02-21",
+          "link": "https://www.novarace.in/events/graf-agali-marathon/",
+          "distances": [
+            "Full",
+            "Half",
+            "10K"
+          ],
+          "fee": "₹599 to ₹1,300",
+          "status": "",
+          "dateNote": "",
+          "note": ""
         },
         {
           "name": "Athirappilly Run Marathon 4.0",
@@ -1692,6 +1764,19 @@
           "state": "Rajasthan"
         },
         {
+          "name": "Dombivli Stadium Run",
+          "city": "Dombivli, Thane",
+          "state": "Maharashtra",
+          "date": "2027-01-31",
+          "link": "",
+          "distances": [
+            "Ultra"
+          ],
+          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the organiser page does not show the day",
+          "note": "6 and 12 hour stadium runs",
+          "status": ""
+        },
+        {
           "name": "Hare Krishna Run 2027 - 2nd Edition",
           "city": "Hyderabad (Sanjeevaiah Park)",
           "date": "2027-02-07",
@@ -2157,6 +2242,20 @@
           "state": "Haryana"
         },
         {
+          "name": "NITRROTHON PUNE 2027",
+          "city": "Pune (Kalyani Nagar)",
+          "state": "Maharashtra",
+          "date": "2027-02-21",
+          "link": "https://registrations.indiarunning.com/nitrrothon_pune_2027_43442",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹599 to ₹999",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
           "name": "Pangong Frozen Lake Marathon 2027",
           "city": "Pangong Lake, Ladakh",
           "date": "2027-02-22",
@@ -2221,6 +2320,22 @@
           "regCloses": "2027-02-24",
           "fee": "₹599 to ₹979 + GST",
           "state": "Chandigarh"
+        },
+        {
+          "name": "Snow Marathon Ladakh",
+          "city": "Kargil-Drass, Ladakh",
+          "state": "Ladakh",
+          "date": "2027-03-01",
+          "link": "https://www.snowmarathon.com/register/",
+          "distances": [
+            "Full",
+            "Half",
+            "10K",
+            "Ultra"
+          ],
+          "dateNote": "[TO CONFIRM] official page gives 1 to 7 March 2027 without the exact race day",
+          "status": "",
+          "note": ""
         },
         {
           "name": "Bhatti Mines Ultra 2027",
@@ -2297,6 +2412,21 @@
           "state": "Delhi"
         },
         {
+          "name": "Ahmedabad Half Marathon 2027",
+          "city": "Ahmedabad (Sabarmati Riverfront)",
+          "state": "Gujarat",
+          "date": "2027-03-07",
+          "link": "https://registrations.indiarunning.com/ahmedabad_half_marathon_28979",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹699 to ₹1,899",
+          "status": "",
+          "dateNote": "",
+          "note": ""
+        },
+        {
           "name": "Chase Delhi Half marathon 2027",
           "city": "Delhi (Dwarka)",
           "date": "2027-03-14",
@@ -2324,6 +2454,20 @@
           "fee": "₹314 to ₹594 (discounted)",
           "regCloses": "2027-03-09",
           "state": "Maharashtra"
+        },
+        {
+          "name": "Western Ghats Ultra Marathon",
+          "city": "Panshet, Pune",
+          "state": "Maharashtra",
+          "date": "2027-03-20",
+          "link": "https://registration.eventforce.ai/event/13/western-ghats-ultra-marathon",
+          "distances": [
+            "10K",
+            "Ultra"
+          ],
+          "note": "2nd edition; 10, 25, 50 and 56 km",
+          "status": "",
+          "dateNote": ""
         },
         {
           "name": "Zydus Pinkathon presented by Mutual Funds Sahi Hai - Indore",
@@ -2588,6 +2732,22 @@
             "10K"
           ],
           "state": "Maharashtra"
+        },
+        {
+          "name": "Ladakh Umling La Challenge 2027",
+          "city": "Umling La, Ladakh",
+          "state": "Ladakh",
+          "date": "2027-07-10",
+          "link": "https://ladakhumlinglachallenge.sarmang.com/read-before-you-register.php",
+          "distances": [
+            "Full",
+            "Half",
+            "10K",
+            "Ultra"
+          ],
+          "note": "4th edition; 10K to 70K",
+          "status": "",
+          "dateNote": ""
         },
         {
           "name": "Kargil Vijay Diwas International Half Marathon (6th Edition)",
