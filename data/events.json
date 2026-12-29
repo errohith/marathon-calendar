@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28",
-  "updatedAt": "2026-12-28T07:49:58+05:30",
+  "updated": "2026-12-29",
+  "updatedAt": "2026-12-29T07:43:25+05:30",
   "regions": [
     {
       "name": "Tamil Nadu",
@@ -54,7 +54,7 @@
           "distances": [
             "10K"
           ],
-          "fee": "₹500"
+          "fee": "₹250 to ₹450"
         },
         {
           "name": "Kanyakumari Coastal Run",
@@ -478,6 +478,32 @@
           "fee": "₹799 to ₹999"
         },
         {
+          "name": "PACE X LIBAS, RUN and RAVE",
+          "city": "Bengaluru (4th T Block East)",
+          "date": "2027-01-10",
+          "link": "https://registrations.indiarunning.com/pacexlibasrunandrave-27729",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹399"
+        },
+        {
+          "name": "BeAthlit Lake Run - January 2027 Edition",
+          "city": "Bengaluru",
+          "date": "2027-01-10",
+          "link": "https://registrations.indiarunning.com/beathlitlakerunjanuary2027edition-29214",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹200 to ₹699"
+        },
+        {
           "name": "Empire Heritage Walk | Run 2027",
           "city": "Bengaluru",
           "date": "2027-01-17",
@@ -616,13 +642,17 @@
           "fee": "₹299 to ₹999"
         },
         {
-          "name": "Francis Run",
-          "city": "Bengaluru (Koramangala)",
+          "name": "Francis Run 2nd Edition",
+          "city": "Bengaluru (St. Francis College, Koramangala)",
           "date": "2027-01-31",
-          "link": "https://events.stfranciscollege.edu.in/francisrun2edn/",
+          "link": "https://registrations.indiarunning.com/francis_run_2nd_edition_11797",
           "status": "",
-          "dateNote": "[TO CONFIRM] name and date from the RacesIndia listing; the official page could not be read",
-          "note": ""
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹650 to ₹880"
         },
         {
           "name": "Tuffman Bengaluru Half Marathon (3rd Edition)",
@@ -661,6 +691,19 @@
             "10K"
           ],
           "fee": "₹600 to ₹999"
+        },
+        {
+          "name": "The Glampies Lake Run - February 2027 Edition",
+          "city": "Bengaluru",
+          "date": "2027-02-14",
+          "link": "https://registrations.indiarunning.com/theglampieslakerunfebruary2027edition-49763",
+          "status": "",
+          "dateNote": "",
+          "note": "Run at several lakes",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹200 to ₹699"
         },
         {
           "name": "Namma Hejje Bengaluru Half Marathon 2027 - 1st Edition",
@@ -1259,7 +1302,7 @@
             "Half",
             "10K"
           ],
-          "fee": "₹499 to ₹699"
+          "fee": "₹599 to ₹799"
         },
         {
           "name": "BGRE Powai Run 2027",
@@ -1390,6 +1433,20 @@
           ],
           "fee": "₹399 to ₹499",
           "state": "Madhya Pradesh"
+        },
+        {
+          "name": "Delhi Dwarka 1.0 Run",
+          "city": "New Delhi (Sector 23)",
+          "date": "2027-01-10",
+          "link": "https://registrations.indiarunning.com/delhi_dwarka_10_run_35076",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "state": "Delhi",
+          "fee": "₹399 to ₹699"
         },
         {
           "name": "BRC Tata Structura Half Marathon 2027",
@@ -1640,7 +1697,7 @@
             "Half",
             "10K"
           ],
-          "fee": "₹800 to ₹1,600"
+          "fee": "₹560 to ₹960 (discounted)"
         },
         {
           "name": "HINDUSTAN MARATHON 12th Edition",
@@ -2188,16 +2245,18 @@
           "note": "5th edition"
         },
         {
-          "name": "KivoIndia Half Marathon 2027",
-          "city": "New Delhi (Dwarka)",
+          "name": "KivoIndia Half Marathon - Run for Cancer Free India",
+          "city": "New Delhi (Sector 10, Dwarka)",
           "date": "2027-02-21",
-          "link": "https://www.kivoindiaevents.com/registration.php",
+          "link": "https://registrations.indiarunning.com/kivoindia_half_marathon__run_for_crime_free_india_43203",
           "distances": [
-            "Half"
+            "Half",
+            "10K"
           ],
           "status": "",
           "dateNote": "",
-          "state": "Delhi"
+          "state": "Delhi",
+          "fee": "₹999 to ₹1,599"
         },
         {
           "name": "SBI Green Marathon S7 | Mumbai",
@@ -2255,6 +2314,21 @@
           "status": "",
           "dateNote": "",
           "note": ""
+        },
+        {
+          "name": "DELHI NEON HALF MARATHON",
+          "city": "New Delhi (JLN Stadium)",
+          "date": "2027-02-21",
+          "link": "https://registrations.indiarunning.com/delhi_neon_half_marathon_76990",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "state": "Delhi",
+          "fee": "₹699 to ₹1,599"
         },
         {
           "name": "Pangong Frozen Lake Marathon 2027",
@@ -2376,7 +2450,7 @@
           "distances": [
             "10K"
           ],
-          "fee": "₹800",
+          "fee": "₹800 to ₹1,000",
           "regCloses": "2027-02-26"
         },
         {
@@ -2410,7 +2484,12 @@
           "status": "",
           "dateNote": "",
           "note": "",
-          "state": "Delhi"
+          "state": "Delhi",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹499 to ₹2,999",
+          "regCloses": "2027-01-26"
         },
         {
           "name": "Ahmedabad Half Marathon 2027",
@@ -2457,6 +2536,19 @@
           "state": "Maharashtra"
         },
         {
+          "name": "PANIKOT By CapitalTrails",
+          "city": "Damdama, Sohna",
+          "date": "2027-03-14",
+          "link": "https://www.capitaltrails.in/races-by-capitaltrails/panikot",
+          "status": "",
+          "dateNote": "",
+          "note": "50 km, 23 km and 11 km trail; registration opening soon",
+          "distances": [
+            "Ultra"
+          ],
+          "state": "Haryana"
+        },
+        {
           "name": "Western Ghats Ultra Marathon",
           "city": "Panshet, Pune",
           "state": "Maharashtra",
@@ -2481,7 +2573,7 @@
           "distances": [
             "10K"
           ],
-          "fee": "₹800",
+          "fee": "₹800 to ₹1,000",
           "regCloses": "2027-03-05"
         },
         {
@@ -2527,6 +2619,20 @@
             "Ultra"
           ],
           "state": "Maharashtra"
+        },
+        {
+          "name": "Pink 10K Challenge - Ahmedabad",
+          "city": "Ahmedabad (Sabarmati Riverfront)",
+          "date": "2027-03-27",
+          "link": "https://www.assisthelp.org/event-details/pink-10k-challenge-ahmedabad-4",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "state": "Gujarat",
+          "fee": "₹299 to ₹699"
         },
         {
           "name": "Freshathon Shine India, Hyderabad Edition 2027",
@@ -2617,7 +2723,7 @@
           "distances": [
             "10K"
           ],
-          "fee": "₹800",
+          "fee": "₹800 to ₹1,000",
           "regCloses": "2027-03-26"
         },
         {
@@ -2755,7 +2861,7 @@
           "city": "New Delhi (Dwarka)",
           "date": "2027-07-25",
           "link": "https://registrations.indiarunning.com/kargil_vijay_diwas_international_half_marathon_6th_edition_81624",
-          "dateNote": "",
+          "dateNote": "[TO CONFIRM] official page header says 25 Jul 2027 but its description says 26 Jul",
           "status": "",
           "state": "Delhi",
           "distances": [
@@ -2877,6 +2983,20 @@
             "Ultra"
           ],
           "state": "Maharashtra"
+        },
+        {
+          "name": "SOHNA By CapitalTrails",
+          "city": "Gangani, Sohna",
+          "date": "2027-11-28",
+          "link": "https://www.capitaltrails.in/races-by-capitaltrails/sohna",
+          "status": "",
+          "dateNote": "",
+          "note": "80 km, 50 km, 25 km and 10 km trail; registration opening soon",
+          "distances": [
+            "Ultra",
+            "10K"
+          ],
+          "state": "Haryana"
         },
         {
           "name": "Pune International Marathon",
