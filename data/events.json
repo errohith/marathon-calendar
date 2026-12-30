@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29",
-  "updatedAt": "2026-12-29T07:43:25+05:30",
+  "updated": "2026-12-30",
+  "updatedAt": "2026-12-30T07:54:16+05:30",
   "regions": [
     {
       "name": "Tamil Nadu",
@@ -119,7 +119,8 @@
           "distances": [
             "10K"
           ],
-          "fee": "₹700 to ₹900"
+          "fee": "₹700 to ₹900",
+          "regCloses": "2027-01-17"
         },
         {
           "name": "Karam Yokathon",
@@ -504,6 +505,21 @@
           "fee": "₹200 to ₹699"
         },
         {
+          "name": "Hindalga 10K Run 2nd Edition",
+          "city": "Hindalga, Belagavi",
+          "date": "2027-01-10",
+          "link": "https://alpharacingsolution.com/e/hindalga-10k-run-2027",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹450 onwards",
+          "regCloses": "2027-01-03",
+          "district": "Belagavi"
+        },
+        {
           "name": "Empire Heritage Walk | Run 2027",
           "city": "Bengaluru",
           "date": "2027-01-17",
@@ -677,7 +693,7 @@
           "distances": [
             "10K"
           ],
-          "fee": "₹809 to ₹1,259 + GST"
+          "fee": "₹899 to ₹1,399 (10% early bird offer)"
         },
         {
           "status": "",
@@ -827,8 +843,8 @@
           "date": "2027-07-25",
           "link": "https://bangaloreultra.com/",
           "status": "",
-          "dateNote": "[TO CONFIRM] date from the NextLap listing; the official site still shows the 2026 edition",
-          "note": "5K to 50K",
+          "dateNote": "[TO CONFIRM] official site gives 25 Jul 2027 only as the age cut-off date, not as race day; NextLap lists 25 Jul",
+          "note": "5K to 50K; official site says registration opens 1 Jan",
           "distances": [
             "Ultra"
           ]
@@ -889,7 +905,7 @@
         },
         {
           "status": "",
-          "dateNote": "[TO CONFIRM] official page shows only 10-01-2027; RacesIndia lists 10 Jan 2027",
+          "dateNote": "",
           "note": "",
           "name": "Vibrant Vypin Marathon 2027 – Toofan: Run Against Drugs",
           "city": "Vypin, Kochi",
@@ -1368,7 +1384,7 @@
           "link": "https://rusticrun.pfsindia.in/",
           "status": "",
           "dateNote": "",
-          "note": "50% early bird offer until 28 Dec 2026",
+          "note": "40% off until 4 Jan 2027",
           "distances": [
             "Half",
             "10K"
@@ -1449,17 +1465,46 @@
           "fee": "₹399 to ₹699"
         },
         {
+          "name": "KISNA DIAMOND MARATHON 2027 - RUN FOR SWACHH BHARAT",
+          "city": "Ahmedabad (PRL Colony)",
+          "date": "2027-01-10",
+          "link": "https://registrations.indiarunning.com/kisnadiamondmarathon2027runforswachhbharatahemdabad-20612",
+          "status": "",
+          "dateNote": "",
+          "note": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹399 to ₹499",
+          "state": "Gujarat"
+        },
+        {
+          "name": "GOA NEO RUN 2027",
+          "city": "Panaji, Goa",
+          "date": "2027-01-16",
+          "link": "https://alpharacingsolution.com/e/goa-neo-run-2027",
+          "status": "",
+          "dateNote": "",
+          "note": "Evening race from 6 PM at Miramar; 21K, 11K, 5K and 1K",
+          "distances": [
+            "Half"
+          ],
+          "fee": "₹199 onwards",
+          "regCloses": "2027-01-09",
+          "state": "Goa"
+        },
+        {
           "name": "BRC Tata Structura Half Marathon 2027",
           "city": "Kolkata (Rabindra Sarobar)",
           "date": "2027-01-17",
           "link": "https://athlenic.com/brcmarathon2027",
-          "status": "",
+          "status": "closed",
           "distances": [
             "Half",
             "10K"
           ],
           "fee": "₹1,200 to ₹1,500",
-          "regCloses": "2027-01-12"
+          "regCloses": "2026-12-29"
         },
         {
           "name": "INDIA REPUBLIC HALF MARATHON",
@@ -1567,7 +1612,7 @@
             "10K"
           ],
           "regCloses": "2027-01-15",
-          "fee": "₹600 to ₹2,350"
+          "fee": "₹655 to ₹2,510"
         },
         {
           "name": "Telangana Half Marathon 2K27",
@@ -1635,7 +1680,7 @@
           "date": "2027-01-24",
           "link": "https://racesregistrations.com/event/557",
           "status": "",
-          "dateNote": "[TO CONFIRM] official series site says 24 Jan 2027; the District page read earlier showed 14 Feb",
+          "dateNote": "",
           "note": "",
           "distances": [
             "Half",
@@ -1822,17 +1867,19 @@
           "state": "Rajasthan"
         },
         {
-          "name": "Dombivli Stadium Run",
+          "name": "Dombivali Stadium Run 2nd edition",
           "city": "Dombivli, Thane",
           "state": "Maharashtra",
           "date": "2027-01-31",
-          "link": "",
+          "link": "https://alpharacingsolution.com/e/Dombivli-Stadium-Run-2026",
           "distances": [
             "Ultra"
           ],
-          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the organiser page does not show the day",
+          "dateNote": "",
           "note": "6 and 12 hour stadium runs",
-          "status": ""
+          "status": "",
+          "fee": "₹800 onwards",
+          "regCloses": "2027-01-24"
         },
         {
           "name": "Hare Krishna Run 2027 - 2nd Edition",
@@ -2242,7 +2289,11 @@
           "link": "https://kdamdavadmarathon.com",
           "status": "",
           "dateNote": "",
-          "note": "5th edition"
+          "note": "5th edition",
+          "distances": [
+            "Half",
+            "10K"
+          ]
         },
         {
           "name": "KivoIndia Half Marathon - Run for Cancer Free India",
@@ -2382,19 +2433,19 @@
           "fee": "₹800 onwards"
         },
         {
-          "name": "Chandigarh 10K 2027",
-          "city": "Chandigarh (Sector 1)",
+          "name": "RCPMT Mathias Panaji Run 2027",
+          "city": "Panaji, Goa",
           "date": "2027-02-28",
-          "link": "https://chandigarh10k.com/",
+          "link": "https://alpharacingsolution.com/e/panaji-run-2027",
           "status": "",
           "dateNote": "",
-          "note": "Early bird fees until 31 Dec 2026",
+          "note": "",
           "distances": [
             "10K"
           ],
-          "regCloses": "2027-02-24",
-          "fee": "₹599 to ₹979 + GST",
-          "state": "Chandigarh"
+          "fee": "₹900 onwards",
+          "regCloses": "2027-02-20",
+          "state": "Goa"
         },
         {
           "name": "Snow Marathon Ladakh",
@@ -2505,6 +2556,17 @@
           "status": "",
           "dateNote": "",
           "note": ""
+        },
+        {
+          "name": "Run2Feed Marathon Season 3",
+          "city": "Pune (Savitribai Phule Pune University)",
+          "date": "2027-03-07",
+          "link": "https://www.district.in/events/d9c415ff-a5b7-401d-8cf2-adc24e109d4a-buy-tickets",
+          "status": "",
+          "dateNote": "",
+          "note": "The official page does not list the distances",
+          "fee": "₹375 onwards",
+          "state": "Maharashtra"
         },
         {
           "name": "Chase Delhi Half marathon 2027",
@@ -2633,6 +2695,21 @@
           ],
           "state": "Gujarat",
           "fee": "₹299 to ₹699"
+        },
+        {
+          "name": "Chandigarh 10K 2027",
+          "city": "Chandigarh (Sector 1)",
+          "date": "2027-03-28",
+          "link": "https://chandigarh10k.com/",
+          "status": "",
+          "dateNote": "",
+          "note": "Moved from 28 Feb by the organiser; early bird fees until 31 Jan 2027",
+          "distances": [
+            "10K"
+          ],
+          "regCloses": "2027-03-24",
+          "fee": "₹599 to ₹979 + GST",
+          "state": "Chandigarh"
         },
         {
           "name": "Freshathon Shine India, Hyderabad Edition 2027",
