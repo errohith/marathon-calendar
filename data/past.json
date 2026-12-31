@@ -2,6 +2,13 @@
   "_help": "Filled automatically by .github/workflows/archive-past-races.yml when the daily update drops a race whose date has passed.",
   "events": [
     {
+      "name": "Zero Hour – Run into the New Year",
+      "city": "Hyderabad (Gachibowli Stadium)",
+      "region": "Other states",
+      "date": "2026-12-31",
+      "link": "https://www.district.in/events/zero-hour-run-into-the-new-year-dec31-2026-buy-tickets"
+    },
+    {
       "name": "Karimangalam Marathon 1st Edition",
       "city": "Karimangalam, Dharmapuri",
       "region": "Tamil Nadu",
