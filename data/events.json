@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30",
-  "updatedAt": "2026-12-30T07:54:16+05:30",
+  "updated": "2026-12-31",
+  "updatedAt": "2026-12-31T06:54:38+05:30",
   "regions": [
     {
       "name": "Tamil Nadu",
@@ -331,15 +331,16 @@
           "name": "SBI Green Marathon S7 | Chennai",
           "city": "Chennai",
           "date": "2027-02-28",
-          "link": "https://www.district.in/events/sbi-green-marathon-s7--chennai-buy-tickets",
+          "link": "https://activbharat.com/events/sbi-green-marathon-s7-chennai-21815",
           "status": "",
           "dateNote": "",
           "note": "",
-          "fee": "₹1,062 onwards",
+          "fee": "₹1,062 to ₹1,770",
           "distances": [
             "Half",
             "10K"
-          ]
+          ],
+          "regCloses": "2027-02-24"
         },
         {
           "name": "Kodai Marathon 2027",
@@ -619,9 +620,9 @@
         },
         {
           "name": "SBI Green Marathon S7 | Bengaluru",
-          "city": "Bengaluru",
+          "city": "Bengaluru (NICE Road Toll Plaza)",
           "date": "2027-01-31",
-          "link": "https://racesregistrations.com/event/554",
+          "link": "https://activbharat.com/events/sbi-green-marathon-s7-bengaluru-21811",
           "status": "",
           "dateNote": "",
           "note": "",
@@ -629,7 +630,8 @@
             "Half",
             "10K"
           ],
-          "fee": "₹1,062 onwards"
+          "fee": "₹1,062 to ₹1,770",
+          "regCloses": "2027-01-27"
         },
         {
           "name": "Skinathon 2027",
@@ -894,14 +896,16 @@
           "name": "SBI Green Marathon S7 | Trivandrum",
           "city": "Thiruvananthapuram",
           "date": "2027-01-10",
-          "link": "https://racesregistrations.com/event/553",
+          "link": "https://activbharat.com/events/sbi-green-marathon-s7-thiruvananthapuram-21810",
           "status": "",
           "dateNote": "",
           "note": "",
           "distances": [
             "Half",
             "10K"
-          ]
+          ],
+          "regCloses": "2027-01-06",
+          "fee": "₹826 to ₹1,416"
         },
         {
           "status": "",
@@ -1048,7 +1052,7 @@
           "link": "https://goatadvindia.com/register.html",
           "status": "",
           "dateNote": "",
-          "note": "25K to 50K; online registration opens soon",
+          "note": "Up to 50K; the official page says online registration opens soon",
           "distances": [
             "Ultra"
           ],
@@ -1062,7 +1066,7 @@
           "status": "",
           "dateNote": "",
           "note": "",
-          "fee": "₹630 onwards",
+          "fee": "₹700 onwards",
           "distances": [
             "Full",
             "Half",
@@ -1141,19 +1145,6 @@
       "name": "Other states",
       "events": [
         {
-          "name": "Zero Hour – Run into the New Year",
-          "city": "Hyderabad (Gachibowli Stadium)",
-          "date": "2026-12-31",
-          "link": "https://www.district.in/events/zero-hour-run-into-the-new-year-dec31-2026-buy-tickets",
-          "status": "",
-          "dateNote": "",
-          "note": "Midnight run, 11 PM start; 3K, 5K and 10K",
-          "distances": [
-            "10K"
-          ],
-          "fee": "₹599 onwards"
-        },
-        {
           "name": "Aamchi Mumbai Marathon - 03-01-2027",
           "city": "Mumbai (Ghatkopar)",
           "date": "2027-01-03",
@@ -1227,7 +1218,8 @@
             "10K"
           ],
           "fee": "Free",
-          "state": "Maharashtra"
+          "state": "Maharashtra",
+          "regCloses": "2026-12-31"
         },
         {
           "name": "Vrukshathon 10K Run 2027",
@@ -1664,7 +1656,7 @@
           "name": "SBI Green Marathon S7 | Pune",
           "city": "Pune",
           "date": "2027-01-24",
-          "link": "https://racesregistrations.com/event/555",
+          "link": "https://activbharat.com/events/sbi-green-marathon-s7-pune-21812",
           "status": "",
           "dateNote": "",
           "note": "",
@@ -1672,13 +1664,14 @@
             "Half",
             "10K"
           ],
-          "fee": "₹1,062 onwards"
+          "fee": "₹1,062 to ₹1,770",
+          "regCloses": "2027-01-22"
         },
         {
           "name": "SBI Green Marathon S7 | Delhi",
           "city": "Delhi",
           "date": "2027-01-24",
-          "link": "https://racesregistrations.com/event/557",
+          "link": "https://activbharat.com/events/sbi-green-marathon-s7-delhi-21814",
           "status": "",
           "dateNote": "",
           "note": "",
@@ -1686,7 +1679,8 @@
             "Half",
             "10K"
           ],
-          "fee": "₹1,062 onwards"
+          "fee": "₹1,062 to ₹1,770",
+          "regCloses": "2027-01-22"
         },
         {
           "name": "Daily World Marathon 2027 (6th Edition)",
@@ -1730,6 +1724,33 @@
             "10K"
           ],
           "fee": "₹790 to ₹1,190",
+          "state": "Maharashtra"
+        },
+        {
+          "name": "Navi Mumbai Run 2027",
+          "city": "Navi Mumbai (CBD Belapur)",
+          "date": "2027-01-24",
+          "link": "https://registrations.indiarunning.com/navimumbairun2027-29512",
+          "status": "",
+          "dateNote": "",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹1,000 to ₹2,000",
+          "state": "Maharashtra"
+        },
+        {
+          "name": "Mid-day Neon Run",
+          "city": "Thane (Upvan Lake)",
+          "date": "2027-01-30",
+          "link": "https://registrations.indiarunning.com/midday_neon_run_35057",
+          "status": "",
+          "dateNote": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹809 to ₹1,099",
           "state": "Maharashtra"
         },
         {
@@ -1964,15 +1985,16 @@
           "name": "SBI Green Marathon S7 | Ahmedabad",
           "city": "Ahmedabad",
           "date": "2027-02-07",
-          "link": "https://racesregistrations.com/event/556",
+          "link": "https://activbharat.com/events/sbi-green-marathon-s7-ahmedabad-21813",
           "status": "",
           "dateNote": "",
           "distances": [
             "Half",
             "10K"
           ],
-          "fee": "₹1,062 onwards",
-          "state": "Gujarat"
+          "fee": "₹1,062 to ₹1,770",
+          "state": "Gujarat",
+          "regCloses": "2027-02-03"
         },
         {
           "name": "Thane Half Marathon",
@@ -2313,7 +2335,7 @@
           "name": "SBI Green Marathon S7 | Mumbai",
           "city": "Mumbai",
           "date": "2027-02-21",
-          "link": "https://racesregistrations.com/event/559",
+          "link": "https://activbharat.com/events/sbi-green-marathon-s7-mumbai-21816",
           "status": "",
           "dateNote": "",
           "note": "",
@@ -2321,7 +2343,8 @@
             "Half",
             "10K"
           ],
-          "fee": "₹1,062 onwards"
+          "fee": "₹1,062 to ₹1,770",
+          "regCloses": "2027-02-17"
         },
         {
           "name": "TATA ULTRA MARATHON",
@@ -2517,15 +2540,16 @@
           "name": "SBI Green Marathon S7 | Jaipur",
           "city": "Jaipur",
           "date": "2027-03-07",
-          "link": "https://racesregistrations.com/event/552",
+          "link": "https://activbharat.com/events/sbi-green-marathon-s7-jaipur-21809",
           "status": "",
           "dateNote": "",
           "distances": [
             "Half",
             "10K"
           ],
-          "fee": "₹826 onwards",
-          "state": "Rajasthan"
+          "fee": "₹826 to ₹1,416",
+          "state": "Rajasthan",
+          "regCloses": "2027-03-03"
         },
         {
           "name": "The President's Bodyguard(PBG) Soldierathon Delhi Second Edition",
