@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31",
-  "updatedAt": "2026-12-31T07:54:26+05:30",
+  "updated": "2027-01-01",
+  "updatedAt": "2027-01-01T06:55:55+05:30",
   "regions": [
     {
       "name": "Tamil Nadu",
@@ -258,7 +258,7 @@
             "Half",
             "10K"
           ],
-          "regCloses": "2026-12-31"
+          "regCloses": "2027-01-10"
         },
         {
           "name": "Patriotic Run 2027 - 4th Edition",
@@ -564,9 +564,9 @@
           "city": "Bengaluru",
           "date": "2027-01-24",
           "link": "https://www.eventzalley.com/event-details/mahethon-2027-bengaluru-for-non-mahe",
-          "status": "",
+          "status": "closed",
           "dateNote": "",
-          "note": "Registration closes 31 Dec 2026"
+          "note": "Registration closed on 31 Dec 2026"
         },
         {
           "name": "Zydus Pinkathon Presented By Mutual Funds Sahi Hai – Bengaluru",
@@ -843,10 +843,10 @@
           "name": "Bangalore Ultra",
           "city": "Bengaluru (outskirts)",
           "date": "2027-07-25",
-          "link": "https://bangaloreultra.com/",
+          "link": "https://mysamay.in/e/bangalore-ultra-27",
           "status": "",
           "dateNote": "[TO CONFIRM] official site gives 25 Jul 2027 only as the age cut-off date, not as race day; NextLap lists 25 Jul",
-          "note": "5K to 50K; official site says registration opens 1 Jan",
+          "note": "5K to 50K; registration open",
           "distances": [
             "Ultra"
           ]
@@ -1161,7 +1161,7 @@
           "city": "Pune",
           "date": "2027-01-03",
           "link": "https://alpharacingsolution.com/e/Ekal-Run-Pune-Marathon-Edition4",
-          "status": "",
+          "status": "closed",
           "dateNote": "",
           "distances": [
             "Full",
@@ -1218,8 +1218,7 @@
             "10K"
           ],
           "fee": "Free",
-          "state": "Maharashtra",
-          "regCloses": "2026-12-31"
+          "state": "Maharashtra"
         },
         {
           "name": "Vrukshathon 10K Run 2027",
@@ -1239,7 +1238,7 @@
           "city": "Sanand, Ahmedabad",
           "date": "2027-01-03",
           "link": "https://sanandrunfest.in/",
-          "status": "",
+          "status": "closed",
           "dateNote": "",
           "note": "",
           "distances": [
@@ -1885,7 +1884,12 @@
           "status": "",
           "dateNote": "",
           "note": "",
-          "state": "Rajasthan"
+          "state": "Rajasthan",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹299 onwards"
         },
         {
           "name": "Dombivali Stadium Run 2nd edition",
@@ -1901,6 +1905,18 @@
           "status": "",
           "fee": "₹800 onwards",
           "regCloses": "2027-01-24"
+        },
+        {
+          "name": "India Green Run",
+          "city": "Jaipur",
+          "date": "2027-01-31",
+          "link": "https://www.indiagreenrun.com/Home/Register",
+          "status": "",
+          "dateNote": "",
+          "distances": [
+            "10K"
+          ],
+          "state": "Rajasthan"
         },
         {
           "name": "Hare Krishna Run 2027 - 2nd Edition",
@@ -2066,7 +2082,7 @@
           "distances": [
             "10K"
           ],
-          "regCloses": "2026-12-31",
+          "regCloses": "2027-01-15",
           "fee": "₹299 to ₹599",
           "state": "Maharashtra"
         },
@@ -2192,7 +2208,9 @@
           "distances": [
             "Half",
             "10K"
-          ]
+          ],
+          "fee": "₹805 to ₹1,550 (until 31 Jan)",
+          "regCloses": "2027-02-07"
         },
         {
           "name": "Noida Grand Marathon (NGM) 11th Edition 2027",
@@ -2470,6 +2488,19 @@
           "fee": "₹900 onwards",
           "regCloses": "2027-02-20",
           "state": "Goa"
+        },
+        {
+          "name": "Run For Nation 2027",
+          "city": "Gandhinagar",
+          "date": "2027-02-28",
+          "link": "https://www.district.in/events/run-for-nation-2027-feb27-2027-buy-tickets",
+          "status": "",
+          "dateNote": "",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹599 to ₹999",
+          "state": "Gujarat"
         },
         {
           "name": "Snow Marathon Ladakh",
@@ -2978,9 +3009,9 @@
           "city": "Leh, Ladakh",
           "date": "2027-08-23",
           "link": "https://laultra.in/",
-          "status": "",
+          "status": "closed",
           "dateNote": "",
-          "note": "23 to 28 Aug; 111 km to 555 km, entry by application until 31 Dec 2026",
+          "note": "23 to 28 Aug; 111 km to 555 km; applications closed on 31 Dec 2026",
           "distances": [
             "Ultra"
           ],
