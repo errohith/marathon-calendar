@@ -1,0 +1,11 @@
+{
+  "name": "AI Briefing",
+  "short_name": "AI Briefing",
+  "description": "A daily briefing on AI and technology.",
+  "start_url": "/ai-news",
+  "scope": "/ai-news",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#10233f",
+  "icons": [{ "src": "/ai-news/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
