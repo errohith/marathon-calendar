@@ -1,6 +1,6 @@
 {
   "updated": "2027-01-01",
-  "updatedAt": "2027-01-01T06:55:55+05:30",
+  "updatedAt": "2027-01-01T07:13:26+05:30",
   "regions": [
     {
       "name": "Tamil Nadu",
@@ -566,7 +566,12 @@
           "link": "https://www.eventzalley.com/event-details/mahethon-2027-bengaluru-for-non-mahe",
           "status": "closed",
           "dateNote": "",
-          "note": "Registration closed on 31 Dec 2026"
+          "note": "Registration closed on 31 Dec 2026",
+          "distances": [
+            "Half",
+            "10K"
+          ],
+          "fee": "₹1,199 (21.1K)"
         },
         {
           "name": "Zydus Pinkathon Presented By Mutual Funds Sahi Hai – Bengaluru",
@@ -681,7 +686,8 @@
           "dateNote": "",
           "note": "",
           "distances": [
-            "Half"
+            "Half",
+            "10K"
           ]
         },
         {
@@ -908,13 +914,16 @@
           "fee": "₹826 to ₹1,416"
         },
         {
-          "status": "",
+          "status": "closed",
           "dateNote": "",
-          "note": "",
+          "note": "Official site gives 25 Dec 2026 as the last date to register",
           "name": "Vibrant Vypin Marathon 2027 – Toofan: Run Against Drugs",
           "city": "Vypin, Kochi",
           "date": "2027-01-10",
-          "link": "https://raceproonline.com/event-details/vibrant-vypin-marathon-2027-toofan-run-against-drugs"
+          "link": "https://raceproonline.com/event-details/vibrant-vypin-marathon-2027-toofan-run-against-drugs",
+          "distances": [
+            "10K"
+          ]
         },
         {
           "name": "Zydus Pinkathon Presented By Mutual Funds Sahi Hai – Kochi",
@@ -1966,7 +1975,8 @@
           "status": "",
           "distances": [
             "10K"
-          ]
+          ],
+          "fee": "₹799 to ₹1,199"
         },
         {
           "name": "MG Vadodara Marathon 2027",
