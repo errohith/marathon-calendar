@@ -1,0 +1,28 @@
+{
+ "alerts": [
+  {
+   "id": "grok-5-beta",
+   "title": "Grok 5 beta",
+   "company": "SpaceXSI",
+   "date": "2026-12-31",
+   "url": "https://docs.grok.com/build/agents-window/models/grok-5-beta",
+   "summary": "New flagship model, open to Ultra subscribers and invited testers."
+  },
+  {
+   "id": "claude-opus-5-6-sonnet-5-6",
+   "title": "Claude Opus 5.6 and Sonnet 5.6",
+   "company": "Anthropic",
+   "date": "2026-12-21",
+   "url": "https://blog.github.com/changelog/",
+   "summary": "Now available in GitHub Copilot."
+  },
+  {
+   "id": "gpt-6-3-astra",
+   "title": "GPT-6.3 Astra",
+   "company": "OpenAI",
+   "date": "2026-12-11",
+   "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+   "summary": "For demanding work such as coding, analysis and research, in ChatGPT and the API."
+  }
+ ]
+}

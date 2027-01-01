@@ -77,6 +77,13 @@ a.t:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline
 .chip[aria-pressed=true]{background:var(--mark);color:var(--mark-ink);border-color:var(--mark);font-weight:700}
 .empty{border-top:1px solid var(--line);padding:28px 0;color:var(--soft);max-width:60ch}
 
+.launch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 32px;margin-top:16px}
+.launch a{display:block;color:inherit;text-decoration:none}.launch a:hover b{text-decoration:underline}
+.launch b{display:block;font-size:1.1rem}.launch span{color:var(--soft);font-size:.92rem}
+.week{background:var(--panel);padding:20px 24px;margin-bottom:36px}.week h2{margin:0 0 8px;font-size:1.5rem;letter-spacing:-.02em}
+.week ol{margin:0;padding-left:24px}.week li{padding:5px 0;font-weight:500}
+.item .why{font-size:1rem;line-height:1.7;margin-bottom:10px}.item .co{margin:2px 0 6px;font-weight:500}
+.go{font-weight:700;color:var(--link);flex:none}.links{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:8px}.links a{color:var(--link);font-weight:500}
 .trend{display:grid;grid-template-columns:1fr 1fr;gap:32px 64px}
 .trend h2{font-size:1.25rem;margin:0 0 12px}
 .row{display:grid;grid-template-columns:minmax(0,11.5rem) 1fr 2rem;gap:12px;align-items:center;padding:7px 0;width:100%;background:none;border:0;text-align:left}
@@ -100,7 +107,7 @@ dialog::backdrop{background:rgba(8,18,32,.6)}
 .note{font-size:.88rem;color:var(--soft);margin-top:20px}
 footer{border-top:1px solid var(--line);color:var(--soft);font-size:.9rem;padding:20px 0 40px}
 @media (max-width:820px){
-  .front,.list,.trend{grid-template-columns:minmax(0,1fr)}
+  .front,.list,.trend,.launch{grid-template-columns:minmax(0,1fr)}
   .second{border-left:0;border-top:1px solid var(--line);padding:24px 0 0;margin-top:28px}
   main.wrap{padding-top:24px}.top span{display:none}.theme{margin-left:auto}
 }
@@ -110,7 +117,7 @@ footer{border-top:1px solid var(--line);color:var(--soft);font-size:.9rem;paddin
 <header>
   <div class="wrap top"><strong>AI Briefing</strong><span id="stamp"></span><button class="theme" id="theme" type="button">Dark mode</button></div>
   <nav class="wrap" aria-label="Sections">
-    <a href="#today">Today</a><a href="#all">All stories</a><a href="#trends">Trends</a><a href="#saved">Saved</a><a href="#issues">Past issues</a>
+    <a href="#today">Today</a><a href="#all">All stories</a><a href="#research">Research</a><a href="#tools">Tool updates</a><a href="#jobs">AI jobs</a><a href="#trends">Trends</a><a href="#saved">Saved</a><a href="#issues">Past issues</a>
   </nav>
 </header>
 <main class="wrap" id="main"><p class="lede">Loading today's issue…</p></main>
@@ -132,6 +139,7 @@ const store = {
   set(k,v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }
 };
 let saved = new Set(store.get("aib-saved")), read = new Set(store.get("aib-read"));
+let alerts = [], area = "";
 let issues = [], dates = [], current = "", view = "today";
 const filter = { topic:"", q:"", unread:false };
 
@@ -159,6 +167,11 @@ const saveBtn = s => `<button class="save" type="button" data-save="${esc(key(s)
 const item = s => `<article class="item${read.has(key(s)) ? " read" : ""}"><h3>${link(s)}</h3><p class="sum">${esc(s.summary)}</p><div class="foot">${meta(s)}${saveBtn(s)}</div></article>`;
 const list = a => `<div class="list">${a.map(item).join("")}</div>`;
 const why = s => `<p class="why"><span>${esc(s.why)}</span></p>`;
+const ext = (u, t, c = "t") => `<a class="${c}" href="${esc(safeUrl(u))}" target="_blank" rel="noopener noreferrer">${esc(t)}</a>`;
+const gather = f => { const seen = new Set(); return issues.flatMap(i => i[f] || []).filter(x => { const k = x.url + x.title; return !seen.has(k) && seen.add(k); }).sort((a,b) => b.date.localeCompare(a.date)); };
+const weekly = i => { const a = (i.weekly || []).map(find).filter(Boolean); return a.length ? `<section class="week"><h2>The week in ${a.length} stories</h2><ol>${a.map(s => `<li>${link(s)}</li>`).join("")}</ol></section>` : ""; };
+const launches = () => alerts.length ? `<section class="more"><h2 class="sec">Latest model launches</h2><div class="launch">${alerts.slice(0, 3).map(a =>
+  `<a href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer"><b>${esc(a.title)}</b><span>${esc(a.company)}, ${day(a.date)}</span></a>`).join("")}</div></section>` : "";
 const byRank = a => [...a].sort((x,y) => y.issue.localeCompare(x.issue) || RANK[x.importance] - RANK[y.importance]);
 
 const views = {
@@ -166,9 +179,10 @@ const views = {
     const i = issueOf(current), b = i.brief.map(id => i.stories.find(s => s.id === id)).filter(Boolean);
     const rest = byRank(i.stories.filter(s => !i.brief.includes(s.id)));
     const [l, ...o] = b;
-    return `<h1 tabindex="-1">${longDay(current)}</h1><p class="lede">The ${b.length} stories that matter most, with the reason highlighted.</p>
+    return `<h1 tabindex="-1">${longDay(current)}</h1><p class="lede">The ${b.length} stories that matter most, with the reason highlighted.</p>${weekly(i)}
       <div class="front"><article class="lead"><h2>${link(l)}</h2><p class="sum">${esc(l.summary)}</p>${why(l)}${meta(l)}</article>
       <div class="second">${o.map(s => `<article><h2>${link(s)}</h2>${why(s)}${meta(s)}</article>`).join("")}</div></div>
+      ${current === dates[0] ? launches() : ""}
       <section class="more"><h2 class="sec">Also in this issue</h2><p class="lede">${rest.length} more stories, most important first.</p>${list(rest)}</section>`;
   },
   all(){
@@ -176,6 +190,27 @@ const views = {
       <div class="tools"><input type="search" id="q" aria-label="Search stories" placeholder="Search by company, topic or word" value="${esc(filter.q)}">
       ${["", ...Object.keys(TOPICS)].map(t => `<button type="button" class="chip" data-topic="${t}" aria-pressed="${filter.topic === t}">${t ? TOPICS[t] : "All topics"}</button>`).join("")}
       <button type="button" class="chip" id="unread" aria-pressed="${filter.unread}">Unread only</button></div><div id="results"></div>`;
+  },
+  research(){
+    const a = gather("papers");
+    return `<h1 tabindex="-1">Research</h1><p class="lede">New papers worth knowing about, explained simply. Most have not been peer reviewed yet.</p>` + (a.length ? `<div class="list">${a.map(p =>
+      `<article class="item"><h3>${ext(p.url, p.title)}</h3><p class="sum">${esc(p.summary)}</p>${why(p)}<div class="foot"><p class="meta"><span>${esc(p.source)}</span><span>${day(p.date)}</span></p>${ext(p.url, "Read paper", "go")}</div></article>`).join("")}</div>` : `<p class="empty">No papers in recent issues.</p>`);
+  },
+  tools(){
+    const a = gather("tools");
+    return `<h1 tabindex="-1">Tool updates</h1><p class="lede">What changed in the main AI tools, newest first.</p>` + (a.length ? `<div class="list">${a.map(t =>
+      `<article class="item"><h3>${ext(t.url, t.title)}</h3><p class="co">${esc(t.tool)}</p><p class="sum">${esc(t.summary)}</p><div class="foot"><p class="meta"><span>${esc(t.source)}</span><span>${day(t.date)}</span></p>${ext(t.url, "Release notes", "go")}</div></article>`).join("")}</div>` : `<p class="empty">No tool updates in recent issues.</p>`);
+  },
+  jobs(){
+    const i = issues.find(x => x.jobs?.length);
+    if (!i) return `<h1 tabindex="-1">AI jobs</h1><p class="empty">No jobs listed yet.</p>`;
+    const a = i.jobs.filter(j => !area || j.area.includes(area));
+    return `<h1 tabindex="-1">AI jobs</h1><p class="lede">AI roles in India, seen in job listings on ${day(i.date)}. Roles can close at any time, so check the listing before you prepare an application.</p>
+      <div class="tools">${["", ...new Set(i.jobs.flatMap(j => j.area))].map(x => `<button type="button" class="chip" data-area="${esc(x)}" aria-pressed="${area === x}">${x ? esc(x) : "All locations"}</button>`).join("")}</div>
+      <div class="list">${a.map(j => `<article class="item"><h3>${ext(j.url, j.title)}</h3><p class="co">${esc(j.company)}, ${esc(j.location)}</p>
+        ${j.skills.length || j.note ? `<p class="sum">${j.skills.length ? "Skills: " + esc(j.skills.join(", ")) + ". " : ""}${esc(j.note)}</p>` : ""}
+        <div class="foot"><p class="meta"><span>${j.experience ? esc(j.experience) : "Experience not stated"}</span><span>${j.posted ? "Posted " + day(j.posted) : "Posting date not shown"}</span><span>${esc(j.source)}</span></p>${ext(j.url, "View job", "go")}</div></article>`).join("")}</div>
+      ${i.jobSearches?.length ? `<section class="more"><h2 class="sec">Search for more</h2><div class="links">${i.jobSearches.map(s => ext(s.url, s.label, "")).join("")}</div></section>` : ""}`;
   },
   trends(){
     const recent = issues.slice(0, 7), st = recent.flatMap(i => i.stories);
@@ -253,6 +288,7 @@ document.addEventListener("click", e => {
     if (view === "saved" && !dlg.open) draw();
   } else if (b.id === "close") closeStory();
   else if (b.dataset.topic !== undefined) { filter.topic = b.dataset.topic; document.querySelectorAll("[data-topic]").forEach(x => x.setAttribute("aria-pressed", x === b)); results(); }
+  else if (b.dataset.area !== undefined) { area = b.dataset.area; draw(); [...document.querySelectorAll("[data-area]")].find(x => x.dataset.area === area)?.focus(); }
   else if (b.id === "unread") { filter.unread = !filter.unread; b.setAttribute("aria-pressed", filter.unread); results(); }
   else if (b.dataset.goTopic) { Object.assign(filter, { topic:b.dataset.goTopic, q:"", unread:false }); location.hash = "#all"; }
   else if (b.dataset.goQ) { Object.assign(filter, { topic:"", q:b.dataset.goQ, unread:false }); location.hash = "#all"; }
@@ -271,8 +307,9 @@ label();
     dates = (await r.json()).issues.sort().reverse();
     current = dates[0];
     await getIssue(current);
+    try { alerts = (await (await fetch(BASE + "alerts.json", { cache:"no-cache" })).json()).alerts; } catch {}
     await Promise.allSettled(dates.slice(1, 30).map(getIssue));
-    $("#stamp").textContent = "Updated " + new Date(issueOf(current).updatedAt).toLocaleString("en-IN", { day:"numeric", month:"short", hour:"numeric", minute:"2-digit" });
+    $("#stamp").textContent = "Updated " + new Date(issueOf(current).updatedAt).toLocaleString("en-IN", { day:"numeric", month:"short", hour:"numeric", minute:"2-digit", timeZone:"Asia/Kolkata" }) + " IST";
     addEventListener("hashchange", route);
     await route();
   } catch (err) {

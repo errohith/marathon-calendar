@@ -1,342 +1,824 @@
 {
-  "date": "2027-01-01",
-  "updatedAt": "2027-01-01T20:15:00+05:30",
-  "brief": ["european-banks-offline", "us-chip-export-law", "grok-5-beta", "us-state-ai-laws", "openai-tensor-geometry"],
-  "stories": [
-    {
-      "id": "european-banks-offline",
-      "title": "European banks switch off online services as cyberattacks surge",
-      "topic": "cloud", "importance": "high", "date": "2026-12-31",
-      "source": "The Record", "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
-      "summary": "At least 18 banks in six countries have limited online banking over two weeks. Some were breached; others acted as a precaution.",
-      "points": [
-        "Italy has the largest outage. CSE, which runs IT for 223 banks, was hit over Christmas, affecting about five million customers.",
-        "CSE was reported to be keeping services suspended until January 4. Its chief executive said no money or customer data was taken.",
-        "In the Netherlands, NIBC closed its savings platform for a second time and ASN Bank paused new accounts.",
-        "CSE's chief executive says AI was used in the attack. Several other banks have reported no breach at all."
-      ],
-      "why": "One shared IT supplier took hundreds of banks offline together. Supplier risk now matters as much as a bank's own defences.",
-      "companies": ["CSE", "NIBC", "ASN Bank"]
-    },
-    {
-      "id": "us-chip-export-law",
-      "title": "US chip export law takes effect without Trump's signature",
-      "topic": "chips", "importance": "high", "date": "2027-01-01",
-      "source": "Outlook India", "url": "https://www.outlookindia.com/international/us-ai-chip-ban-china-ecma-2026-law-donald-trump-rare-earth-export-ban-us-china-trade",
-      "summary": "The Export Controls Modernization Act is now law. It tightens limits on sending American AI processors and chipmaking equipment to China.",
-      "points": [
-        "The House passed it 331 to 0 and the Senate approved it without objection in December.",
-        "Civil fines rise to as much as $1.2 million per violation, or four times the value of the deal.",
-        "It also gives the US powers over remote access, so renting restricted chips through the cloud can need a licence.",
-        "Several parts wait for detailed rules from the Commerce Department."
-      ],
-      "why": "The limits used to be rules a president could change. They are now written into law, and they reach cloud providers as well as chip sellers.",
-      "companies": ["Nvidia"]
-    },
-    {
-      "id": "grok-5-beta",
-      "title": "Grok 5 opens in limited beta at half price",
-      "topic": "models", "importance": "high", "date": "2026-12-31",
-      "source": "Grok documentation", "url": "https://docs.grok.com/build/agents-window/models/grok-5-beta",
-      "summary": "SpaceXSI, formerly xAI, has opened its new flagship model to selected users. It is aimed at coding, engineering and knowledge work.",
-      "points": [
-        "List price is $2 per million input tokens and $6 per million output tokens, with 50% off during the beta.",
-        "Ultra subscribers and invited testers can use it. API access is limited to selected enterprise teams.",
-        "The documentation lists a 256k context window, with a maximum of 576k.",
-        "Artificial Analysis scored it 60 on its index, up from 34 for Grok 4.7, according to early write-ups."
-      ],
-      "why": "The price is low for a top-tier model, which puts pressure on rivals. Wait for wider access before trusting the benchmark claims.",
-      "companies": ["SpaceXSI"]
-    },
-    {
-      "id": "us-state-ai-laws",
-      "title": "A wave of US state AI laws starts today",
-      "topic": "policy", "importance": "high", "date": "2026-12-31",
-      "source": "Newsweek", "url": "https://www.newsweek.com/list-of-major-new-ai-laws-going-into-effect-in-2027-12905352",
-      "summary": "New York, Illinois, Colorado and California begin enforcing new rules on large AI developers, chatbots and automated decisions.",
-      "points": [
-        "New York: developers with over $500 million in revenue must report critical safety incidents within 72 hours.",
-        "Illinois: large developers must file a disclosure before running frontier models in the state.",
-        "Colorado: chatbots must say they are AI, and people refused a job or loan can ask for human review.",
-        "California: toys with built-in AI chatbots for under-16s are banned until 2031."
-      ],
-      "why": "With no single federal law, companies selling AI in the US must now meet different rules in each state.",
-      "companies": []
-    },
-    {
-      "id": "openai-tensor-geometry",
-      "title": "Mathematicians say AI is producing ideas they find strange",
-      "topic": "models", "importance": "high", "date": "2026-12-31",
-      "source": "TechCrunch", "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "summary": "OpenAI's agents developed a method now called tensor geometry, which the company used in its work on the Riemann hypothesis.",
-      "points": [
-        "The method began with a problem about logic circuits in computer chips, then moved to algebra and number theory.",
-        "Oxford mathematician James Maynard said models are beginning to build real theories.",
-        "TechCrunch is reporting on a longer New York Times article.",
-        "OpenAI and Anthropic have both claimed Riemann proofs, and there has been public argument between the two over them."
-      ],
-      "why": "If the work holds up, AI is creating new theory and not only recombining what people wrote.",
-      "companies": ["OpenAI", "Anthropic"]
-    },
-    {
-      "id": "river-1-base",
-      "title": "Four-person team releases a 2.66-trillion-parameter open model",
-      "topic": "models", "importance": "medium", "date": "2026-12-31",
-      "source": "TechBytes", "url": "https://techbytes.app/posts/grok-5-and-river-1-base/",
-      "summary": "River AI published River-1-Base, a very large open-weight model with a one-million-token context window.",
-      "points": [
-        "It uses 52.8 billion active parameters for each token.",
-        "The download on Hugging Face is 5.32 TB.",
-        "It is a base model, so it needs further training before it works as a chat assistant."
-      ],
-      "why": "Very large models no longer need very large teams, though running one still takes serious hardware.",
-      "companies": ["River AI"]
-    },
-    {
-      "id": "china-telecom-xing",
-      "title": "China Telecom shares an open model trained on Huawei chips",
-      "topic": "models", "importance": "medium", "date": "2027-01-01",
-      "source": "ai.info", "url": "https://ai.info/news/china-telecom-xing41-flash-open-weights",
-      "summary": "Xing4.1-Flash has 285 billion parameters and is free to use under the Apache 2.0 licence.",
-      "points": [
-        "It was trained on 8,192 Ascend 910C chips, with no Nvidia hardware listed.",
-        "It handles a context of one million tokens."
-      ],
-      "why": "A telecom operator has trained a large model on Chinese chips, just as US export limits tighten.",
-      "companies": ["China Telecom", "Huawei"]
-    },
-    {
-      "id": "qwen-image-3-5",
-      "title": "Alibaba's Qwen-Image-3.5 targets long editing sessions",
-      "topic": "models", "importance": "low", "date": "2026-12-30",
-      "source": "Analytics India Magazine", "url": "https://analyticsindiamag.com/ai-news/qwens-new-image-model-takes-on-the-challenge-of-consistent-ai-editing",
-      "summary": "The image model is built to keep a picture consistent through more than 100 rounds of edits.",
-      "points": ["It both creates and edits images.", "Images drifting after repeated edits is a common weakness in this type of tool."],
-      "why": "Steady results over many edits is what design teams need for real work.",
-      "companies": ["Alibaba"]
-    },
-    {
-      "id": "chatgpt-desktop-code",
-      "title": "Researchers say ChatGPT's Mac app sent code despite privacy settings",
-      "topic": "tools", "importance": "high", "date": "2027-01-01",
-      "source": "ai.info", "url": "https://ai.info/news/mooth-chatgpt-desktop-code-privacy-settings",
-      "summary": "Mooth reports that a tested version sent local code changes to an OpenAI analytics address with the controls turned off.",
-      "points": [
-        "The tests cannot show whether the data was kept or used for training.",
-        "An OpenAI staff member said a bug from June was the cause, the data was not used and the feature is now off, according to a news roundup."
-      ],
-      "why": "If you use AI coding apps on work projects, check what leaves your machine and not only what the settings say.",
-      "companies": ["OpenAI"]
-    },
-    {
-      "id": "zapier-breach",
-      "title": "Zapier breach exposed customer records and possibly access keys",
-      "topic": "tools", "importance": "high", "date": "2027-01-01",
-      "source": "The Hacker News", "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
-      "summary": "Someone used a team member's account to search Zapier's analytics tool between March 30 and July 27, 2026.",
-      "points": [
-        "Customer records and workflow settings could be queried.",
-        "Zapier has added stricter sign-in checks and released a tool to clean up credentials.",
-        "The number of affected users is not known."
-      ],
-      "why": "Automation tools hold keys to many other apps. If you use Zapier, replace any keys stored in your workflows.",
-      "companies": ["Zapier"]
-    },
-    {
-      "id": "github-actions-fix",
-      "title": "GitHub rushes out a fix for its build system",
-      "topic": "tools", "importance": "medium", "date": "2026-12-31",
-      "source": "The Hacker News", "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-      "summary": "GitHub fixed an issue that could have let attackers interfere with some Actions workflows.",
-      "points": ["Actions ran with reduced availability while the fix went out."],
-      "why": "Many teams build and release software through Actions, so a flaw there can spread to everything they ship.",
-      "companies": ["GitHub", "Microsoft"]
-    },
-    {
-      "id": "eternal-aspida",
-      "title": "Zomato's parent builds an AI agent to test its apps",
-      "topic": "tools", "importance": "medium", "date": "2026-12-30",
-      "source": "Analytics India Magazine", "url": "https://analyticsindiamag.com/ai-news/eternal-builds-ai-agent-to-test-zomato-blinkit-apps-without-a-qa-team",
-      "summary": "Eternal's system, Aspida, checks the Zomato and Blinkit apps without a dedicated testing team.",
-      "points": [
-        "One agent uses the app the way a person would.",
-        "A memory layer records screens and the routes between them.",
-        "A separate checker confirms whether each task was finished."
-      ],
-      "why": "Splitting the work into an agent, a memory and a checker is a useful pattern for anyone building agents.",
-      "companies": ["Eternal"]
-    },
-    {
-      "id": "nvidia-2026-close",
-      "title": "Nvidia ends 2026 lower as export checks weigh on shares",
-      "topic": "chips", "importance": "medium", "date": "2026-12-31",
-      "source": "The Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/",
-      "summary": "The stock closed at $134.85 on the last trading day of the year, down 1.33%.",
-      "points": [
-        "Singapore has charged Megaspeed, a large regional buyer, over alleged illegal transfers of Nvidia chips.",
-        "Reported order cancellations and a Federal Reserve note on AI spending risk added pressure."
-      ],
-      "why": "Investors are asking how long heavy AI spending can last, and regulators are looking closely at resellers.",
-      "companies": ["Nvidia", "Megaspeed"]
-    },
-    {
-      "id": "oracle-broadcom-loan",
-      "title": "Oracle lines up $15.7 billion for OpenAI's custom chips, report says",
-      "topic": "chips", "importance": "medium", "date": "2026-12-30",
-      "source": "Analytics India Magazine", "url": "https://analyticsindiamag.com/ai-news/oracle-lines-up-157-billion-broadcom-loan-for-openais-jalapeo-chips-report",
-      "summary": "The reported Broadcom loan is tied to Jalapeño, OpenAI's first chip of its own for running models.",
-      "points": ["OpenAI and Broadcom unveiled the chip in June.", "The figure comes from a report and not from a company announcement."],
-      "why": "AI companies want options beyond Nvidia, and they are borrowing heavily to get them.",
-      "companies": ["Oracle", "Broadcom", "OpenAI"]
-    },
-    {
-      "id": "spacex-claude-training",
-      "title": "SpaceX tried to train Grok on Claude's coding answers, report says",
-      "topic": "chips", "importance": "medium", "date": "2026-12-31",
-      "source": "Analytics India Magazine", "url": "https://analyticsindiamag.com/ai-news/spacex-targeted-1-million-claude-coding-examples-to-train-grok-before-halting-at-100000-report",
-      "summary": "Engineers reportedly aimed for one million examples and stopped at about 100,000.",
-      "points": [
-        "Anthropic is also a major SpaceX customer, with up to $120.5 billion committed to lease computing capacity through 2029."
-      ],
-      "why": "Rivals in AI are also each other's suppliers and customers, which makes disputes like this hard to untangle.",
-      "companies": ["SpaceXSI", "Anthropic"]
-    },
-    {
-      "id": "huawei-record-revenue",
-      "title": "Huawei expects record 2026 revenue of about $150 billion",
-      "topic": "chips", "importance": "low", "date": "2026-12-30",
-      "source": "Analytics India Magazine", "url": "https://analyticsindiamag.com/ai-news/huawei-expects-to-close-2026-with-1-trillion-yuan-in-revenue",
-      "summary": "The company plans to ship over two million Ascend AI chips in 2027, despite limits on supply.",
-      "points": ["Its Atlas 950 computing clusters are already serving AI developers."],
-      "why": "Huawei is the main home-grown alternative to Nvidia in China.",
-      "companies": ["Huawei"]
-    },
-    {
-      "id": "anthropic-blocked-attack",
-      "title": "Anthropic blocked a break-in similar to the one that hit Google",
-      "topic": "cloud", "importance": "high", "date": "2026-12-31",
-      "source": "The Hacker News", "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-      "summary": "Anthropic says no source code, customer data or model weights were taken. Google recently lost Gemini 4 code in a similar attack.",
-      "points": [
-        "Google's intruder used an employee credential to reach a separate cloud test environment over two days.",
-        "Alphabet then made its first cyber-incident disclosure to investors."
-      ],
-      "why": "AI labs are now targets for code theft, and cloud test environments are a weak point.",
-      "companies": ["Anthropic", "Google"]
-    },
-    {
-      "id": "halopsa-cisa",
-      "title": "US agencies given until January 3 to patch HaloPSA",
-      "topic": "cloud", "importance": "medium", "date": "2027-01-01",
-      "source": "The Hacker News", "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
-      "summary": "Attackers are already using the flaw, known as Halo2Shell, which lets them run database commands without signing in.",
-      "points": ["It is tracked as CVE-2026-160777 and rated 9.3 out of 10 for severity."],
-      "why": "HaloPSA is used by IT service providers, so one break-in can open a path to their clients.",
-      "companies": ["HaloPSA"]
-    },
-    {
-      "id": "starlink-india-licence",
-      "title": "Starlink clears its India licence but still needs spectrum",
-      "topic": "cloud", "importance": "medium", "date": "2026-12-31",
-      "source": "Analytics India Magazine", "url": "https://analyticsindiamag.com/ai-news/starlinks-india-entry-moves-ahead-but-spectrum-allocation-remains-pending",
-      "summary": "Three companies now hold unified licences covering satellite services in India.",
-      "points": ["None can start selling until the government assigns spectrum."],
-      "why": "Satellite internet in India is one step closer, but there is no launch date yet.",
-      "companies": ["Starlink"]
-    },
-    {
-      "id": "india-startup-funding-2026",
-      "title": "AI takes one in five startup dollars in India",
-      "topic": "startups", "importance": "high", "date": "2026-12-31",
-      "source": "Inc42", "url": "https://inc42.com/features/2026-in-10-charts-the-year-ai-took-over-everything/",
-      "summary": "Indian startups raised $11.1 billion in 2026, up 8%. AI companies took about $2.19 billion of it.",
-      "points": [
-        "AI's share was about one dollar in twenty a year earlier.",
-        "Thirteen startups became unicorns, including Neysa, Sarvam AI and Emergent.",
-        "Reliance, Adani, Amazon, Microsoft and Google announced about $290.5 billion for data centres, mostly spread over several years."
-      ],
-      "why": "Money is moving quickly towards AI and data centres in India.",
-      "companies": ["Sarvam AI", "Neysa", "Emergent"]
-    },
-    {
-      "id": "manifold-ai-round",
-      "title": "Manifold AI raises over 300 million yuan for robot models",
-      "topic": "startups", "importance": "medium", "date": "2027-01-01",
-      "source": "ai.info", "url": "https://ai.info/news/manifold-ai-45-million-series-a1-robot-models",
-      "summary": "The Beijing startup raised about $45 million at a valuation above $1 billion.",
-      "points": ["It builds world models, which help robots predict what happens next.", "The money will go towards larger models."],
-      "why": "Investors are betting that robots are the next big use of AI.",
-      "companies": ["Manifold AI"]
-    },
-    {
-      "id": "straive-ipo",
-      "title": "Straive files for a $323 million IPO in India",
-      "topic": "startups", "importance": "medium", "date": "2026-12-31",
-      "source": "Parsers VC", "url": "https://parsers.substack.com/p/weekly-top-startup-vc-news-of-december-044",
-      "summary": "The AI and data company, owned by Swedish investor EQT, has filed its first papers.",
-      "points": ["The whole offer, worth ₹3,000 crore, is existing shares being sold.", "Straive itself will receive none of the money."],
-      "why": "It will test how much public investors in India want AI services companies.",
-      "companies": ["Straive", "EQT"]
-    },
-    {
-      "id": "andhra-gpu-access",
-      "title": "Andhra Pradesh offers Nvidia H100 GPUs at ₹100 an hour",
-      "topic": "india", "importance": "high", "date": "2026-12-31",
-      "source": "Analytics India Magazine", "url": "https://analyticsindiamag.com/ai-news/andhra-pradesh-opens-up-nvidia-h100-gpu-access-to-students-startups-at-100-an-hour",
-      "summary": "Students and startups can rent powerful AI chips through a state programme.",
-      "points": ["It is meant for smaller developers who cannot buy their own GPUs."],
-      "why": "Low-cost computing lets small teams train and test models without a large budget.",
-      "companies": ["Nvidia"]
-    },
-    {
-      "id": "zoho-breach",
-      "title": "Zoho confirms customer records were stolen",
-      "topic": "india", "importance": "high", "date": "2026-12-31",
-      "source": "The Hacker News", "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-      "summary": "Attackers tricked their way into two employee accounts and copied customer information.",
-      "points": [
-        "Zoho says passwords, card numbers and business data inside its apps were not exposed.",
-        "Affected customers are being contacted directly.",
-        "Zoho warns that stolen invoice details could be used to pose as its staff and ask for payment."
-      ],
-      "why": "If you use Zoho, check any payment request with the company before you act on it.",
-      "companies": ["Zoho"]
-    },
-    {
-      "id": "cdac-quantum",
-      "title": "C-DAC in Bengaluru accepts a 108-qubit quantum computer",
-      "topic": "india", "importance": "medium", "date": "2026-12-30",
-      "source": "Analytics India Magazine", "url": "https://analyticsindiamag.com/ai-news/rigetti-installs-108-qubit-quantum-computer-at-c-dac-in-bengaluru",
-      "summary": "The system from Rigetti has been installed and cleared for operational use.",
-      "points": ["It is a milestone for India's national quantum programme."],
-      "why": "Researchers in India now have a working machine close to home.",
-      "companies": ["Rigetti", "C-DAC"]
-    },
-    {
-      "id": "anthropic-sift-titles",
-      "title": "Anthropic shared Claude chat titles with a fraud-check vendor",
-      "topic": "policy", "importance": "high", "date": "2027-01-01",
-      "source": "The Hacker News", "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
-      "summary": "Anthropic says titles of chats, projects and artifacts went to Sift by mistake for more than two years.",
-      "points": [
-        "Mobile location data was also shared in some cases.",
-        "Anthropic says it is fixing the issue and working with Sift to delete the data."
-      ],
-      "why": "Chat titles can reveal private topics. Privacy reviews need to cover the outside services an app uses.",
-      "companies": ["Anthropic", "Sift"]
-    },
-    {
-      "id": "claude-desktop-lawsuit",
-      "title": "Proposed class action targets Claude Desktop device checks",
-      "topic": "policy", "importance": "medium", "date": "2027-01-01",
-      "source": "ai.info", "url": "https://ai.info/news/anthropic-claude-desktop-privacy-class-action",
-      "summary": "A complaint in San Francisco challenges a test that ran on some users' computers in December.",
-      "points": [
-        "Anthropic says the test ran from December 15 to 27 on fewer than 10% of eligible individual accounts and did not read chats.",
-        "No class has been certified, so this is still an early-stage claim."
-      ],
-      "why": "The case could shape how much AI desktop apps may inspect on a user's computer.",
-      "companies": ["Anthropic"]
-    }
-  ]
+ "date": "2027-01-01",
+ "updatedAt": "2027-01-01T20:25:00+05:30",
+ "brief": [
+  "european-banks-offline",
+  "us-chip-export-law",
+  "grok-5-beta",
+  "us-state-ai-laws",
+  "openai-tensor-geometry"
+ ],
+ "stories": [
+  {
+   "id": "european-banks-offline",
+   "title": "European banks switch off online services as cyberattacks surge",
+   "topic": "cloud",
+   "importance": "high",
+   "date": "2026-12-31",
+   "source": "The Record",
+   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+   "summary": "At least 18 banks in six countries have limited online banking over two weeks. Some were breached; others acted as a precaution.",
+   "points": [
+    "Italy has the largest outage. CSE, which runs IT for 223 banks, was hit over Christmas, affecting about five million customers.",
+    "CSE was reported to be keeping services suspended until January 4. Its chief executive said no money or customer data was taken.",
+    "In the Netherlands, NIBC closed its savings platform for a second time and ASN Bank paused new accounts.",
+    "CSE's chief executive says AI was used in the attack. Several other banks have reported no breach at all."
+   ],
+   "why": "One shared IT supplier took hundreds of banks offline together. Supplier risk now matters as much as a bank's own defences.",
+   "companies": [
+    "CSE",
+    "NIBC",
+    "ASN Bank"
+   ]
+  },
+  {
+   "id": "us-chip-export-law",
+   "title": "US chip export law takes effect without Trump's signature",
+   "topic": "chips",
+   "importance": "high",
+   "date": "2027-01-01",
+   "source": "Outlook India",
+   "url": "https://www.outlookindia.com/international/us-ai-chip-ban-china-ecma-2026-law-donald-trump-rare-earth-export-ban-us-china-trade",
+   "summary": "The Export Controls Modernization Act is now law. It tightens limits on sending American AI processors and chipmaking equipment to China.",
+   "points": [
+    "The House passed it 331 to 0 and the Senate approved it without objection in December.",
+    "Civil fines rise to as much as $1.2 million per violation, or four times the value of the deal.",
+    "It also gives the US powers over remote access, so renting restricted chips through the cloud can need a licence.",
+    "Several parts wait for detailed rules from the Commerce Department."
+   ],
+   "why": "The limits used to be rules a president could change. They are now written into law, and they reach cloud providers as well as chip sellers.",
+   "companies": [
+    "Nvidia"
+   ]
+  },
+  {
+   "id": "grok-5-beta",
+   "title": "Grok 5 opens in limited beta at half price",
+   "topic": "models",
+   "importance": "high",
+   "date": "2026-12-31",
+   "source": "Grok documentation",
+   "url": "https://docs.grok.com/build/agents-window/models/grok-5-beta",
+   "summary": "SpaceXSI, formerly xAI, has opened its new flagship model to selected users. It is aimed at coding, engineering and knowledge work.",
+   "points": [
+    "List price is $2 per million input tokens and $6 per million output tokens, with 50% off during the beta.",
+    "Ultra subscribers and invited testers can use it. API access is limited to selected enterprise teams.",
+    "The documentation lists a 256k context window, with a maximum of 576k.",
+    "Artificial Analysis scored it 60 on its index, up from 34 for Grok 4.7, according to early write-ups."
+   ],
+   "why": "The price is low for a top-tier model, which puts pressure on rivals. Wait for wider access before trusting the benchmark claims.",
+   "companies": [
+    "SpaceXSI"
+   ]
+  },
+  {
+   "id": "us-state-ai-laws",
+   "title": "A wave of US state AI laws starts today",
+   "topic": "policy",
+   "importance": "high",
+   "date": "2026-12-31",
+   "source": "Newsweek",
+   "url": "https://www.newsweek.com/list-of-major-new-ai-laws-going-into-effect-in-2027-12905352",
+   "summary": "New York, Illinois, Colorado and California begin enforcing new rules on large AI developers, chatbots and automated decisions.",
+   "points": [
+    "New York: developers with over $500 million in revenue must report critical safety incidents within 72 hours.",
+    "Illinois: large developers must file a disclosure before running frontier models in the state.",
+    "Colorado: chatbots must say they are AI, and people refused a job or loan can ask for human review.",
+    "California: toys with built-in AI chatbots for under-16s are banned until 2031."
+   ],
+   "why": "With no single federal law, companies selling AI in the US must now meet different rules in each state.",
+   "companies": []
+  },
+  {
+   "id": "openai-tensor-geometry",
+   "title": "Mathematicians say AI is producing ideas they find strange",
+   "topic": "models",
+   "importance": "high",
+   "date": "2026-12-31",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "summary": "OpenAI's agents developed a method now called tensor geometry, which the company used in its work on the Riemann hypothesis.",
+   "points": [
+    "The method began with a problem about logic circuits in computer chips, then moved to algebra and number theory.",
+    "Oxford mathematician James Maynard said models are beginning to build real theories.",
+    "TechCrunch is reporting on a longer New York Times article.",
+    "OpenAI and Anthropic have both claimed Riemann proofs, and there has been public argument between the two over them."
+   ],
+   "why": "If the work holds up, AI is creating new theory and not only recombining what people wrote.",
+   "companies": [
+    "OpenAI",
+    "Anthropic"
+   ]
+  },
+  {
+   "id": "river-1-base",
+   "title": "Four-person team releases a 2.66-trillion-parameter open model",
+   "topic": "models",
+   "importance": "medium",
+   "date": "2026-12-31",
+   "source": "TechBytes",
+   "url": "https://techbytes.app/posts/grok-5-and-river-1-base/",
+   "summary": "River AI published River-1-Base, a very large open-weight model with a one-million-token context window.",
+   "points": [
+    "It uses 52.8 billion active parameters for each token.",
+    "The download on Hugging Face is 5.32 TB.",
+    "It is a base model, so it needs further training before it works as a chat assistant."
+   ],
+   "why": "Very large models no longer need very large teams, though running one still takes serious hardware.",
+   "companies": [
+    "River AI"
+   ]
+  },
+  {
+   "id": "china-telecom-xing",
+   "title": "China Telecom shares an open model trained on Huawei chips",
+   "topic": "models",
+   "importance": "medium",
+   "date": "2027-01-01",
+   "source": "ai.info",
+   "url": "https://ai.info/news/china-telecom-xing41-flash-open-weights",
+   "summary": "Xing4.1-Flash has 285 billion parameters and is free to use under the Apache 2.0 licence.",
+   "points": [
+    "It was trained on 8,192 Ascend 910C chips, with no Nvidia hardware listed.",
+    "It handles a context of one million tokens."
+   ],
+   "why": "A telecom operator has trained a large model on Chinese chips, just as US export limits tighten.",
+   "companies": [
+    "China Telecom",
+    "Huawei"
+   ]
+  },
+  {
+   "id": "qwen-image-3-5",
+   "title": "Alibaba's Qwen-Image-3.5 targets long editing sessions",
+   "topic": "models",
+   "importance": "low",
+   "date": "2026-12-30",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/qwens-new-image-model-takes-on-the-challenge-of-consistent-ai-editing",
+   "summary": "The image model is built to keep a picture consistent through more than 100 rounds of edits.",
+   "points": [
+    "It both creates and edits images.",
+    "Images drifting after repeated edits is a common weakness in this type of tool."
+   ],
+   "why": "Steady results over many edits is what design teams need for real work.",
+   "companies": [
+    "Alibaba"
+   ]
+  },
+  {
+   "id": "chatgpt-desktop-code",
+   "title": "Researchers say ChatGPT's Mac app sent code despite privacy settings",
+   "topic": "tools",
+   "importance": "high",
+   "date": "2027-01-01",
+   "source": "ai.info",
+   "url": "https://ai.info/news/mooth-chatgpt-desktop-code-privacy-settings",
+   "summary": "Mooth reports that a tested version sent local code changes to an OpenAI analytics address with the controls turned off.",
+   "points": [
+    "The tests cannot show whether the data was kept or used for training.",
+    "An OpenAI staff member said a bug from June was the cause, the data was not used and the feature is now off, according to a news roundup."
+   ],
+   "why": "If you use AI coding apps on work projects, check what leaves your machine and not only what the settings say.",
+   "companies": [
+    "OpenAI"
+   ]
+  },
+  {
+   "id": "zapier-breach",
+   "title": "Zapier breach exposed customer records and possibly access keys",
+   "topic": "tools",
+   "importance": "high",
+   "date": "2027-01-01",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "summary": "Someone used a team member's account to search Zapier's analytics tool between March 30 and July 27, 2026.",
+   "points": [
+    "Customer records and workflow settings could be queried.",
+    "Zapier has added stricter sign-in checks and released a tool to clean up credentials.",
+    "The number of affected users is not known."
+   ],
+   "why": "Automation tools hold keys to many other apps. If you use Zapier, replace any keys stored in your workflows.",
+   "companies": [
+    "Zapier"
+   ]
+  },
+  {
+   "id": "github-actions-fix",
+   "title": "GitHub rushes out a fix for its build system",
+   "topic": "tools",
+   "importance": "medium",
+   "date": "2026-12-31",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+   "summary": "GitHub fixed an issue that could have let attackers interfere with some Actions workflows.",
+   "points": [
+    "Actions ran with reduced availability while the fix went out."
+   ],
+   "why": "Many teams build and release software through Actions, so a flaw there can spread to everything they ship.",
+   "companies": [
+    "GitHub",
+    "Microsoft"
+   ]
+  },
+  {
+   "id": "eternal-aspida",
+   "title": "Zomato's parent builds an AI agent to test its apps",
+   "topic": "tools",
+   "importance": "medium",
+   "date": "2026-12-30",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/eternal-builds-ai-agent-to-test-zomato-blinkit-apps-without-a-qa-team",
+   "summary": "Eternal's system, Aspida, checks the Zomato and Blinkit apps without a dedicated testing team.",
+   "points": [
+    "One agent uses the app the way a person would.",
+    "A memory layer records screens and the routes between them.",
+    "A separate checker confirms whether each task was finished."
+   ],
+   "why": "Splitting the work into an agent, a memory and a checker is a useful pattern for anyone building agents.",
+   "companies": [
+    "Eternal"
+   ]
+  },
+  {
+   "id": "nvidia-2026-close",
+   "title": "Nvidia ends 2026 lower as export checks weigh on shares",
+   "topic": "chips",
+   "importance": "medium",
+   "date": "2026-12-31",
+   "source": "The Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/",
+   "summary": "The stock closed at $134.85 on the last trading day of the year, down 1.33%.",
+   "points": [
+    "Singapore has charged Megaspeed, a large regional buyer, over alleged illegal transfers of Nvidia chips.",
+    "Reported order cancellations and a Federal Reserve note on AI spending risk added pressure."
+   ],
+   "why": "Investors are asking how long heavy AI spending can last, and regulators are looking closely at resellers.",
+   "companies": [
+    "Nvidia",
+    "Megaspeed"
+   ]
+  },
+  {
+   "id": "oracle-broadcom-loan",
+   "title": "Oracle lines up $15.7 billion for OpenAI's custom chips, report says",
+   "topic": "chips",
+   "importance": "medium",
+   "date": "2026-12-30",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/oracle-lines-up-157-billion-broadcom-loan-for-openais-jalapeo-chips-report",
+   "summary": "The reported Broadcom loan is tied to Jalapeño, OpenAI's first chip of its own for running models.",
+   "points": [
+    "OpenAI and Broadcom unveiled the chip in June.",
+    "The figure comes from a report and not from a company announcement."
+   ],
+   "why": "AI companies want options beyond Nvidia, and they are borrowing heavily to get them.",
+   "companies": [
+    "Oracle",
+    "Broadcom",
+    "OpenAI"
+   ]
+  },
+  {
+   "id": "spacex-claude-training",
+   "title": "SpaceX tried to train Grok on Claude's coding answers, report says",
+   "topic": "chips",
+   "importance": "medium",
+   "date": "2026-12-31",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/spacex-targeted-1-million-claude-coding-examples-to-train-grok-before-halting-at-100000-report",
+   "summary": "Engineers reportedly aimed for one million examples and stopped at about 100,000.",
+   "points": [
+    "Anthropic is also a major SpaceX customer, with up to $120.5 billion committed to lease computing capacity through 2029."
+   ],
+   "why": "Rivals in AI are also each other's suppliers and customers, which makes disputes like this hard to untangle.",
+   "companies": [
+    "SpaceXSI",
+    "Anthropic"
+   ]
+  },
+  {
+   "id": "huawei-record-revenue",
+   "title": "Huawei expects record 2026 revenue of about $150 billion",
+   "topic": "chips",
+   "importance": "low",
+   "date": "2026-12-30",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/huawei-expects-to-close-2026-with-1-trillion-yuan-in-revenue",
+   "summary": "The company plans to ship over two million Ascend AI chips in 2027, despite limits on supply.",
+   "points": [
+    "Its Atlas 950 computing clusters are already serving AI developers."
+   ],
+   "why": "Huawei is the main home-grown alternative to Nvidia in China.",
+   "companies": [
+    "Huawei"
+   ]
+  },
+  {
+   "id": "anthropic-blocked-attack",
+   "title": "Anthropic blocked a break-in similar to the one that hit Google",
+   "topic": "cloud",
+   "importance": "high",
+   "date": "2026-12-31",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "summary": "Anthropic says no source code, customer data or model weights were taken. Google recently lost Gemini 4 code in a similar attack.",
+   "points": [
+    "Google's intruder used an employee credential to reach a separate cloud test environment over two days.",
+    "Alphabet then made its first cyber-incident disclosure to investors."
+   ],
+   "why": "AI labs are now targets for code theft, and cloud test environments are a weak point.",
+   "companies": [
+    "Anthropic",
+    "Google"
+   ]
+  },
+  {
+   "id": "halopsa-cisa",
+   "title": "US agencies given until January 3 to patch HaloPSA",
+   "topic": "cloud",
+   "importance": "medium",
+   "date": "2027-01-01",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+   "summary": "Attackers are already using the flaw, known as Halo2Shell, which lets them run database commands without signing in.",
+   "points": [
+    "It is tracked as CVE-2026-160777 and rated 9.3 out of 10 for severity."
+   ],
+   "why": "HaloPSA is used by IT service providers, so one break-in can open a path to their clients.",
+   "companies": [
+    "HaloPSA"
+   ]
+  },
+  {
+   "id": "starlink-india-licence",
+   "title": "Starlink clears its India licence but still needs spectrum",
+   "topic": "cloud",
+   "importance": "medium",
+   "date": "2026-12-31",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/starlinks-india-entry-moves-ahead-but-spectrum-allocation-remains-pending",
+   "summary": "Three companies now hold unified licences covering satellite services in India.",
+   "points": [
+    "None can start selling until the government assigns spectrum."
+   ],
+   "why": "Satellite internet in India is one step closer, but there is no launch date yet.",
+   "companies": [
+    "Starlink"
+   ]
+  },
+  {
+   "id": "india-startup-funding-2026",
+   "title": "AI takes one in five startup dollars in India",
+   "topic": "startups",
+   "importance": "high",
+   "date": "2026-12-31",
+   "source": "Inc42",
+   "url": "https://inc42.com/features/2026-in-10-charts-the-year-ai-took-over-everything/",
+   "summary": "Indian startups raised $11.1 billion in 2026, up 8%. AI companies took about $2.19 billion of it.",
+   "points": [
+    "AI's share was about one dollar in twenty a year earlier.",
+    "Thirteen startups became unicorns, including Neysa, Sarvam AI and Emergent.",
+    "Reliance, Adani, Amazon, Microsoft and Google announced about $290.5 billion for data centres, mostly spread over several years."
+   ],
+   "why": "Money is moving quickly towards AI and data centres in India.",
+   "companies": [
+    "Sarvam AI",
+    "Neysa",
+    "Emergent"
+   ]
+  },
+  {
+   "id": "manifold-ai-round",
+   "title": "Manifold AI raises over 300 million yuan for robot models",
+   "topic": "startups",
+   "importance": "medium",
+   "date": "2027-01-01",
+   "source": "ai.info",
+   "url": "https://ai.info/news/manifold-ai-45-million-series-a1-robot-models",
+   "summary": "The Beijing startup raised about $45 million at a valuation above $1 billion.",
+   "points": [
+    "It builds world models, which help robots predict what happens next.",
+    "The money will go towards larger models."
+   ],
+   "why": "Investors are betting that robots are the next big use of AI.",
+   "companies": [
+    "Manifold AI"
+   ]
+  },
+  {
+   "id": "straive-ipo",
+   "title": "Straive files for a $323 million IPO in India",
+   "topic": "startups",
+   "importance": "medium",
+   "date": "2026-12-31",
+   "source": "Parsers VC",
+   "url": "https://parsers.substack.com/p/weekly-top-startup-vc-news-of-december-044",
+   "summary": "The AI and data company, owned by Swedish investor EQT, has filed its first papers.",
+   "points": [
+    "The whole offer, worth ₹3,000 crore, is existing shares being sold.",
+    "Straive itself will receive none of the money."
+   ],
+   "why": "It will test how much public investors in India want AI services companies.",
+   "companies": [
+    "Straive",
+    "EQT"
+   ]
+  },
+  {
+   "id": "andhra-gpu-access",
+   "title": "Andhra Pradesh offers Nvidia H100 GPUs at ₹100 an hour",
+   "topic": "india",
+   "importance": "high",
+   "date": "2026-12-31",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/andhra-pradesh-opens-up-nvidia-h100-gpu-access-to-students-startups-at-100-an-hour",
+   "summary": "Students and startups can rent powerful AI chips through a state programme.",
+   "points": [
+    "It is meant for smaller developers who cannot buy their own GPUs."
+   ],
+   "why": "Low-cost computing lets small teams train and test models without a large budget.",
+   "companies": [
+    "Nvidia"
+   ]
+  },
+  {
+   "id": "zoho-breach",
+   "title": "Zoho confirms customer records were stolen",
+   "topic": "india",
+   "importance": "high",
+   "date": "2026-12-31",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+   "summary": "Attackers tricked their way into two employee accounts and copied customer information.",
+   "points": [
+    "Zoho says passwords, card numbers and business data inside its apps were not exposed.",
+    "Affected customers are being contacted directly.",
+    "Zoho warns that stolen invoice details could be used to pose as its staff and ask for payment."
+   ],
+   "why": "If you use Zoho, check any payment request with the company before you act on it.",
+   "companies": [
+    "Zoho"
+   ]
+  },
+  {
+   "id": "cdac-quantum",
+   "title": "C-DAC in Bengaluru accepts a 108-qubit quantum computer",
+   "topic": "india",
+   "importance": "medium",
+   "date": "2026-12-30",
+   "source": "Analytics India Magazine",
+   "url": "https://analyticsindiamag.com/ai-news/rigetti-installs-108-qubit-quantum-computer-at-c-dac-in-bengaluru",
+   "summary": "The system from Rigetti has been installed and cleared for operational use.",
+   "points": [
+    "It is a milestone for India's national quantum programme."
+   ],
+   "why": "Researchers in India now have a working machine close to home.",
+   "companies": [
+    "Rigetti",
+    "C-DAC"
+   ]
+  },
+  {
+   "id": "anthropic-sift-titles",
+   "title": "Anthropic shared Claude chat titles with a fraud-check vendor",
+   "topic": "policy",
+   "importance": "high",
+   "date": "2027-01-01",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "summary": "Anthropic says titles of chats, projects and artifacts went to Sift by mistake for more than two years.",
+   "points": [
+    "Mobile location data was also shared in some cases.",
+    "Anthropic says it is fixing the issue and working with Sift to delete the data."
+   ],
+   "why": "Chat titles can reveal private topics. Privacy reviews need to cover the outside services an app uses.",
+   "companies": [
+    "Anthropic",
+    "Sift"
+   ]
+  },
+  {
+   "id": "claude-desktop-lawsuit",
+   "title": "Proposed class action targets Claude Desktop device checks",
+   "topic": "policy",
+   "importance": "medium",
+   "date": "2027-01-01",
+   "source": "ai.info",
+   "url": "https://ai.info/news/anthropic-claude-desktop-privacy-class-action",
+   "summary": "A complaint in San Francisco challenges a test that ran on some users' computers in December.",
+   "points": [
+    "Anthropic says the test ran from December 15 to 27 on fewer than 10% of eligible individual accounts and did not read chats.",
+    "No class has been certified, so this is still an early-stage claim."
+   ],
+   "why": "The case could shape how much AI desktop apps may inspect on a user's computer.",
+   "companies": [
+    "Anthropic"
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "title": "AI agents often miss it when a tool quietly gives a wrong answer",
+   "date": "2026-12-30",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.47719",
+   "summary": "Three models recovered in 45% of runs on real tasks but only 6% on made-up versions of them, where they could not lean on memorised facts.",
+   "why": "Test your agents on private or recent data. A short message saying which result was wrong fixed most of the loss."
+  },
+  {
+   "title": "OmniALE tests agents on professional audio and video work",
+   "date": "2026-12-30",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.48994",
+   "summary": "The test has 88 long tasks across eight fields. The best of 17 setups, Claude Opus 5.6, averaged 62.34 out of 100.",
+   "why": "Most zero scores came from missing files or failed checks, so finishing the job is still a weak point."
+  },
+  {
+   "title": "SkyCUA makes computer-use agents respond faster",
+   "date": "2026-12-30",
+   "source": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers/2612.48821",
+   "summary": "The model picks where to click in a single step. Its authors report average speed gains of more than four times.",
+   "why": "Slow clicking is a main reason computer-use agents feel impractical today."
+  },
+  {
+   "title": "Cheaper AI agents for running network experiments",
+   "date": "2026-12-30",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.48025",
+   "summary": "The authors look at agents that plan a network test and then operate a live, changing emulated network.",
+   "why": "Network labs take a lot of manual setup, which makes them a practical target for automation."
+  }
+ ],
+ "tools": [
+  {
+   "tool": "Grok Build",
+   "title": "Retries when a model is busy",
+   "date": "2026-12-29",
+   "source": "Releasebot",
+   "url": "https://releasebot.io/updates/cursor",
+   "summary": "Version 2.0.31 of the coding tool formerly called Cursor retries temporary capacity errors and keeps linked skills available."
+  },
+  {
+   "tool": "ChatGPT",
+   "title": "GPT-5.6 Sol and Terra retired for most paid users",
+   "date": "2026-12-23",
+   "source": "OpenAI model notes",
+   "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+   "summary": "Codex moves affected chats to a supported model when you send your next message. GPT-5.6 Luna remains in Work and Codex."
+  },
+  {
+   "tool": "ChatGPT",
+   "title": "Meeting help, with everyone's permission",
+   "date": "2026-12-22",
+   "source": "OpenAI release notes",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "summary": "ChatGPT's assistant, called a dot, can follow a meeting, transcribe it and help with action items."
+  },
+  {
+   "tool": "GitHub Copilot",
+   "title": "Claude Opus 5.6 and Sonnet 5.6 added",
+   "date": "2026-12-21",
+   "source": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/",
+   "summary": "Sonnet 5.6 is available from the Pro plan and Opus 5.6 from Pro+."
+  },
+  {
+   "tool": "ChatGPT",
+   "title": "Live 1.2 brings video and screen sharing to voice",
+   "date": "2026-12-18",
+   "source": "OpenAI release notes",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "summary": "You can show ChatGPT your camera or screen while you talk. Update the app to get it."
+  },
+  {
+   "tool": "GitHub Copilot",
+   "title": "Copilot for Xcode is generally available",
+   "date": "2026-12-17",
+   "source": "GitHub Changelog",
+   "url": "https://blog.github.com/changelog/",
+   "summary": "Developers building for Apple devices can now use the full release."
+  }
+ ],
+ "jobs": [
+  {
+   "title": "Senior Forward Deployed Engineer",
+   "company": "Veeam Software",
+   "location": "Bengaluru",
+   "area": [
+    "Bengaluru"
+   ],
+   "url": "https://fdejobsboard.com/jobs/veeam-software-senior-forward-deployed-engineer-bengaluru/",
+   "source": "FDE Jobs Board",
+   "posted": "2026-12-29",
+   "experience": "",
+   "skills": [
+    "Agents",
+    "AWS",
+    "Azure",
+    "Kubernetes"
+   ],
+   "note": "",
+   "checked": "2027-01-01"
+  },
+  {
+   "title": "Lead Forward Deployed Engineer",
+   "company": "Snowflake",
+   "location": "Bengaluru or Pune",
+   "area": [
+    "Bengaluru",
+    "Other cities"
+   ],
+   "url": "https://fdejobsboard.com/jobs/snowflake-lead-forward-deployed-engineer-bengaluru/",
+   "source": "FDE Jobs Board",
+   "posted": "2026-12-16",
+   "experience": "",
+   "skills": [
+    "Agents",
+    "AWS",
+    "Azure",
+    "GCP"
+   ],
+   "note": "",
+   "checked": "2027-01-01"
+  },
+  {
+   "title": "Applied AI Architect, Cybersecurity",
+   "company": "Anthropic",
+   "location": "Bengaluru",
+   "area": [
+    "Bengaluru"
+   ],
+   "url": "https://fdejobsboard.com/jobs/anthropic-applied-ai-architect-cybersecurity-bengaluru/",
+   "source": "FDE Jobs Board",
+   "posted": "2026-12-11",
+   "experience": "",
+   "skills": [
+    "LLMs",
+    "Python",
+    "Go"
+   ],
+   "note": "",
+   "checked": "2027-01-01"
+  },
+  {
+   "title": "Deployment Engineer",
+   "company": "Sarvam AI",
+   "location": "Bengaluru",
+   "area": [
+    "Bengaluru"
+   ],
+   "url": "https://fdejobsboard.com/jobs/sarvam-ai-deployment-engineer-bengaluru/",
+   "source": "FDE Jobs Board",
+   "posted": "2026-12-03",
+   "experience": "",
+   "skills": [
+    "Agents",
+    "Kubernetes",
+    "Python"
+   ],
+   "note": "",
+   "checked": "2027-01-01"
+  },
+  {
+   "title": "AI Forward Deployed Engineer, Senior Specialist",
+   "company": "AT&T",
+   "location": "Bengaluru or Hyderabad",
+   "area": [
+    "Bengaluru",
+    "Other cities"
+   ],
+   "url": "https://www.att.jobs/job/bengaluru/sr-specialist-software-engineering-ai-forward-deployed-engineer/117/103109431312",
+   "source": "AT&T Careers",
+   "posted": "2026-12-01",
+   "experience": "8+ years",
+   "skills": [
+    "RAG",
+    "Azure OpenAI",
+    "MCP",
+    "Python"
+   ],
+   "note": "",
+   "checked": "2027-01-01"
+  },
+  {
+   "title": "Staff Forward Deployed AI Engineer",
+   "company": "MongoDB",
+   "location": "Bengaluru",
+   "area": [
+    "Bengaluru"
+   ],
+   "url": "https://fdejobsboard.com/jobs/mongodb-staff-forward-deployed-ai-engineer-bengaluru/",
+   "source": "FDE Jobs Board",
+   "posted": "2026-11-26",
+   "experience": "",
+   "skills": [
+    "AWS",
+    "Azure",
+    "Java",
+    "Python"
+   ],
+   "note": "",
+   "checked": "2027-01-01"
+  },
+  {
+   "title": "Forward Deployed Engineer, Generative AI",
+   "company": "Google Cloud",
+   "location": "Mumbai, Bengaluru or Hyderabad",
+   "area": [
+    "Bengaluru",
+    "Other cities"
+   ],
+   "url": "https://www.google.com/about/careers/applications/jobs/results/114214983025205958-forward-deployed-engineer/",
+   "source": "Google Careers",
+   "posted": "",
+   "experience": "5 years",
+   "skills": [
+    "Python"
+   ],
+   "note": "",
+   "checked": "2027-01-01"
+  },
+  {
+   "title": "Forward Deployed Engineer",
+   "company": "Databricks",
+   "location": "Remote, India",
+   "area": [
+    "Remote"
+   ],
+   "url": "https://www.tryzipply.com/job/databricks/forward-deployed-engineer-fde-db00ad9e",
+   "source": "Zipply",
+   "posted": "",
+   "experience": "3+ years",
+   "skills": [
+    "Data platforms",
+    "Software engineering"
+   ],
+   "note": "",
+   "checked": "2027-01-01"
+  },
+  {
+   "title": "Senior Forward Deployed Engineer",
+   "company": "ClickHouse",
+   "location": "Remote, India",
+   "area": [
+    "Remote"
+   ],
+   "url": "https://www.tryzipply.com/job/clickhouse/senior-forward-deployed-engineer-india-200327aa",
+   "source": "Zipply",
+   "posted": "",
+   "experience": "",
+   "skills": [],
+   "note": "",
+   "checked": "2027-01-01"
+  },
+  {
+   "title": "Forward Deployed Engineer, Agents",
+   "company": "Level AI",
+   "location": "Remote, India",
+   "area": [
+    "Remote"
+   ],
+   "url": "https://www.tryzipply.com/job/levelai/forward-deployed-engineer-agents-remote-ef7a42ad",
+   "source": "Zipply",
+   "posted": "",
+   "experience": "",
+   "skills": [],
+   "note": "",
+   "checked": "2027-01-01"
+  },
+  {
+   "title": "Forward Deployed Engineer",
+   "company": "HackerRank",
+   "location": "Bengaluru, hybrid",
+   "area": [
+    "Bengaluru"
+   ],
+   "url": "https://www.tryzipply.com/job/hackerrank/forward-deployed-engineer-cc3fc41a",
+   "source": "Zipply",
+   "posted": "",
+   "experience": "3+ years",
+   "skills": [
+    "Python",
+    "Go"
+   ],
+   "note": "One careers site lists pay of ₹30 to ₹45 lakh a year.",
+   "checked": "2027-01-01"
+  }
+ ],
+ "jobSearches": [
+  {
+   "label": "AI jobs in Coimbatore",
+   "url": "https://in.indeed.com/q-ai-engineer-l-coimbatore,-tamil-nadu-jobs.html"
+  },
+  {
+   "label": "AI jobs in Tamil Nadu",
+   "url": "https://in.indeed.com/q-ai-engineer-l-tamil-nadu-jobs.html"
+  },
+  {
+   "label": "Generative AI jobs in Chennai",
+   "url": "https://www.instahyre.com/generative-ai-jobs-in-chennai/"
+  }
+ ]
 }
