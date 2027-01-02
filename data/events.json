@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01",
-  "updatedAt": "2027-01-01T07:13:26+05:30",
+  "updated": "2027-01-02",
+  "updatedAt": "2027-01-02T06:53:50+05:30",
   "regions": [
     {
       "name": "Tamil Nadu",
@@ -932,12 +932,12 @@
           "link": "https://pinkathon.eventsignuphub.com/kochi-2027",
           "status": "",
           "dateNote": "",
-          "note": "Entries close 3 Jan 2027",
+          "note": "Entries close 8 Jan 2027",
           "distances": [
             "10K",
             "Ultra"
           ],
-          "regCloses": "2027-01-03",
+          "regCloses": "2027-01-08",
           "fee": "₹800 to ₹4,500"
         },
         {
@@ -1928,6 +1928,20 @@
           "state": "Rajasthan"
         },
         {
+          "name": "Aamra Prabashi Unity Run",
+          "city": "Thane (Hiranandani Estate)",
+          "date": "2027-01-31",
+          "link": "https://registrations.indiarunning.com/aamra_prabashi_unity_run_28916",
+          "status": "",
+          "dateNote": "",
+          "note": "Edition 2; 10K timed, 5K, 3K and 1K",
+          "distances": [
+            "10K"
+          ],
+          "fee": "₹350 to ₹1,100",
+          "state": "Maharashtra"
+        },
+        {
           "name": "Hare Krishna Run 2027 - 2nd Edition",
           "city": "Hyderabad (Sanjeevaiah Park)",
           "date": "2027-02-07",
@@ -2162,7 +2176,8 @@
           "status": "",
           "dateNote": "",
           "fee": "₹650 onwards",
-          "state": "Telangana"
+          "state": "Telangana",
+          "regCloses": "2027-02-06"
         },
         {
           "name": "Times Internet Half Marathon | Mumbai",
@@ -2198,8 +2213,8 @@
           "date": "2027-02-14",
           "link": "https://registration.eventforce.ai/event/45/lokmat-mahamarathon-season-10-pune",
           "status": "",
-          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the official page does not show the day",
-          "note": "",
+          "dateNote": "",
+          "note": "Official series site gives 14 February 2027",
           "state": "Maharashtra",
           "distances": [
             "Half",
@@ -3019,13 +3034,13 @@
           "city": "Leh, Ladakh",
           "date": "2027-08-23",
           "link": "https://laultra.in/",
-          "status": "closed",
+          "status": "",
           "dateNote": "",
-          "note": "23 to 28 Aug; 111 km to 555 km; applications closed on 31 Dec 2026",
+          "note": "23 to 28 Aug; 111 km to 555 km; applications open until 6 Feb 2027, selection required",
           "distances": [
             "Ultra"
           ],
-          "regCloses": "2026-12-31",
+          "regCloses": "2027-02-06",
           "state": "Ladakh"
         },
         {
@@ -3073,9 +3088,9 @@
           "name": "The Trance Loops Delhi NCR 2027",
           "city": "Delhi NCR",
           "date": "2027-10-01",
-          "link": "https://www.theec.co.in/upcoming-events",
+          "link": "",
           "status": "",
-          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the organiser page could not be read",
+          "dateNote": "[TO CONFIRM] date from the RacesIndia listing; the organiser's site is suspended",
           "note": "1 to 3 Oct; 6 to 72 hour loop runs",
           "distances": [
             "Ultra"
